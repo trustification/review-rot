@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T05:12:20.55949379Z",
+  "generated_at": "2026-11-30T17:15:36.005205489Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -88,7 +88,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/637557?v=4"
       },
       "created_at": "2026-11-19T12:46:28Z",
-      "updated_at": "2026-11-27T18:49:52Z",
+      "updated_at": "2026-11-30T16:31:10Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -135,7 +135,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/7288588?v=4"
       },
       "created_at": "2026-11-27T13:47:13Z",
-      "updated_at": "2026-11-27T18:33:41Z",
+      "updated_at": "2026-11-30T13:50:16Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -145,7 +145,9 @@
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 0,
-      "labels": []
+      "labels": [
+        "ok-to-test"
+      ]
     },
     {
       "title": "feat: add 'ignore for this file' in notifications",
@@ -229,7 +231,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/211229840?u=891886a739ebe20ff3e792f2771fe72102297598\u0026v=4"
       },
       "created_at": "2026-11-29T12:42:36Z",
-      "updated_at": "2026-11-29T12:45:21Z",
+      "updated_at": "2026-11-30T13:43:22Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -238,7 +240,7 @@
         "approved_count": 0,
         "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 8,
+      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -251,7 +253,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/211229840?u=891886a739ebe20ff3e792f2771fe72102297598\u0026v=4"
       },
       "created_at": "2026-11-29T13:25:53Z",
-      "updated_at": "2026-11-29T13:44:45Z",
+      "updated_at": "2026-11-30T14:08:25Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -260,7 +262,7 @@
         "approved_count": 0,
         "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 1,
+      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -748,7 +750,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-11-03T15:56:58Z",
-      "updated_at": "2026-11-23T07:09:29Z",
+      "updated_at": "2026-11-30T07:12:44Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -773,7 +775,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-11-11T06:44:26Z",
-      "updated_at": "2026-11-27T06:44:24Z",
+      "updated_at": "2026-11-30T07:09:49Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -842,7 +844,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/211229840?u=891886a739ebe20ff3e792f2771fe72102297598\u0026v=4"
       },
       "created_at": "2026-11-29T12:23:45Z",
-      "updated_at": "2026-11-29T12:30:41Z",
+      "updated_at": "2026-11-30T08:25:35Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -851,7 +853,7 @@
         "approved_count": 0,
         "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 2,
+      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -1108,7 +1110,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/1883402?v=4"
       },
       "created_at": "2026-11-27T09:42:42Z",
-      "updated_at": "2026-11-27T14:20:51Z",
+      "updated_at": "2026-11-30T09:08:03Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -1117,7 +1119,7 @@
         "approved_count": 1,
         "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 2,
+      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -1134,50 +1136,6 @@
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "chore(openapi): [release/0.7.z] update client/openapi/trustd.yaml",
-      "url": "https://github.com/guacsec/trustify-ui/pull/1473",
-      "number": 1473,
-      "repo": "guacsec/trustify-ui",
-      "author": {
-        "login": "trustify-ci-bot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/1883402?v=4"
-      },
-      "created_at": "2026-11-27T16:50:17Z",
-      "updated_at": "2026-11-27T16:54:00Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 1,
-      "labels": []
-    },
-    {
-      "title": "chore(openapi): [release/0.5.z] update client/openapi/trustd.yaml",
-      "url": "https://github.com/guacsec/trustify-ui/pull/1474",
-      "number": 1474,
-      "repo": "guacsec/trustify-ui",
-      "author": {
-        "login": "trustify-ci-bot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/1883402?v=4"
-      },
-      "created_at": "2026-11-27T18:55:33Z",
-      "updated_at": "2026-11-27T18:58:45Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -1453,30 +1411,6 @@
       "labels": []
     },
     {
-      "title": "fix(cyclonedx): reuse generated node ID for pedigree relationships",
-      "url": "https://github.com/guacsec/trustify/pull/2906",
-      "number": 2906,
-      "repo": "guacsec/trustify",
-      "author": {
-        "login": "helio-frota",
-        "avatar_url": "https://avatars.githubusercontent.com/u/6443576?u=4ac721def825b5ea53a02819a1723113e5669855\u0026v=4"
-      },
-      "created_at": "2026-11-23T14:05:41Z",
-      "updated_at": "2026-11-25T10:29:33Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "backport release/0.7.z"
-      ]
-    },
-    {
       "title": "perf(correlation): store evidence details once, and speed up verdicts",
       "url": "https://github.com/guacsec/trustify/pull/2921",
       "number": 2921,
@@ -1486,38 +1420,16 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
       },
       "created_at": "2026-11-26T12:07:22Z",
-      "updated_at": "2026-11-26T15:46:11Z",
+      "updated_at": "2026-11-30T13:40:11Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "approved_count": 0,
+        "approved_count": 1,
         "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "build(deps): bump embedded PostgreSQL to 17.11.1",
-      "url": "https://github.com/guacsec/trustify/pull/2924",
-      "number": 2924,
-      "repo": "guacsec/trustify",
-      "author": {
-        "login": "ctron",
-        "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
-      },
-      "created_at": "2026-11-26T16:01:33Z",
-      "updated_at": "2026-11-27T13:26:15Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
+      "unresolved_conversations": 3,
       "labels": []
     },
     {
@@ -1577,7 +1489,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/207920491?v=4"
       },
       "created_at": "2026-11-30T03:06:49Z",
-      "updated_at": "2026-11-30T04:27:04Z",
+      "updated_at": "2026-11-30T05:21:37Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1603,6 +1515,72 @@
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "feat(ui): console about dialog with build information, and importer run results",
+      "url": "https://github.com/guacsec/trustify/pull/2937",
+      "number": 2937,
+      "repo": "guacsec/trustify",
+      "author": {
+        "login": "ctron",
+        "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
+      },
+      "created_at": "2026-11-30T14:43:13Z",
+      "updated_at": "2026-11-30T16:17:24Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 1,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "ci: notify Matrix when the latest-release audit fails",
+      "url": "https://github.com/guacsec/trustify/pull/2939",
+      "number": 2939,
+      "repo": "guacsec/trustify",
+      "author": {
+        "login": "ctron",
+        "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
+      },
+      "created_at": "2026-11-30T15:07:55Z",
+      "updated_at": "2026-11-30T15:13:36Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "fix(deps): update utoipa n co to resolve CVE-2026-115905",
+      "url": "https://github.com/guacsec/trustify/pull/2940",
+      "number": 2940,
+      "repo": "guacsec/trustify",
+      "author": {
+        "login": "Strum355",
+        "avatar_url": "https://avatars.githubusercontent.com/u/18282288?u=d64ef11dc627c73e6a8c0df4318c6c16bf487f73\u0026v=4"
+      },
+      "created_at": "2026-11-30T16:18:30Z",
+      "updated_at": "2026-11-30T16:20:02Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -1725,7 +1703,7 @@
       "labels": []
     },
     {
-      "title": "test: trigger E2E validation (dummy)",
+      "title": "fix: preserve CCA evidence and enforce reachability verdicts",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/708",
       "number": 708,
       "repo": "RHEcosystemAppEng/exploit-iq-agent",
@@ -1734,10 +1712,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
       },
       "created_at": "2026-11-19T11:34:12Z",
-      "updated_at": "2026-11-29T20:43:05Z",
+      "updated_at": "2026-11-30T16:46:37Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -1793,44 +1771,22 @@
       "labels": []
     },
     {
-      "title": "fix: update Go toolset for CVE-2026-97038",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/758",
-      "number": 758,
-      "repo": "RHEcosystemAppEng/exploit-iq-agent",
-      "author": {
-        "login": "TamarW0",
-        "avatar_url": "https://avatars.githubusercontent.com/u/98809100?u=e4eadbc441072bb5e97af40cee9014d45f1f8315\u0026v=4"
-      },
-      "created_at": "2026-11-30T00:19:58Z",
-      "updated_at": "2026-11-30T00:36:15Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "FAILURE",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
       "title": "fix: patch npm bundled tar for CVE-2026-73566",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/759",
-      "number": 759,
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/766",
+      "number": 766,
       "repo": "RHEcosystemAppEng/exploit-iq-agent",
       "author": {
         "login": "TamarW0",
         "avatar_url": "https://avatars.githubusercontent.com/u/98809100?u=e4eadbc441072bb5e97af40cee9014d45f1f8315\u0026v=4"
       },
-      "created_at": "2026-11-30T01:45:05Z",
-      "updated_at": "2026-11-30T03:01:01Z",
+      "created_at": "2026-11-30T11:55:23Z",
+      "updated_at": "2026-11-30T13:03:06Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
       "size": null,
       "reviews": {
-        "approved_count": 0,
+        "approved_count": 1,
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 0,
@@ -2882,7 +2838,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
       },
       "created_at": "2026-11-19T11:34:13Z",
-      "updated_at": "2026-11-29T14:23:20Z",
+      "updated_at": "2026-11-30T16:05:56Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -3580,11 +3536,11 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-01T05:11:19Z",
+    "since": "2026-09-01T17:14:22Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
-        "reviews": 139,
+        "reviews": 135,
         "prs": [
           {
             "title": "feat(analysis): forward TRUSTIFY_DA_MVN_INCLUDE_SCOPES to the client",
@@ -4665,45 +4621,53 @@
             "number": 579,
             "author": "ruromero",
             "engaged_at": "2026-09-01T20:46:01Z"
-          },
-          {
-            "title": "fix(test): update typing_extensions fixture from 4.1.1 to 4.16.0",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/578",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 578,
-            "author": "ruromero",
-            "engaged_at": "2026-09-01T13:44:34Z"
-          },
-          {
-            "title": "build(deps): bump brace-expansion from 1.1.11 to 1.1.18 in /src/test/resources/tst_manifests/npm/deps_with_no_ignore",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/577",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 577,
-            "author": "dependabot",
-            "engaged_at": "2026-09-01T12:31:14Z"
-          },
-          {
-            "title": "chore(release): v1.1.0",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/934",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 934,
-            "author": "github-actions",
-            "engaged_at": "2026-09-01T09:55:12Z"
-          },
-          {
-            "title": "chore: update changelog for 1.1.0",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/933",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 933,
-            "author": "Strum355",
-            "engaged_at": "2026-09-01T09:31:13Z"
           }
         ]
       },
       {
         "login": "rh-jfuller",
-        "reviews": 105,
+        "reviews": 110,
         "prs": [
+          {
+            "title": "feat(ui): console about dialog with build information, and importer run results",
+            "url": "https://github.com/guacsec/trustify/pull/2937",
+            "repo": "guacsec/trustify",
+            "number": 2937,
+            "author": "ctron",
+            "engaged_at": "2026-11-30T16:17:24Z"
+          },
+          {
+            "title": "perf(correlation): store evidence details once, and speed up verdicts",
+            "url": "https://github.com/guacsec/trustify/pull/2921",
+            "repo": "guacsec/trustify",
+            "number": 2921,
+            "author": "ctron",
+            "engaged_at": "2026-11-30T13:25:11Z"
+          },
+          {
+            "title": "fix(cyclonedx): reuse generated node ID for pedigree relationships",
+            "url": "https://github.com/guacsec/trustify/pull/2906",
+            "repo": "guacsec/trustify",
+            "number": 2906,
+            "author": "helio-frota",
+            "engaged_at": "2026-11-30T10:22:01Z"
+          },
+          {
+            "title": "chore: refresh dependencies",
+            "url": "https://github.com/guacsec/trustify/pull/2935",
+            "repo": "guacsec/trustify",
+            "number": 2935,
+            "author": "ctron",
+            "engaged_at": "2026-11-30T09:33:14Z"
+          },
+          {
+            "title": "build(deps): bump embedded PostgreSQL to 17.11.1",
+            "url": "https://github.com/guacsec/trustify/pull/2924",
+            "repo": "guacsec/trustify",
+            "number": 2924,
+            "author": "ctron",
+            "engaged_at": "2026-11-30T08:23:51Z"
+          },
           {
             "title": "fix(analysis): tolerate NULL sbom.published when loading graphs",
             "url": "https://github.com/guacsec/trustify/pull/2925",
@@ -5556,7 +5520,7 @@
             "repo": "guacsec/trustify-ui",
             "number": 1470,
             "author": "trustify-ci-bot",
-            "engaged_at": "2026-11-27T14:20:51Z"
+            "engaged_at": "2026-11-30T09:08:03Z"
           },
           {
             "title": "test(advisories): lock deterministic document_id ordering from the backend [Backport release/0.7.z]",
@@ -6808,7 +6772,7 @@
       },
       {
         "login": "ruromero",
-        "reviews": 67,
+        "reviews": 65,
         "prs": [
           {
             "title": "refactor(implement-task): restructure the skill and fix its self-verification checks",
@@ -7329,29 +7293,37 @@
             "number": 580,
             "author": "trustify-ci-bot",
             "engaged_at": "2026-09-01T20:55:48Z"
-          },
-          {
-            "title": "chore: bump to next development version",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/535",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 535,
-            "author": "trustify-ci-bot",
-            "engaged_at": "2026-09-01T12:24:54Z"
-          },
-          {
-            "title": "chore: update changelog for 1.1.0",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/933",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 933,
-            "author": "Strum355",
-            "engaged_at": "2026-09-01T09:47:37Z"
           }
         ]
       },
       {
         "login": "tmihalac",
-        "reviews": 44,
+        "reviews": 47,
         "prs": [
+          {
+            "title": "fix: patch npm bundled tar for CVE-2026-73566",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/766",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 766,
+            "author": "TamarW0",
+            "engaged_at": "2026-11-30T11:58:36Z"
+          },
+          {
+            "title": "fix: patch npm bundled tar for CVE-2026-73566",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/759",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 759,
+            "author": "TamarW0",
+            "engaged_at": "2026-11-30T06:32:42Z"
+          },
+          {
+            "title": "fix: update Go toolset for CVE-2026-97038",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/758",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 758,
+            "author": "TamarW0",
+            "engaged_at": "2026-11-30T06:32:20Z"
+          },
           {
             "title": "fix: forward-port Node.js 26.13.1 to main for undici/minimatch CVEs",
             "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/735",
@@ -7994,7 +7966,7 @@
       },
       {
         "login": "a-oren",
-        "reviews": 27,
+        "reviews": 26,
         "prs": [
           {
             "title": "fix(remediate): cover subproject dependencies when remediating a Gradle catalog",
@@ -8203,14 +8175,6 @@
             "number": 636,
             "author": "Strum355",
             "engaged_at": "2026-09-14T15:25:55Z"
-          },
-          {
-            "title": "fix(summary): deduplicate CVE IDs across purls in VulnerabilityCounter",
-            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/658",
-            "repo": "guacsec/trustify-dependency-analytics",
-            "number": 658,
-            "author": "ruromero",
-            "engaged_at": "2026-09-01T08:27:10Z"
           }
         ]
       },
@@ -8414,7 +8378,7 @@
       },
       {
         "login": "xinredhat",
-        "reviews": 21,
+        "reviews": 20,
         "prs": [
           {
             "title": "chore(deps): update konflux references",
@@ -8575,21 +8539,21 @@
             "number": 194,
             "author": "tmihalac",
             "engaged_at": "2026-10-04T23:14:30Z"
-          },
-          {
-            "title": "chore(config): migrate Renovate config",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/123",
-            "repo": "RHEcosystemAppEng/exploit-iq-operator",
-            "number": 123,
-            "author": "red-hat-konflux-kflux-prd-rh02",
-            "engaged_at": "2026-09-01T05:25:10Z"
           }
         ]
       },
       {
         "login": "helio-frota",
-        "reviews": 18,
+        "reviews": 19,
         "prs": [
+          {
+            "title": "build(deps): refresh lockfile to clear cargo deny advisories",
+            "url": "https://github.com/guacsec/trustify/pull/2938",
+            "repo": "guacsec/trustify",
+            "number": 2938,
+            "author": "ctron",
+            "engaged_at": "2026-11-30T14:44:57Z"
+          },
           {
             "title": "fix(analysis): tolerate NULL sbom.published when loading graphs",
             "url": "https://github.com/guacsec/trustify/pull/2925",
@@ -8737,6 +8701,140 @@
         ]
       },
       {
+        "login": "desmax74",
+        "reviews": 16,
+        "prs": [
+          {
+            "title": "build(deps): refresh lockfile to clear cargo deny advisories",
+            "url": "https://github.com/guacsec/trustify/pull/2938",
+            "repo": "guacsec/trustify",
+            "number": 2938,
+            "author": "ctron",
+            "engaged_at": "2026-11-30T14:54:04Z"
+          },
+          {
+            "title": "fix(purl): scope fixed-version remediations to the package's product context [Backport release/0.6.z]",
+            "url": "https://github.com/guacsec/trustify/pull/2892",
+            "repo": "guacsec/trustify",
+            "number": 2892,
+            "author": "ruromero",
+            "engaged_at": "2026-11-16T13:06:40Z"
+          },
+          {
+            "title": "fix(purl): scope fixed-version remediations to the package's product context [Backport release/0.7.z]",
+            "url": "https://github.com/guacsec/trustify/pull/2891",
+            "repo": "guacsec/trustify",
+            "number": 2891,
+            "author": "ruromero",
+            "engaged_at": "2026-11-16T13:05:13Z"
+          },
+          {
+            "title": "fix(purl): scope fixed-version remediations to the package's product context",
+            "url": "https://github.com/guacsec/trustify/pull/2871",
+            "repo": "guacsec/trustify",
+            "number": 2871,
+            "author": "ruromero",
+            "engaged_at": "2026-11-13T17:28:27Z"
+          },
+          {
+            "title": "build: update from nodejs 22 to nodejs 24",
+            "url": "https://github.com/guacsec/trustify/pull/2882",
+            "repo": "guacsec/trustify",
+            "number": 2882,
+            "author": "helio-frota",
+            "engaged_at": "2026-11-12T15:51:02Z"
+          },
+          {
+            "title": "fix(deps): upgrade zip to unblock 0.7 release audit",
+            "url": "https://github.com/guacsec/trustify/pull/2878",
+            "repo": "guacsec/trustify",
+            "number": 2878,
+            "author": "ctron",
+            "engaged_at": "2026-11-12T13:42:24Z"
+          },
+          {
+            "title": "chore: prepare next release",
+            "url": "https://github.com/guacsec/trustify/pull/2879",
+            "repo": "guacsec/trustify",
+            "number": 2879,
+            "author": "ctron",
+            "engaged_at": "2026-11-12T13:41:39Z"
+          },
+          {
+            "title": "ci: notify Matrix when releases are prepared and published",
+            "url": "https://github.com/guacsec/trustify/pull/2867",
+            "repo": "guacsec/trustify",
+            "number": 2867,
+            "author": "ctron",
+            "engaged_at": "2026-11-12T09:09:14Z"
+          },
+          {
+            "title": "build(deps): update csaf-rs to 0.7.1",
+            "url": "https://github.com/guacsec/trustify/pull/2872",
+            "repo": "guacsec/trustify",
+            "number": 2872,
+            "author": "ctron",
+            "engaged_at": "2026-11-12T09:08:58Z"
+          },
+          {
+            "title": "build(deps): update release dependencies and pin csaf-rs to 0.5.1",
+            "url": "https://github.com/guacsec/trustify/pull/2868",
+            "repo": "guacsec/trustify",
+            "number": 2868,
+            "author": "ctron",
+            "engaged_at": "2026-11-11T11:28:22Z"
+          },
+          {
+            "title": "build: update from nodejs 22 to nodejs 24",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1427",
+            "repo": "guacsec/trustify-ui",
+            "number": 1427,
+            "author": "helio-frota",
+            "engaged_at": "2026-11-10T13:10:07Z"
+          },
+          {
+            "title": "fix(ci): select the migration dump by the run's base branch",
+            "url": "https://github.com/guacsec/trustify/pull/2848",
+            "repo": "guacsec/trustify",
+            "number": 2848,
+            "author": "mrizzi",
+            "engaged_at": "2026-11-05T13:51:26Z"
+          },
+          {
+            "title": "fix(ci): select the migration dump by the run's base branch (release/0.7.z)",
+            "url": "https://github.com/guacsec/trustify/pull/2847",
+            "repo": "guacsec/trustify",
+            "number": 2847,
+            "author": "mrizzi",
+            "engaged_at": "2026-11-05T13:51:04Z"
+          },
+          {
+            "title": "build: update from node 22 to node 24",
+            "url": "https://github.com/guacsec/trustify/pull/2822",
+            "repo": "guacsec/trustify",
+            "number": 2822,
+            "author": "helio-frota",
+            "engaged_at": "2026-10-28T14:20:20Z"
+          },
+          {
+            "title": "fix(deps) [backport release/0.4.z] bump axios to 1.20",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1340",
+            "repo": "guacsec/trustify-ui",
+            "number": 1340,
+            "author": "gildub",
+            "engaged_at": "2026-10-22T14:19:09Z"
+          },
+          {
+            "title": "fix(deps): upgrade embedded PostgreSQL crates to 0.22",
+            "url": "https://github.com/guacsec/trustify/pull/2782",
+            "repo": "guacsec/trustify",
+            "number": 2782,
+            "author": "ctron",
+            "engaged_at": "2026-10-22T12:02:51Z"
+          }
+        ]
+      },
+      {
         "login": "mrizzi",
         "reviews": 16,
         "prs": [
@@ -8867,132 +8965,6 @@
             "number": 290,
             "author": "ruromero",
             "engaged_at": "2026-09-08T07:53:38Z"
-          }
-        ]
-      },
-      {
-        "login": "desmax74",
-        "reviews": 15,
-        "prs": [
-          {
-            "title": "fix(purl): scope fixed-version remediations to the package's product context [Backport release/0.6.z]",
-            "url": "https://github.com/guacsec/trustify/pull/2892",
-            "repo": "guacsec/trustify",
-            "number": 2892,
-            "author": "ruromero",
-            "engaged_at": "2026-11-16T13:06:40Z"
-          },
-          {
-            "title": "fix(purl): scope fixed-version remediations to the package's product context [Backport release/0.7.z]",
-            "url": "https://github.com/guacsec/trustify/pull/2891",
-            "repo": "guacsec/trustify",
-            "number": 2891,
-            "author": "ruromero",
-            "engaged_at": "2026-11-16T13:05:13Z"
-          },
-          {
-            "title": "fix(purl): scope fixed-version remediations to the package's product context",
-            "url": "https://github.com/guacsec/trustify/pull/2871",
-            "repo": "guacsec/trustify",
-            "number": 2871,
-            "author": "ruromero",
-            "engaged_at": "2026-11-13T17:28:27Z"
-          },
-          {
-            "title": "build: update from nodejs 22 to nodejs 24",
-            "url": "https://github.com/guacsec/trustify/pull/2882",
-            "repo": "guacsec/trustify",
-            "number": 2882,
-            "author": "helio-frota",
-            "engaged_at": "2026-11-12T15:51:02Z"
-          },
-          {
-            "title": "fix(deps): upgrade zip to unblock 0.7 release audit",
-            "url": "https://github.com/guacsec/trustify/pull/2878",
-            "repo": "guacsec/trustify",
-            "number": 2878,
-            "author": "ctron",
-            "engaged_at": "2026-11-12T13:42:24Z"
-          },
-          {
-            "title": "chore: prepare next release",
-            "url": "https://github.com/guacsec/trustify/pull/2879",
-            "repo": "guacsec/trustify",
-            "number": 2879,
-            "author": "ctron",
-            "engaged_at": "2026-11-12T13:41:39Z"
-          },
-          {
-            "title": "ci: notify Matrix when releases are prepared and published",
-            "url": "https://github.com/guacsec/trustify/pull/2867",
-            "repo": "guacsec/trustify",
-            "number": 2867,
-            "author": "ctron",
-            "engaged_at": "2026-11-12T09:09:14Z"
-          },
-          {
-            "title": "build(deps): update csaf-rs to 0.7.1",
-            "url": "https://github.com/guacsec/trustify/pull/2872",
-            "repo": "guacsec/trustify",
-            "number": 2872,
-            "author": "ctron",
-            "engaged_at": "2026-11-12T09:08:58Z"
-          },
-          {
-            "title": "build(deps): update release dependencies and pin csaf-rs to 0.5.1",
-            "url": "https://github.com/guacsec/trustify/pull/2868",
-            "repo": "guacsec/trustify",
-            "number": 2868,
-            "author": "ctron",
-            "engaged_at": "2026-11-11T11:28:22Z"
-          },
-          {
-            "title": "build: update from nodejs 22 to nodejs 24",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1427",
-            "repo": "guacsec/trustify-ui",
-            "number": 1427,
-            "author": "helio-frota",
-            "engaged_at": "2026-11-10T13:10:07Z"
-          },
-          {
-            "title": "fix(ci): select the migration dump by the run's base branch",
-            "url": "https://github.com/guacsec/trustify/pull/2848",
-            "repo": "guacsec/trustify",
-            "number": 2848,
-            "author": "mrizzi",
-            "engaged_at": "2026-11-05T13:51:26Z"
-          },
-          {
-            "title": "fix(ci): select the migration dump by the run's base branch (release/0.7.z)",
-            "url": "https://github.com/guacsec/trustify/pull/2847",
-            "repo": "guacsec/trustify",
-            "number": 2847,
-            "author": "mrizzi",
-            "engaged_at": "2026-11-05T13:51:04Z"
-          },
-          {
-            "title": "build: update from node 22 to node 24",
-            "url": "https://github.com/guacsec/trustify/pull/2822",
-            "repo": "guacsec/trustify",
-            "number": 2822,
-            "author": "helio-frota",
-            "engaged_at": "2026-10-28T14:20:20Z"
-          },
-          {
-            "title": "fix(deps) [backport release/0.4.z] bump axios to 1.20",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1340",
-            "repo": "guacsec/trustify-ui",
-            "number": 1340,
-            "author": "gildub",
-            "engaged_at": "2026-10-22T14:19:09Z"
-          },
-          {
-            "title": "fix(deps): upgrade embedded PostgreSQL crates to 0.22",
-            "url": "https://github.com/guacsec/trustify/pull/2782",
-            "repo": "guacsec/trustify",
-            "number": 2782,
-            "author": "ctron",
-            "engaged_at": "2026-10-22T12:02:51Z"
           }
         ]
       },
@@ -9185,6 +9157,68 @@
         ]
       },
       {
+        "login": "dejanb",
+        "reviews": 7,
+        "prs": [
+          {
+            "title": "fix(cyclonedx): reuse generated node ID for pedigree relationships [Backport release/0.7.z]",
+            "url": "https://github.com/guacsec/trustify/pull/2936",
+            "repo": "guacsec/trustify",
+            "number": 2936,
+            "author": "trustify-ci-bot",
+            "engaged_at": "2026-11-30T12:52:40Z"
+          },
+          {
+            "title": "fix(cyclonedx): reuse generated node ID for pedigree relationships",
+            "url": "https://github.com/guacsec/trustify/pull/2906",
+            "repo": "guacsec/trustify",
+            "number": 2906,
+            "author": "helio-frota",
+            "engaged_at": "2026-11-30T10:58:07Z"
+          },
+          {
+            "title": "fix(purl): preserve advisory-specific recommendations [Backport release/0.7.z]",
+            "url": "https://github.com/guacsec/trustify/pull/2849",
+            "repo": "guacsec/trustify",
+            "number": 2849,
+            "author": "ruromero",
+            "engaged_at": "2026-11-10T10:20:10Z"
+          },
+          {
+            "title": "feat(cyclonedx): adopt the CycloneDX 1.7 model",
+            "url": "https://github.com/guacsec/trustify/pull/2684",
+            "repo": "guacsec/trustify",
+            "number": 2684,
+            "author": "rhredhat",
+            "engaged_at": "2026-10-14T09:31:10Z"
+          },
+          {
+            "title": "chore: upgrade to unreleased csaf-walker 0.20.0",
+            "url": "https://github.com/guacsec/trustify/pull/2760",
+            "repo": "guacsec/trustify",
+            "number": 2760,
+            "author": "ctron",
+            "engaged_at": "2026-10-14T09:31:10Z"
+          },
+          {
+            "title": "chore: replace serde_yaml_ng with serde-saphyr",
+            "url": "https://github.com/guacsec/trustify/pull/2756",
+            "repo": "guacsec/trustify",
+            "number": 2756,
+            "author": "ctron",
+            "engaged_at": "2026-10-13T12:41:48Z"
+          },
+          {
+            "title": "fix: replace deprecated fetch_update with try_update",
+            "url": "https://github.com/guacsec/trustify/pull/2750",
+            "repo": "guacsec/trustify",
+            "number": 2750,
+            "author": "ctron",
+            "engaged_at": "2026-10-13T08:08:07Z"
+          }
+        ]
+      },
+      {
         "login": "carlosthe19916",
         "reviews": 6,
         "prs": [
@@ -9235,52 +9269,6 @@
             "number": 1344,
             "author": "gildub",
             "engaged_at": "2026-10-26T07:42:36Z"
-          }
-        ]
-      },
-      {
-        "login": "dejanb",
-        "reviews": 5,
-        "prs": [
-          {
-            "title": "fix(purl): preserve advisory-specific recommendations [Backport release/0.7.z]",
-            "url": "https://github.com/guacsec/trustify/pull/2849",
-            "repo": "guacsec/trustify",
-            "number": 2849,
-            "author": "ruromero",
-            "engaged_at": "2026-11-10T10:20:10Z"
-          },
-          {
-            "title": "feat(cyclonedx): adopt the CycloneDX 1.7 model",
-            "url": "https://github.com/guacsec/trustify/pull/2684",
-            "repo": "guacsec/trustify",
-            "number": 2684,
-            "author": "rhredhat",
-            "engaged_at": "2026-10-14T09:31:10Z"
-          },
-          {
-            "title": "chore: upgrade to unreleased csaf-walker 0.20.0",
-            "url": "https://github.com/guacsec/trustify/pull/2760",
-            "repo": "guacsec/trustify",
-            "number": 2760,
-            "author": "ctron",
-            "engaged_at": "2026-10-14T09:31:10Z"
-          },
-          {
-            "title": "chore: replace serde_yaml_ng with serde-saphyr",
-            "url": "https://github.com/guacsec/trustify/pull/2756",
-            "repo": "guacsec/trustify",
-            "number": 2756,
-            "author": "ctron",
-            "engaged_at": "2026-10-13T12:41:48Z"
-          },
-          {
-            "title": "fix: replace deprecated fetch_update with try_update",
-            "url": "https://github.com/guacsec/trustify/pull/2750",
-            "repo": "guacsec/trustify",
-            "number": 2750,
-            "author": "ctron",
-            "engaged_at": "2026-10-13T08:08:07Z"
           }
         ]
       },
