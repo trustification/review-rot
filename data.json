@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T02:52:03.672696189Z",
+  "generated_at": "2026-11-30T05:12:20.55949379Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -218,6 +218,50 @@
         "dependencies",
         "javascript"
       ]
+    },
+    {
+      "title": "feat(config): add mvn.includeScopes setting",
+      "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/956",
+      "number": 956,
+      "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+      "author": {
+        "login": "a-oren",
+        "avatar_url": "https://avatars.githubusercontent.com/u/211229840?u=891886a739ebe20ff3e792f2771fe72102297598\u0026v=4"
+      },
+      "created_at": "2026-11-29T12:42:36Z",
+      "updated_at": "2026-11-29T12:45:21Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 8,
+      "labels": []
+    },
+    {
+      "title": "feat(analysis): forward TRUSTIFY_DA_MVN_INCLUDE_SCOPES to the client",
+      "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/957",
+      "number": 957,
+      "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+      "author": {
+        "login": "a-oren",
+        "avatar_url": "https://avatars.githubusercontent.com/u/211229840?u=891886a739ebe20ff3e792f2771fe72102297598\u0026v=4"
+      },
+      "created_at": "2026-11-29T13:25:53Z",
+      "updated_at": "2026-11-29T13:44:45Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 1,
+      "labels": []
     },
     {
       "title": "build(deps): bump codecov/codecov-action from 5 to 7",
@@ -786,6 +830,28 @@
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "feat(maven): apply scope selection to component analysis",
+      "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/702",
+      "number": 702,
+      "repo": "guacsec/trustify-da-javascript-client",
+      "author": {
+        "login": "a-oren",
+        "avatar_url": "https://avatars.githubusercontent.com/u/211229840?u=891886a739ebe20ff3e792f2771fe72102297598\u0026v=4"
+      },
+      "created_at": "2026-11-29T12:23:45Z",
+      "updated_at": "2026-11-29T12:30:41Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 2,
       "labels": []
     },
     {
@@ -1480,6 +1546,72 @@
       ]
     },
     {
+      "title": "fix: compare equal CPE languages correctly",
+      "url": "https://github.com/guacsec/trustify/pull/2932",
+      "number": 2932,
+      "repo": "guacsec/trustify",
+      "author": {
+        "login": "whoalin1",
+        "avatar_url": "https://avatars.githubusercontent.com/u/207920491?v=4"
+      },
+      "created_at": "2026-11-30T02:19:55Z",
+      "updated_at": "2026-11-30T02:32:20Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "fix: preserve escaped CPE wildcard literals",
+      "url": "https://github.com/guacsec/trustify/pull/2933",
+      "number": 2933,
+      "repo": "guacsec/trustify",
+      "author": {
+        "login": "whoalin1",
+        "avatar_url": "https://avatars.githubusercontent.com/u/207920491?v=4"
+      },
+      "created_at": "2026-11-30T03:06:49Z",
+      "updated_at": "2026-11-30T04:27:04Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 2,
+      "labels": []
+    },
+    {
+      "title": "fix: escape PURL values in translated queries",
+      "url": "https://github.com/guacsec/trustify/pull/2934",
+      "number": 2934,
+      "repo": "guacsec/trustify",
+      "author": {
+        "login": "whoalin1",
+        "avatar_url": "https://avatars.githubusercontent.com/u/207920491?v=4"
+      },
+      "created_at": "2026-11-30T03:08:49Z",
+      "updated_at": "2026-11-30T03:22:03Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
       "title": "Appeng 5620",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/316",
       "number": 316,
@@ -1602,7 +1734,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
       },
       "created_at": "2026-11-19T11:34:12Z",
-      "updated_at": "2026-11-26T18:34:07Z",
+      "updated_at": "2026-11-29T20:43:05Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -1655,6 +1787,50 @@
       "size": null,
       "reviews": {
         "approved_count": 1,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "fix: update Go toolset for CVE-2026-97038",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/758",
+      "number": 758,
+      "repo": "RHEcosystemAppEng/exploit-iq-agent",
+      "author": {
+        "login": "TamarW0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/98809100?u=e4eadbc441072bb5e97af40cee9014d45f1f8315\u0026v=4"
+      },
+      "created_at": "2026-11-30T00:19:58Z",
+      "updated_at": "2026-11-30T00:36:15Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "fix: patch npm bundled tar for CVE-2026-73566",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/759",
+      "number": 759,
+      "repo": "RHEcosystemAppEng/exploit-iq-agent",
+      "author": {
+        "login": "TamarW0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/98809100?u=e4eadbc441072bb5e97af40cee9014d45f1f8315\u0026v=4"
+      },
+      "created_at": "2026-11-30T01:45:05Z",
+      "updated_at": "2026-11-30T03:01:01Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 0,
@@ -2541,7 +2717,7 @@
       "labels": []
     },
     {
-      "title": "chore(deps): update operator-3-2-0 to 9f9e375",
+      "title": "chore(deps): update operator-3-2-0 to 57baf59",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/347",
       "number": 347,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
@@ -2550,7 +2726,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
       "created_at": "2026-11-07T04:08:53Z",
-      "updated_at": "2026-11-26T17:56:13Z",
+      "updated_at": "2026-11-28T12:13:19Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -2706,7 +2882,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
       },
       "created_at": "2026-11-19T11:34:13Z",
-      "updated_at": "2026-11-26T18:34:56Z",
+      "updated_at": "2026-11-29T14:23:20Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -2719,16 +2895,16 @@
       "labels": []
     },
     {
-      "title": "chore(deps): update registry.access.redhat.com/ubi9/go-toolset docker digest to 23c7cb1",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/588",
-      "number": 588,
+      "title": "chore(deps): update operator-3-1-1 to 9500770",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/594",
+      "number": 594,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
       "author": {
         "login": "red-hat-konflux-kflux-prd-rh02",
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
-      "created_at": "2026-11-28T00:02:34Z",
-      "updated_at": "2026-11-28T00:02:35Z",
+      "created_at": "2026-11-28T04:19:23Z",
+      "updated_at": "2026-11-28T08:14:38Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -2739,108 +2915,7 @@
       },
       "unresolved_conversations": 0,
       "labels": [
-        "/approve",
-        "/lgtm"
-      ]
-    },
-    {
-      "title": "chore(deps): update registry.access.redhat.com/ubi9/go-toolset docker digest to ecfbfea",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/589",
-      "number": 589,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-11-28T00:02:34Z",
-      "updated_at": "2026-11-28T00:02:35Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "/approve",
-        "/lgtm"
-      ]
-    },
-    {
-      "title": "chore(deps): update konflux references",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/590",
-      "number": 590,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-11-28T00:02:57Z",
-      "updated_at": "2026-11-28T00:02:58Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "/approve",
-        "/lgtm"
-      ]
-    },
-    {
-      "title": "chore(deps): update konflux references",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/591",
-      "number": 591,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-11-28T00:02:57Z",
-      "updated_at": "2026-11-28T00:02:59Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "/approve",
-        "/lgtm"
-      ]
-    },
-    {
-      "title": "chore(deps): update konflux references",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator-fbc/pull/60",
-      "number": 60,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator-fbc",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-11-28T00:02:45Z",
-      "updated_at": "2026-11-28T00:02:46Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "/approve",
-        "/lgtm"
+        "konflux-nudge"
       ]
     },
     {
@@ -3505,12 +3580,36 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-08-30T02:51:10Z",
+    "since": "2026-09-01T05:11:19Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
-        "reviews": 142,
+        "reviews": 139,
         "prs": [
+          {
+            "title": "feat(analysis): forward TRUSTIFY_DA_MVN_INCLUDE_SCOPES to the client",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/957",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 957,
+            "author": "a-oren",
+            "engaged_at": "2026-11-29T13:28:08Z"
+          },
+          {
+            "title": "feat(config): add mvn.includeScopes setting",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/956",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 956,
+            "author": "a-oren",
+            "engaged_at": "2026-11-29T12:45:21Z"
+          },
+          {
+            "title": "feat(maven): apply scope selection to component analysis",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/702",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 702,
+            "author": "a-oren",
+            "engaged_at": "2026-11-29T12:30:41Z"
+          },
           {
             "title": "feat(maven): honor selected scopes in stack analysis",
             "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/701",
@@ -4598,54 +4697,6 @@
             "number": 933,
             "author": "Strum355",
             "engaged_at": "2026-09-01T09:31:13Z"
-          },
-          {
-            "title": "chore: bump javascript-api version",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/932",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 932,
-            "author": "Strum355",
-            "engaged_at": "2026-08-31T16:03:46Z"
-          },
-          {
-            "title": "docs: add image analysis prerequisites and note Windows is unsupported",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/625",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 625,
-            "author": "a-oren",
-            "engaged_at": "2026-08-31T15:31:25Z"
-          },
-          {
-            "title": "docs: note that image analysis is unsupported on Windows",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/931",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 931,
-            "author": "a-oren",
-            "engaged_at": "2026-08-31T13:17:32Z"
-          },
-          {
-            "title": "docs: note that image analysis is unsupported on Windows",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/575",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 575,
-            "author": "a-oren",
-            "engaged_at": "2026-08-31T13:15:47Z"
-          },
-          {
-            "title": "fix(summary): deduplicate CVE IDs across purls in VulnerabilityCounter",
-            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/658",
-            "repo": "guacsec/trustify-dependency-analytics",
-            "number": 658,
-            "author": "ruromero",
-            "engaged_at": "2026-08-31T12:56:11Z"
-          },
-          {
-            "title": "build(deps): bump the github-actions group across 1 directory with 4 updates",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/624",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 624,
-            "author": "dependabot",
-            "engaged_at": "2026-08-31T06:52:02Z"
           }
         ]
       },
@@ -6757,7 +6808,7 @@
       },
       {
         "login": "ruromero",
-        "reviews": 72,
+        "reviews": 67,
         "prs": [
           {
             "title": "refactor(implement-task): restructure the skill and fix its self-verification checks",
@@ -7294,46 +7345,6 @@
             "number": 933,
             "author": "Strum355",
             "engaged_at": "2026-09-01T09:47:37Z"
-          },
-          {
-            "title": "chore: bump javascript-api version",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/932",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 932,
-            "author": "Strum355",
-            "engaged_at": "2026-08-31T16:09:23Z"
-          },
-          {
-            "title": "docs: note that image analysis is unsupported on Windows",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/931",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 931,
-            "author": "a-oren",
-            "engaged_at": "2026-08-31T15:33:31Z"
-          },
-          {
-            "title": "docs: add image analysis prerequisites and note Windows is unsupported",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/625",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 625,
-            "author": "a-oren",
-            "engaged_at": "2026-08-31T15:33:03Z"
-          },
-          {
-            "title": "docs: note that image analysis is unsupported on Windows",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/575",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 575,
-            "author": "a-oren",
-            "engaged_at": "2026-08-31T15:32:28Z"
-          },
-          {
-            "title": "feat: add support for trustify-da-ignore marker for Go/Maven/Gradle/Python",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/623",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 623,
-            "author": "Strum355",
-            "engaged_at": "2026-08-31T08:58:21Z"
           }
         ]
       },
@@ -7697,7 +7708,7 @@
       },
       {
         "login": "Strum355",
-        "reviews": 38,
+        "reviews": 35,
         "prs": [
           {
             "title": "feat(sbom): add feature-gated SBOM generation eg. generate sbom from group, query or analyze/latest/components",
@@ -7978,36 +7989,12 @@
             "number": 627,
             "author": "a-oren",
             "engaged_at": "2026-09-14T09:30:10Z"
-          },
-          {
-            "title": "refactor(cargo): improve lock parse error context and remove dead null-guards",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/622",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 622,
-            "author": "a-oren",
-            "engaged_at": "2026-08-31T14:32:11Z"
-          },
-          {
-            "title": "build(deps): bump undici from 6.27.0 to 6.28.0",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/605",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 605,
-            "author": "dependabot",
-            "engaged_at": "2026-08-31T11:16:24Z"
-          },
-          {
-            "title": "build(deps): bump fast-xml-parser from 5.9.3 to 5.10.1",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/590",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 590,
-            "author": "dependabot",
-            "engaged_at": "2026-08-31T11:16:05Z"
           }
         ]
       },
       {
         "login": "a-oren",
-        "reviews": 28,
+        "reviews": 27,
         "prs": [
           {
             "title": "fix(remediate): cover subproject dependencies when remediating a Gradle catalog",
@@ -8224,14 +8211,6 @@
             "number": 658,
             "author": "ruromero",
             "engaged_at": "2026-09-01T08:27:10Z"
-          },
-          {
-            "title": "feat: add support for trustify-da-ignore marker for Go/Maven/Gradle/Python",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/623",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 623,
-            "author": "Strum355",
-            "engaged_at": "2026-08-31T11:13:50Z"
           }
         ]
       },
@@ -9306,44 +9285,6 @@
         ]
       },
       {
-        "login": "mrrajan",
-        "reviews": 4,
-        "prs": [
-          {
-            "title": "test(e2e): add license export tests for CycloneDX SBOMs",
-            "url": "https://github.com/guacsec/trustify-ui/pull/942",
-            "repo": "guacsec/trustify-ui",
-            "number": 942,
-            "author": "a-oren",
-            "engaged_at": "2026-10-27T08:02:13Z"
-          },
-          {
-            "title": "chore: ignoring auto-generated files from e2e",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1341",
-            "repo": "guacsec/trustify-ui",
-            "number": 1341,
-            "author": "helio-frota",
-            "engaged_at": "2026-10-22T15:08:23Z"
-          },
-          {
-            "title": "fix!: Serve swagger UI on the /openapi endpoint",
-            "url": "https://github.com/guacsec/trustify/pull/2618",
-            "repo": "guacsec/trustify",
-            "number": 2618,
-            "author": "ctron",
-            "engaged_at": "2026-09-03T06:08:42Z"
-          },
-          {
-            "title": "test: add vulnerability correlation test suite (TC-5639)",
-            "url": "https://github.com/guacsec/trustify/pull/2613",
-            "repo": "guacsec/trustify",
-            "number": 2613,
-            "author": "ctron",
-            "engaged_at": "2026-08-31T14:19:59Z"
-          }
-        ]
-      },
-      {
         "login": "vobratil",
         "reviews": 4,
         "prs": [
@@ -9382,32 +9323,32 @@
         ]
       },
       {
-        "login": "vbelouso",
+        "login": "mrrajan",
         "reviews": 3,
         "prs": [
           {
-            "title": "fix(deps): Pin mongodb-driver-core to 5.11.1",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/357",
-            "repo": "RHEcosystemAppEng/exploit-iq-client",
-            "number": 357,
-            "author": "i386x",
-            "engaged_at": "2026-10-13T07:21:13Z"
+            "title": "test(e2e): add license export tests for CycloneDX SBOMs",
+            "url": "https://github.com/guacsec/trustify-ui/pull/942",
+            "repo": "guacsec/trustify-ui",
+            "number": 942,
+            "author": "a-oren",
+            "engaged_at": "2026-10-27T08:02:13Z"
           },
           {
-            "title": "fix TC-5834",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/305",
-            "repo": "RHEcosystemAppEng/exploit-iq-client",
-            "number": 305,
-            "author": "tmihalac",
-            "engaged_at": "2026-09-02T09:34:21Z"
+            "title": "chore: ignoring auto-generated files from e2e",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1341",
+            "repo": "guacsec/trustify-ui",
+            "number": 1341,
+            "author": "helio-frota",
+            "engaged_at": "2026-10-22T15:08:23Z"
           },
           {
-            "title": "Add NetworkPolicy RBAC to CSV",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/110",
-            "repo": "RHEcosystemAppEng/exploit-iq-operator",
-            "number": 110,
-            "author": "tmihalac",
-            "engaged_at": "2026-08-31T11:57:00Z"
+            "title": "fix!: Serve swagger UI on the /openapi endpoint",
+            "url": "https://github.com/guacsec/trustify/pull/2618",
+            "repo": "guacsec/trustify",
+            "number": 2618,
+            "author": "ctron",
+            "engaged_at": "2026-09-03T06:08:42Z"
           }
         ]
       },
@@ -9474,6 +9415,28 @@
             "number": 1238,
             "author": "rh-jfuller",
             "engaged_at": "2026-09-07T18:55:54Z"
+          }
+        ]
+      },
+      {
+        "login": "vbelouso",
+        "reviews": 2,
+        "prs": [
+          {
+            "title": "fix(deps): Pin mongodb-driver-core to 5.11.1",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/357",
+            "repo": "RHEcosystemAppEng/exploit-iq-client",
+            "number": 357,
+            "author": "i386x",
+            "engaged_at": "2026-10-13T07:21:13Z"
+          },
+          {
+            "title": "fix TC-5834",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/305",
+            "repo": "RHEcosystemAppEng/exploit-iq-client",
+            "number": 305,
+            "author": "tmihalac",
+            "engaged_at": "2026-09-02T09:34:21Z"
           }
         ]
       },
