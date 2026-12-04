@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:11:52.837384986Z",
+  "generated_at": "2026-12-04T15:11:55.977592463Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -135,7 +135,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/637557?v=4"
       },
       "created_at": "2026-12-03T10:03:14Z",
-      "updated_at": "2026-12-03T15:06:43Z",
+      "updated_at": "2026-12-04T10:58:13Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -144,7 +144,7 @@
         "approved_count": 0,
         "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 8,
+      "unresolved_conversations": 2,
       "labels": [
         "ok-to-test"
       ]
@@ -172,6 +172,28 @@
       "labels": [
         "ok-to-test"
       ]
+    },
+    {
+      "title": "fix(workflow): replace pull_request_target with manual workflow_dispatch",
+      "url": "https://github.com/RHEcosystemAppEng/sdlc-plugins/pull/396",
+      "number": 396,
+      "repo": "RHEcosystemAppEng/sdlc-plugins",
+      "author": {
+        "login": "mrizzi",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7288588?v=4"
+      },
+      "created_at": "2026-12-04T09:36:27Z",
+      "updated_at": "2026-12-04T11:26:10Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
     },
     {
       "title": "feat: add 'ignore for this file' in notifications",
@@ -940,7 +962,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-02T06:44:31Z",
-      "updated_at": "2026-12-03T06:44:38Z",
+      "updated_at": "2026-12-04T06:43:46Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -1350,31 +1372,6 @@
       "labels": []
     },
     {
-      "title": "fix(ui): add CVE description under the advisory name",
-      "url": "https://github.com/guacsec/trustify-ui/pull/1490",
-      "number": 1490,
-      "repo": "guacsec/trustify-ui",
-      "author": {
-        "login": "gildub",
-        "avatar_url": "https://avatars.githubusercontent.com/u/1901741?u=8c6ef77e56e4cb80d42c3a8a73128e3e150fa61a\u0026v=4"
-      },
-      "created_at": "2026-12-03T14:10:17Z",
-      "updated_at": "2026-12-03T15:07:16Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 1,
-      "labels": [
-        "backport release/0.6.z",
-        "backport release/0.7.z"
-      ]
-    },
-    {
       "title": "test(e2): cryptography UI Tests",
       "url": "https://github.com/guacsec/trustify-ui/pull/1491",
       "number": 1491,
@@ -1384,7 +1381,51 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/41943007?v=4"
       },
       "created_at": "2026-12-03T15:07:07Z",
-      "updated_at": "2026-12-03T18:48:34Z",
+      "updated_at": "2026-12-04T08:28:51Z",
+      "is_draft": true,
+      "is_automated": false,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "fix(remediation): decode PURL versions for table and CSV [Backport release/0.7.z]",
+      "url": "https://github.com/guacsec/trustify-ui/pull/1493",
+      "number": 1493,
+      "repo": "guacsec/trustify-ui",
+      "author": {
+        "login": "ruromero",
+        "avatar_url": "https://avatars.githubusercontent.com/u/637557?v=4"
+      },
+      "created_at": "2026-12-04T08:38:26Z",
+      "updated_at": "2026-12-04T08:49:47Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "fix(ci): adopt shared validated backport workflow",
+      "url": "https://github.com/guacsec/trustify-ui/pull/1495",
+      "number": 1495,
+      "repo": "guacsec/trustify-ui",
+      "author": {
+        "login": "ruromero",
+        "avatar_url": "https://avatars.githubusercontent.com/u/637557?v=4"
+      },
+      "created_at": "2026-12-04T09:28:43Z",
+      "updated_at": "2026-12-04T10:02:05Z",
       "is_draft": true,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -1628,7 +1669,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/86094767?u=ce64dcaa7e6830ae9816eea2488b9817d7db4107\u0026v=4"
       },
       "created_at": "2026-11-18T06:31:11Z",
-      "updated_at": "2026-12-02T08:29:58Z",
+      "updated_at": "2026-12-04T13:00:42Z",
       "is_draft": true,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1762,7 +1803,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/637557?v=4"
       },
       "created_at": "2026-12-02T16:37:45Z",
-      "updated_at": "2026-12-03T15:03:12Z",
+      "updated_at": "2026-12-04T14:03:37Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1771,7 +1812,7 @@
         "approved_count": 0,
         "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 6,
+      "unresolved_conversations": 7,
       "labels": []
     },
     {
@@ -1784,7 +1825,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/1883402?v=4"
       },
       "created_at": "2026-12-03T11:41:43Z",
-      "updated_at": "2026-12-03T13:10:12Z",
+      "updated_at": "2026-12-04T08:05:26Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3239,30 +3280,6 @@
       "labels": []
     },
     {
-      "title": "chore(deps): update operator-3-1-1 to 84579ab",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/594",
-      "number": 594,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-11-28T04:19:23Z",
-      "updated_at": "2026-12-03T09:32:37Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "konflux-nudge"
-      ]
-    },
-    {
       "title": "test: trigger 0.0.4 image build and E2E validation",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/638",
       "number": 638,
@@ -3285,16 +3302,16 @@
       "labels": []
     },
     {
-      "title": "chore(deps): update operator-3-2-0 to 38603b8",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/659",
-      "number": 659,
+      "title": "chore(deps): update operator-3-1-1 to c640a21",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/665",
+      "number": 665,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
       "author": {
         "login": "red-hat-konflux-kflux-prd-rh02",
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
-      "created_at": "2026-12-04T04:29:06Z",
-      "updated_at": "2026-12-04T04:29:07Z",
+      "created_at": "2026-12-04T14:29:27Z",
+      "updated_at": "2026-12-04T14:29:28Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3970,7 +3987,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-05T06:10:47Z",
+    "since": "2026-09-05T15:10:44Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
@@ -5978,7 +5995,7 @@
       },
       {
         "login": "gildub",
-        "reviews": 87,
+        "reviews": 85,
         "prs": [
           {
             "title": "chore(deps): bump @hookform/resolvers from 5.9.1 to 7.0.9",
@@ -6659,29 +6676,21 @@
             "number": 997,
             "author": "carlosthe19916",
             "engaged_at": "2026-09-07T08:35:35Z"
-          },
-          {
-            "title": "chore(deps): bump react-dom and @types/react-dom",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1225",
-            "repo": "guacsec/trustify-ui",
-            "number": 1225,
-            "author": "dependabot",
-            "engaged_at": "2026-09-05T08:09:46Z"
-          },
-          {
-            "title": "chore(openapi): [main] update client/openapi/trustd.yaml",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1187",
-            "repo": "guacsec/trustify-ui",
-            "number": 1187,
-            "author": "trustify-ci-bot",
-            "engaged_at": "2026-09-05T07:48:02Z"
           }
         ]
       },
       {
         "login": "ctron",
-        "reviews": 75,
+        "reviews": 76,
         "prs": [
+          {
+            "title": "perf(corr):  Reduce database work for advisory extraction and correlation pipeline",
+            "url": "https://github.com/guacsec/trustify/pull/2964",
+            "repo": "guacsec/trustify",
+            "number": 2964,
+            "author": "rh-jfuller",
+            "engaged_at": "2026-12-04T11:57:57Z"
+          },
           {
             "title": "fix(security): Cherry-pick roxmltree DoS fix",
             "url": "https://github.com/guacsec/trustify/pull/2963",
@@ -9430,7 +9439,7 @@
             "repo": "guacsec/trustify",
             "number": 2956,
             "author": "ruromero",
-            "engaged_at": "2026-12-03T11:08:39Z"
+            "engaged_at": "2026-12-04T14:03:37Z"
           },
           {
             "title": "fix(evals): reject contradictory native gate judgments",
@@ -9666,8 +9675,16 @@
       },
       {
         "login": "PhilipCattanach",
-        "reviews": 8,
+        "reviews": 9,
         "prs": [
+          {
+            "title": "feat(db): provision databases and importers without psql [Backport release/0.7.z]",
+            "url": "https://github.com/guacsec/trustify/pull/2958",
+            "repo": "guacsec/trustify",
+            "number": 2958,
+            "author": "trustify-ci-bot",
+            "engaged_at": "2026-12-04T08:05:26Z"
+          },
           {
             "title": " fix(corr): Fix legacy RHEL vulnerability applicability for container SBOMs",
             "url": "https://github.com/guacsec/trustify/pull/2897",
