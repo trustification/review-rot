@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:23:45.814176261Z",
+  "generated_at": "2026-12-08T05:46:03.414694766Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1548,7 +1548,7 @@
       "updated_at": "2026-12-07T16:59:00Z",
       "is_draft": true,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -1635,7 +1635,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/6443576?u=4ac721def825b5ea53a02819a1723113e5669855\u0026v=4"
       },
       "created_at": "2026-12-02T12:46:01Z",
-      "updated_at": "2026-12-03T08:51:25Z",
+      "updated_at": "2026-12-07T18:17:40Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1679,7 +1679,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/7237488?v=4"
       },
       "created_at": "2026-12-03T12:28:55Z",
-      "updated_at": "2026-12-07T15:18:57Z",
+      "updated_at": "2026-12-07T17:55:25Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1705,10 +1705,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
       },
       "created_at": "2026-12-07T13:29:29Z",
-      "updated_at": "2026-12-07T13:35:37Z",
+      "updated_at": "2026-12-07T21:16:29Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "approved_count": 1,
@@ -1793,7 +1793,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/111881174?u=12113a59eb316d1e7a1290a3d5c2cfb0b1fe9ff5\u0026v=4"
       },
       "created_at": "2026-10-06T01:05:31Z",
-      "updated_at": "2026-12-07T16:42:34Z",
+      "updated_at": "2026-12-07T19:49:11Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -3314,6 +3314,28 @@
       "labels": []
     },
     {
+      "title": "Update production catalogs for Exploit Intelligence 3.2.0",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator-fbc/pull/69",
+      "number": 69,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator-fbc",
+      "author": {
+        "login": "xinredhat",
+        "avatar_url": "https://avatars.githubusercontent.com/u/53755997?u=28e7d5452d9678da29cc6aeb33de23acd4ff0c60\u0026v=4"
+      },
+      "created_at": "2026-12-08T04:04:16Z",
+      "updated_at": "2026-12-08T04:04:16Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
       "title": "ci: Migrate container image repo to quay.io/ecosystem-appeng",
       "url": "https://github.com/RHEcosystemAppEng/exploitiq-mcp-server/pull/10",
       "number": 10,
@@ -3975,7 +3997,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-08T17:22:44Z",
+    "since": "2026-09-09T05:45:03Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
@@ -7777,7 +7799,7 @@
             "repo": "RHEcosystemAppEng/exploit-iq-agent",
             "number": 406,
             "author": "heatherzh01",
-            "engaged_at": "2026-12-07T16:42:34Z"
+            "engaged_at": "2026-12-07T18:32:13Z"
           },
           {
             "title": "Fix/cves 0.0.4 followup",
@@ -8718,6 +8740,14 @@
         "reviews": 27,
         "prs": [
           {
+            "title": "fix: resolve idna CVE-2024-3651 false negative via Python-scoped reachability gate",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/406",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 406,
+            "author": "heatherzh01",
+            "engaged_at": "2026-12-07T19:49:11Z"
+          },
+          {
             "title": "[TC-7951] Handle Go module resolution failures",
             "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/827",
             "repo": "RHEcosystemAppEng/exploit-iq-agent",
@@ -8844,14 +8874,6 @@
             "number": 270,
             "author": "tmihalac",
             "engaged_at": "2026-10-20T07:15:37Z"
-          },
-          {
-            "title": "fix: resolve idna CVE-2024-3651 false negative via Python-scoped reachability gate",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/406",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 406,
-            "author": "heatherzh01",
-            "engaged_at": "2026-10-14T13:17:16Z"
           },
           {
             "title": "fix: Fixed RPM analysis in vpn env broken",
@@ -9703,8 +9725,16 @@
       },
       {
         "login": "PhilipCattanach",
-        "reviews": 10,
+        "reviews": 11,
         "prs": [
+          {
+            "title": "fix(security): Cherry-pick roxmltree DoS fix",
+            "url": "https://github.com/guacsec/trustify/pull/2963",
+            "repo": "guacsec/trustify",
+            "number": 2963,
+            "author": "i386x",
+            "engaged_at": "2026-12-07T17:55:25Z"
+          },
           {
             "title": "docs: document and validate CycloneDX 1.7 support",
             "url": "https://github.com/guacsec/trustify/pull/2835",
