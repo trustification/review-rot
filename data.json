@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:29:12.174405626Z",
+  "generated_at": "2026-12-09T02:52:23.233461867Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1816,7 +1816,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
       },
       "created_at": "2026-12-08T13:43:20Z",
-      "updated_at": "2026-12-08T14:34:41Z",
+      "updated_at": "2026-12-08T20:09:15Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1848,28 +1848,6 @@
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 1,
-      "labels": []
-    },
-    {
-      "title": "chore: attempt to reduce security warnings on xtask upstream",
-      "url": "https://github.com/guacsec/trustify/pull/2989",
-      "number": 2989,
-      "repo": "guacsec/trustify",
-      "author": {
-        "login": "helio-frota",
-        "avatar_url": "https://avatars.githubusercontent.com/u/6443576?u=4ac721def825b5ea53a02819a1723113e5669855\u0026v=4"
-      },
-      "created_at": "2026-12-08T17:26:09Z",
-      "updated_at": "2026-12-08T17:26:39Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "PENDING",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -1926,7 +1904,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/111881174?u=12113a59eb316d1e7a1290a3d5c2cfb0b1fe9ff5\u0026v=4"
       },
       "created_at": "2026-10-06T01:05:31Z",
-      "updated_at": "2026-12-08T14:39:48Z",
+      "updated_at": "2026-12-08T20:54:13Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -4080,11 +4058,33 @@
         "dependencies",
         "python"
       ]
+    },
+    {
+      "title": "fix: prevent silent zero confusion-matrix results",
+      "url": "https://github.com/RHEcosystemAppEng/exploitiq-tests-automation/pull/53",
+      "number": 53,
+      "repo": "RHEcosystemAppEng/exploitiq-tests-automation",
+      "author": {
+        "login": "tmihalac",
+        "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
+      },
+      "created_at": "2026-12-08T19:19:08Z",
+      "updated_at": "2026-12-08T19:55:48Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": null,
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-09T17:28:03Z",
+    "since": "2026-09-10T02:51:20Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
@@ -7910,7 +7910,7 @@
             "repo": "RHEcosystemAppEng/exploit-iq-agent",
             "number": 406,
             "author": "heatherzh01",
-            "engaged_at": "2026-12-08T14:37:04Z"
+            "engaged_at": "2026-12-08T20:30:43Z"
           },
           {
             "title": "Fix/cves 0.0.4 followup",
