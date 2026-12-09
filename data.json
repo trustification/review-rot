@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:52:23.233461867Z",
+  "generated_at": "2026-12-09T15:45:58.039272908Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1032,7 +1032,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-08T06:43:59Z",
-      "updated_at": "2026-12-08T06:44:01Z",
+      "updated_at": "2026-12-09T06:44:11Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -1455,16 +1455,16 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/1883402?v=4"
       },
       "created_at": "2026-12-08T15:28:00Z",
-      "updated_at": "2026-12-08T15:49:03Z",
+      "updated_at": "2026-12-09T14:46:43Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
-        "outstanding_change_requests_on_head": false
+        "outstanding_change_requests_on_head": true
       },
-      "unresolved_conversations": 3,
+      "unresolved_conversations": 2,
       "labels": []
     },
     {
@@ -1736,77 +1736,6 @@
       ]
     },
     {
-      "title": "feat(db): provision databases and importers without psql [Backport release/0.7.z]",
-      "url": "https://github.com/guacsec/trustify/pull/2958",
-      "number": 2958,
-      "repo": "guacsec/trustify",
-      "author": {
-        "login": "trustify-ci-bot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/1883402?v=4"
-      },
-      "created_at": "2026-12-03T11:41:43Z",
-      "updated_at": "2026-12-04T08:05:26Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 15,
-      "labels": []
-    },
-    {
-      "title": "fix(security): Cherry-pick roxmltree DoS fix",
-      "url": "https://github.com/guacsec/trustify/pull/2963",
-      "number": 2963,
-      "repo": "guacsec/trustify",
-      "author": {
-        "login": "i386x",
-        "avatar_url": "https://avatars.githubusercontent.com/u/7237488?v=4"
-      },
-      "created_at": "2026-12-03T12:28:55Z",
-      "updated_at": "2026-12-08T12:34:09Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 2,
-      "labels": [
-        "backport release/0.4.z",
-        "backport release/0.5.z",
-        "backport release/0.6.z",
-        "backport release/0.7.z"
-      ]
-    },
-    {
-      "title": "chore(ui): relax Monaco dependency pins",
-      "url": "https://github.com/guacsec/trustify/pull/2979",
-      "number": 2979,
-      "repo": "guacsec/trustify",
-      "author": {
-        "login": "ctron",
-        "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
-      },
-      "created_at": "2026-12-07T14:46:26Z",
-      "updated_at": "2026-12-08T14:38:26Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
       "title": "fix(ui): clarify importer run failures",
       "url": "https://github.com/guacsec/trustify/pull/2985",
       "number": 2985,
@@ -1848,6 +1777,72 @@
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 1,
+      "labels": []
+    },
+    {
+      "title": "fix(purl): backport multi-build remediation reports to 0.7.z",
+      "url": "https://github.com/guacsec/trustify/pull/2996",
+      "number": 2996,
+      "repo": "guacsec/trustify",
+      "author": {
+        "login": "ruromero",
+        "avatar_url": "https://avatars.githubusercontent.com/u/637557?v=4"
+      },
+      "created_at": "2026-12-09T14:33:00Z",
+      "updated_at": "2026-12-09T14:39:01Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 8,
+      "labels": []
+    },
+    {
+      "title": "perf(correlation): use partial index for eligible evidence",
+      "url": "https://github.com/guacsec/trustify/pull/2997",
+      "number": 2997,
+      "repo": "guacsec/trustify",
+      "author": {
+        "login": "ctron",
+        "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
+      },
+      "created_at": "2026-12-09T15:20:33Z",
+      "updated_at": "2026-12-09T15:41:46Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 3,
+      "labels": []
+    },
+    {
+      "title": "ci: use more recent macOS and Windows runners",
+      "url": "https://github.com/guacsec/trustify/pull/2999",
+      "number": 2999,
+      "repo": "guacsec/trustify",
+      "author": {
+        "login": "ctron",
+        "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
+      },
+      "created_at": "2026-12-09T15:37:53Z",
+      "updated_at": "2026-12-09T15:39:12Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -1904,7 +1899,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/111881174?u=12113a59eb316d1e7a1290a3d5c2cfb0b1fe9ff5\u0026v=4"
       },
       "created_at": "2026-10-06T01:05:31Z",
-      "updated_at": "2026-12-08T20:54:13Z",
+      "updated_at": "2026-12-09T15:36:06Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -2019,7 +2014,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/98809100?u=e4eadbc441072bb5e97af40cee9014d45f1f8315\u0026v=4"
       },
       "created_at": "2026-11-25T12:23:09Z",
-      "updated_at": "2026-12-01T11:55:41Z",
+      "updated_at": "2026-12-09T15:06:23Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -4084,11 +4079,11 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-10T02:51:20Z",
+    "since": "2026-09-10T15:44:51Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
-        "reviews": 137,
+        "reviews": 135,
         "prs": [
           {
             "title": "[Snyk] Fix for 36 vulnerabilities",
@@ -5169,28 +5164,12 @@
             "number": 635,
             "author": "Strum355",
             "engaged_at": "2026-09-11T12:09:00Z"
-          },
-          {
-            "title": "build(deps): bump js-yaml from 4.3.0 to 4.3.2",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/633",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 633,
-            "author": "dependabot",
-            "engaged_at": "2026-09-10T10:16:53Z"
-          },
-          {
-            "title": "build(deps): bump smol-toml from 1.7.0 to 1.7.1",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/632",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 632,
-            "author": "dependabot",
-            "engaged_at": "2026-09-10T10:16:40Z"
           }
         ]
       },
       {
         "login": "rh-jfuller",
-        "reviews": 107,
+        "reviews": 106,
         "prs": [
           {
             "title": "fix(ci): restrict Matrix notification workflow permissions",
@@ -6039,21 +6018,29 @@
             "number": 2653,
             "author": "ruromero",
             "engaged_at": "2026-09-11T07:57:24Z"
-          },
-          {
-            "title": "fix(ci): fix migration dump branch resolution for commits and merge queues",
-            "url": "https://github.com/guacsec/trustify/pull/2648",
-            "repo": "guacsec/trustify",
-            "number": 2648,
-            "author": "ctron",
-            "engaged_at": "2026-09-10T12:55:12Z"
           }
         ]
       },
       {
         "login": "gildub",
-        "reviews": 90,
+        "reviews": 92,
         "prs": [
+          {
+            "title": "perf(correlation): use partial index for eligible evidence",
+            "url": "https://github.com/guacsec/trustify/pull/2997",
+            "repo": "guacsec/trustify",
+            "number": 2997,
+            "author": "ctron",
+            "engaged_at": "2026-12-09T15:41:46Z"
+          },
+          {
+            "title": "chore(openapi): [main] update client/openapi/trustd.yaml",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1525",
+            "repo": "guacsec/trustify-ui",
+            "number": 1525,
+            "author": "trustify-ci-bot",
+            "engaged_at": "2026-12-09T14:46:43Z"
+          },
           {
             "title": "fix(ci): lint fix found by actionlint tool",
             "url": "https://github.com/guacsec/trustify/pull/2954",
@@ -6778,8 +6765,40 @@
       },
       {
         "login": "ctron",
-        "reviews": 77,
+        "reviews": 79,
         "prs": [
+          {
+            "title": "build(deps): bump the rust-dependencies group with 2 updates",
+            "url": "https://github.com/guacsec/trustify/pull/2991",
+            "repo": "guacsec/trustify",
+            "number": 2991,
+            "author": "dependabot",
+            "engaged_at": "2026-12-09T14:17:36Z"
+          },
+          {
+            "title": "chore(openapi): [main] update client/openapi/trustd.yaml",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1525",
+            "repo": "guacsec/trustify-ui",
+            "number": 1525,
+            "author": "trustify-ci-bot",
+            "engaged_at": "2026-12-09T14:08:14Z"
+          },
+          {
+            "title": "fix(security): Cherry-pick roxmltree DoS fix",
+            "url": "https://github.com/guacsec/trustify/pull/2963",
+            "repo": "guacsec/trustify",
+            "number": 2963,
+            "author": "i386x",
+            "engaged_at": "2026-12-09T08:19:08Z"
+          },
+          {
+            "title": "build(deps): bump taiki-e/install-action from 2.90.14 to 2.90.15 in /.github/actions/setup-console in the github-actions group across 1 directory",
+            "url": "https://github.com/guacsec/trustify/pull/2990",
+            "repo": "guacsec/trustify",
+            "number": 2990,
+            "author": "dependabot",
+            "engaged_at": "2026-12-09T08:15:05Z"
+          },
           {
             "title": "build(deps): bump the rust-dependencies group with 23 updates",
             "url": "https://github.com/guacsec/trustify/pull/2984",
@@ -6819,14 +6838,6 @@
             "number": 2964,
             "author": "rh-jfuller",
             "engaged_at": "2026-12-04T11:57:57Z"
-          },
-          {
-            "title": "fix(security): Cherry-pick roxmltree DoS fix",
-            "url": "https://github.com/guacsec/trustify/pull/2963",
-            "repo": "guacsec/trustify",
-            "number": 2963,
-            "author": "i386x",
-            "engaged_at": "2026-12-03T12:37:29Z"
           },
           {
             "title": "feat(db): provision databases and importers without psql [Backport release/0.7.z]",
@@ -7387,14 +7398,6 @@
             "number": 2632,
             "author": "ruromero",
             "engaged_at": "2026-09-11T13:37:43Z"
-          },
-          {
-            "title": "Fix recursion and migration issue on 0.6.z",
-            "url": "https://github.com/guacsec/trustify/pull/2654",
-            "repo": "guacsec/trustify",
-            "number": 2654,
-            "author": "desmax74",
-            "engaged_at": "2026-09-10T10:50:51Z"
           }
         ]
       },
@@ -7902,7 +7905,7 @@
       },
       {
         "login": "tmihalac",
-        "reviews": 50,
+        "reviews": 49,
         "prs": [
           {
             "title": "fix: harden cross-ecosystem reachability verdicts",
@@ -7910,7 +7913,7 @@
             "repo": "RHEcosystemAppEng/exploit-iq-agent",
             "number": 406,
             "author": "heatherzh01",
-            "engaged_at": "2026-12-08T20:30:43Z"
+            "engaged_at": "2026-12-09T14:00:46Z"
           },
           {
             "title": "Fix/cves 0.0.4 followup",
@@ -8295,21 +8298,21 @@
             "number": 308,
             "author": "TamarW0",
             "engaged_at": "2026-09-15T07:41:15Z"
-          },
-          {
-            "title": "docs: configure Cognito logout path via environment variable",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/346",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 346,
-            "author": "TamarW0",
-            "engaged_at": "2026-09-10T09:14:28Z"
           }
         ]
       },
       {
         "login": "Strum355",
-        "reviews": 35,
+        "reviews": 36,
         "prs": [
+          {
+            "title": "fix(xtask): retry incomplete dump correlation",
+            "url": "https://github.com/guacsec/trustify/pull/2992",
+            "repo": "guacsec/trustify",
+            "number": 2992,
+            "author": "ctron",
+            "engaged_at": "2026-12-09T11:36:22Z"
+          },
           {
             "title": "feat(sbom): add feature-gated SBOM generation eg. generate sbom from group, query or analyze/latest/components",
             "url": "https://github.com/guacsec/trustify/pull/2734",
@@ -8851,20 +8854,20 @@
         "reviews": 28,
         "prs": [
           {
+            "title": "fix: harden cross-ecosystem reachability verdicts",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/406",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 406,
+            "author": "heatherzh01",
+            "engaged_at": "2026-12-09T15:36:06Z"
+          },
+          {
             "title": "feat: accept standard single-image SPDX uploads",
             "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/439",
             "repo": "RHEcosystemAppEng/exploit-iq-client",
             "number": 439,
             "author": "tmihalac",
             "engaged_at": "2026-12-08T10:05:13Z"
-          },
-          {
-            "title": "fix: harden cross-ecosystem reachability verdicts",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/406",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 406,
-            "author": "heatherzh01",
-            "engaged_at": "2026-12-07T19:49:11Z"
           },
           {
             "title": "[TC-7951] Handle Go module resolution failures",
@@ -9078,8 +9081,24 @@
       },
       {
         "login": "helio-frota",
-        "reviews": 24,
+        "reviews": 26,
         "prs": [
+          {
+            "title": "chore(deps): bump react-router and react-router-dom (#1480) [backport release/0.7.z]",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1527",
+            "repo": "guacsec/trustify-ui",
+            "number": 1527,
+            "author": "gildub",
+            "engaged_at": "2026-12-09T14:14:25Z"
+          },
+          {
+            "title": "fix(xtask): retry incomplete dump correlation",
+            "url": "https://github.com/guacsec/trustify/pull/2992",
+            "repo": "guacsec/trustify",
+            "number": 2992,
+            "author": "ctron",
+            "engaged_at": "2026-12-09T11:23:20Z"
+          },
           {
             "title": "build(deps): bump the rust-dependencies group with 23 updates",
             "url": "https://github.com/guacsec/trustify/pull/2984",
@@ -9279,6 +9298,14 @@
         "reviews": 21,
         "prs": [
           {
+            "title": "feat(db): provision databases and importers without psql [Backport release/0.7.z]",
+            "url": "https://github.com/guacsec/trustify/pull/2958",
+            "repo": "guacsec/trustify",
+            "number": 2958,
+            "author": "trustify-ci-bot",
+            "engaged_at": "2026-12-09T13:44:47Z"
+          },
+          {
             "title": "chore(release): prepare 0.6.5",
             "url": "https://github.com/guacsec/trustify/pull/2966",
             "repo": "guacsec/trustify",
@@ -9309,14 +9336,6 @@
             "number": 2960,
             "author": "ctron",
             "engaged_at": "2026-12-03T15:57:28Z"
-          },
-          {
-            "title": "feat(db): provision databases and importers without psql [Backport release/0.7.z]",
-            "url": "https://github.com/guacsec/trustify/pull/2958",
-            "repo": "guacsec/trustify",
-            "number": 2958,
-            "author": "trustify-ci-bot",
-            "engaged_at": "2026-12-03T12:26:58Z"
           },
           {
             "title": "build(deps): refresh lockfile to clear cargo deny advisories",
