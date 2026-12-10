@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:45:58.039272908Z",
+  "generated_at": "2026-12-10T06:01:45.023828328Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -101,16 +101,40 @@
       "labels": []
     },
     {
-      "title": "chore(deps): Bump fullsend-ai/fullsend/.github/workflows/reusable-dispatch.yml from 0.52.0 to 0.57.1",
-      "url": "https://github.com/RHEcosystemAppEng/sdlc-plugins/pull/389",
-      "number": 389,
+      "title": "fix(triage-bug): derive sections from template and report gaps",
+      "url": "https://github.com/RHEcosystemAppEng/sdlc-plugins/pull/394",
+      "number": 394,
+      "repo": "RHEcosystemAppEng/sdlc-plugins",
+      "author": {
+        "login": "ruromero",
+        "avatar_url": "https://avatars.githubusercontent.com/u/637557?v=4"
+      },
+      "created_at": "2026-12-03T10:03:14Z",
+      "updated_at": "2026-12-09T19:11:38Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 2,
+      "labels": [
+        "ok-to-test"
+      ]
+    },
+    {
+      "title": "chore(deps): Bump fullsend-ai/fullsend/.github/workflows/reusable-dispatch.yml from 0.52.0 to 0.58.0",
+      "url": "https://github.com/RHEcosystemAppEng/sdlc-plugins/pull/398",
+      "number": 398,
       "repo": "RHEcosystemAppEng/sdlc-plugins",
       "author": {
         "login": "dependabot",
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
-      "created_at": "2026-11-26T00:44:12Z",
-      "updated_at": "2026-11-26T00:44:16Z",
+      "created_at": "2026-12-10T00:43:19Z",
+      "updated_at": "2026-12-10T00:43:20Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -123,30 +147,6 @@
       "labels": [
         "dependencies",
         "github_actions"
-      ]
-    },
-    {
-      "title": "fix(triage-bug): derive sections from template and report gaps",
-      "url": "https://github.com/RHEcosystemAppEng/sdlc-plugins/pull/394",
-      "number": 394,
-      "repo": "RHEcosystemAppEng/sdlc-plugins",
-      "author": {
-        "login": "ruromero",
-        "avatar_url": "https://avatars.githubusercontent.com/u/637557?v=4"
-      },
-      "created_at": "2026-12-03T10:03:14Z",
-      "updated_at": "2026-12-04T10:58:13Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 2,
-      "labels": [
-        "ok-to-test"
       ]
     },
     {
@@ -1455,16 +1455,38 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/1883402?v=4"
       },
       "created_at": "2026-12-08T15:28:00Z",
-      "updated_at": "2026-12-09T14:46:43Z",
+      "updated_at": "2026-12-09T16:25:50Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": true
+        "approved_count": 1,
+        "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 2,
+      "unresolved_conversations": 1,
+      "labels": []
+    },
+    {
+      "title": "fix(remediation-report): preserve SBOM label identity",
+      "url": "https://github.com/guacsec/trustify-ui/pull/1530",
+      "number": 1530,
+      "repo": "guacsec/trustify-ui",
+      "author": {
+        "login": "ruromero",
+        "avatar_url": "https://avatars.githubusercontent.com/u/637557?v=4"
+      },
+      "created_at": "2026-12-09T16:30:46Z",
+      "updated_at": "2026-12-09T16:47:26Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 1,
       "labels": []
     },
     {
@@ -1789,7 +1811,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/637557?v=4"
       },
       "created_at": "2026-12-09T14:33:00Z",
-      "updated_at": "2026-12-09T14:39:01Z",
+      "updated_at": "2026-12-09T16:43:40Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1811,16 +1833,16 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
       },
       "created_at": "2026-12-09T15:20:33Z",
-      "updated_at": "2026-12-09T15:41:46Z",
+      "updated_at": "2026-12-09T16:01:35Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
       "size": null,
       "reviews": {
-        "approved_count": 0,
+        "approved_count": 1,
         "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 3,
+      "unresolved_conversations": 2,
       "labels": []
     },
     {
@@ -1836,7 +1858,29 @@
       "updated_at": "2026-12-09T15:39:12Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "fix(migration): make advisory.deprecated NOT NULL",
+      "url": "https://github.com/guacsec/trustify/pull/3000",
+      "number": 3000,
+      "repo": "guacsec/trustify",
+      "author": {
+        "login": "ctron",
+        "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
+      },
+      "created_at": "2026-12-09T16:03:59Z",
+      "updated_at": "2026-12-09T16:07:27Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -1899,7 +1943,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/111881174?u=12113a59eb316d1e7a1290a3d5c2cfb0b1fe9ff5\u0026v=4"
       },
       "created_at": "2026-10-06T01:05:31Z",
-      "updated_at": "2026-12-09T15:36:06Z",
+      "updated_at": "2026-12-09T17:50:15Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -3611,31 +3655,6 @@
       ]
     },
     {
-      "title": "Bump jose from 6.2.3 to 6.2.18",
-      "url": "https://github.com/RHEcosystemAppEng/exploitiq-mcp-server/pull/54",
-      "number": 54,
-      "repo": "RHEcosystemAppEng/exploitiq-mcp-server",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-11-26T00:14:34Z",
-      "updated_at": "2026-11-26T00:14:38Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ]
-    },
-    {
       "title": "Bump vitest from 4.1.9 to 5.1.2",
       "url": "https://github.com/RHEcosystemAppEng/exploitiq-mcp-server/pull/55",
       "number": 55,
@@ -3686,19 +3705,19 @@
       ]
     },
     {
-      "title": "Bump ubi9/nodejs-22-minimal from `1d4e4da` to `3f125bf`",
-      "url": "https://github.com/RHEcosystemAppEng/exploitiq-mcp-server/pull/57",
-      "number": 57,
+      "title": "Bump ubi9/nodejs-22-minimal from `1d4e4da` to `4198b37`",
+      "url": "https://github.com/RHEcosystemAppEng/exploitiq-mcp-server/pull/58",
+      "number": 58,
       "repo": "RHEcosystemAppEng/exploitiq-mcp-server",
       "author": {
         "login": "dependabot",
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
-      "created_at": "2026-12-03T03:36:29Z",
-      "updated_at": "2026-12-03T03:36:34Z",
+      "created_at": "2026-12-10T00:13:19Z",
+      "updated_at": "2026-12-10T00:13:21Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "SUCCESS",
+      "ci_status": null,
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -3708,6 +3727,31 @@
       "labels": [
         "dependencies",
         "docker"
+      ]
+    },
+    {
+      "title": "Bump jose from 6.2.3 to 6.3.0",
+      "url": "https://github.com/RHEcosystemAppEng/exploitiq-mcp-server/pull/59",
+      "number": 59,
+      "repo": "RHEcosystemAppEng/exploitiq-mcp-server",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-10T00:13:39Z",
+      "updated_at": "2026-12-10T00:13:40Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": null,
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "javascript"
       ]
     },
     {
@@ -4005,31 +4049,6 @@
       "labels": []
     },
     {
-      "title": "Update pandas requirement from \u003e=2.0.0 to \u003e=3.1.1",
-      "url": "https://github.com/RHEcosystemAppEng/exploitiq-tests-automation/pull/50",
-      "number": 50,
-      "repo": "RHEcosystemAppEng/exploitiq-tests-automation",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-11-12T05:12:25Z",
-      "updated_at": "2026-11-12T05:12:29Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "python"
-      ]
-    },
-    {
       "title": "Update pydantic requirement from \u003e=2.0.0 to \u003e=2.14.4",
       "url": "https://github.com/RHEcosystemAppEng/exploitiq-tests-automation/pull/52",
       "number": 52,
@@ -4075,11 +4094,36 @@
       },
       "unresolved_conversations": 0,
       "labels": []
+    },
+    {
+      "title": "Update pandas requirement from \u003e=2.0.0 to \u003e=3.1.2",
+      "url": "https://github.com/RHEcosystemAppEng/exploitiq-tests-automation/pull/54",
+      "number": 54,
+      "repo": "RHEcosystemAppEng/exploitiq-tests-automation",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-10T05:11:14Z",
+      "updated_at": "2026-12-10T05:11:16Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": null,
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "python"
+      ]
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-10T15:44:51Z",
+    "since": "2026-09-11T06:00:43Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
@@ -6026,20 +6070,20 @@
         "reviews": 92,
         "prs": [
           {
-            "title": "perf(correlation): use partial index for eligible evidence",
-            "url": "https://github.com/guacsec/trustify/pull/2997",
-            "repo": "guacsec/trustify",
-            "number": 2997,
-            "author": "ctron",
-            "engaged_at": "2026-12-09T15:41:46Z"
-          },
-          {
             "title": "chore(openapi): [main] update client/openapi/trustd.yaml",
             "url": "https://github.com/guacsec/trustify-ui/pull/1525",
             "repo": "guacsec/trustify-ui",
             "number": 1525,
             "author": "trustify-ci-bot",
-            "engaged_at": "2026-12-09T14:46:43Z"
+            "engaged_at": "2026-12-09T16:25:50Z"
+          },
+          {
+            "title": "perf(correlation): use partial index for eligible evidence",
+            "url": "https://github.com/guacsec/trustify/pull/2997",
+            "repo": "guacsec/trustify",
+            "number": 2997,
+            "author": "ctron",
+            "engaged_at": "2026-12-09T16:01:35Z"
           },
           {
             "title": "fix(ci): lint fix found by actionlint tool",
@@ -8859,7 +8903,7 @@
             "repo": "RHEcosystemAppEng/exploit-iq-agent",
             "number": 406,
             "author": "heatherzh01",
-            "engaged_at": "2026-12-09T15:36:06Z"
+            "engaged_at": "2026-12-09T17:50:15Z"
           },
           {
             "title": "feat: accept standard single-image SPDX uploads",
