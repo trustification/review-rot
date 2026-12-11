@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:17:07.272022509Z",
+  "generated_at": "2026-12-11T12:12:08.996676034Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1045,16 +1045,16 @@
       "labels": []
     },
     {
-      "title": "build(deps): bump the npm-dependencies group across 1 directory with 13 updates",
-      "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/708",
-      "number": 708,
+      "title": "build(deps): bump the npm-dependencies group across 1 directory with 14 updates",
+      "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/709",
+      "number": 709,
       "repo": "guacsec/trustify-da-javascript-client",
       "author": {
         "login": "dependabot",
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
-      "created_at": "2026-12-10T06:44:00Z",
-      "updated_at": "2026-12-10T06:44:01Z",
+      "created_at": "2026-12-11T06:44:06Z",
+      "updated_at": "2026-12-11T06:44:07Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -1677,10 +1677,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/86094767?u=ce64dcaa7e6830ae9816eea2488b9817d7db4107\u0026v=4"
       },
       "created_at": "2026-11-18T06:31:11Z",
-      "updated_at": "2026-12-07T16:59:00Z",
+      "updated_at": "2026-12-11T12:09:37Z",
       "is_draft": true,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -1767,7 +1767,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/637557?v=4"
       },
       "created_at": "2026-12-09T14:33:00Z",
-      "updated_at": "2026-12-10T17:22:36Z",
+      "updated_at": "2026-12-11T08:22:45Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1778,31 +1778,6 @@
       },
       "unresolved_conversations": 4,
       "labels": []
-    },
-    {
-      "title": "build(deps): bump the rust-dependencies group across 1 directory with 2 updates",
-      "url": "https://github.com/guacsec/trustify/pull/3002",
-      "number": 3002,
-      "repo": "guacsec/trustify",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-10T06:56:37Z",
-      "updated_at": "2026-12-10T15:44:43Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "FAILURE",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "rust"
-      ]
     },
     {
       "title": "perf(correlation): publish SQL-queryable verdicts",
@@ -1827,18 +1802,62 @@
       "labels": []
     },
     {
-      "title": "ci: cache vcpkg OpenSSL builds on Windows",
-      "url": "https://github.com/guacsec/trustify/pull/3004",
-      "number": 3004,
+      "title": "[Backport 0.5.z] fix(security): Cherry-pick roxmltree DoS fix",
+      "url": "https://github.com/guacsec/trustify/pull/3008",
+      "number": 3008,
       "repo": "guacsec/trustify",
       "author": {
-        "login": "helio-frota",
-        "avatar_url": "https://avatars.githubusercontent.com/u/6443576?u=4ac721def825b5ea53a02819a1723113e5669855\u0026v=4"
+        "login": "i386x",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7237488?v=4"
       },
-      "created_at": "2026-12-10T11:57:43Z",
-      "updated_at": "2026-12-10T22:02:17Z",
+      "created_at": "2026-12-10T23:38:44Z",
+      "updated_at": "2026-12-11T10:53:44Z",
       "is_draft": false,
       "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 1,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "[Backport 0.4.z] fix(security): Cherry-pick roxmltree DoS fix",
+      "url": "https://github.com/guacsec/trustify/pull/3009",
+      "number": 3009,
+      "repo": "guacsec/trustify",
+      "author": {
+        "login": "i386x",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7237488?v=4"
+      },
+      "created_at": "2026-12-11T01:33:09Z",
+      "updated_at": "2026-12-11T11:45:48Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 1,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "build(deps): bump the rust-dependencies group across 1 directory with 3 updates",
+      "url": "https://github.com/guacsec/trustify/pull/3010",
+      "number": 3010,
+      "repo": "guacsec/trustify",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-11T06:56:53Z",
+      "updated_at": "2026-12-11T06:56:55Z",
+      "is_draft": false,
+      "is_automated": true,
       "ci_status": "FAILURE",
       "size": null,
       "reviews": {
@@ -1846,25 +1865,28 @@
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 0,
-      "labels": []
+      "labels": [
+        "dependencies",
+        "rust"
+      ]
     },
     {
-      "title": "chore(deps): removing unused dependency pointed by new cargo version",
-      "url": "https://github.com/guacsec/trustify/pull/3006",
-      "number": 3006,
+      "title": "perf(migration): index advisory_vulnerability_score by vulnerability_id",
+      "url": "https://github.com/guacsec/trustify/pull/3011",
+      "number": 3011,
       "repo": "guacsec/trustify",
       "author": {
-        "login": "helio-frota",
-        "avatar_url": "https://avatars.githubusercontent.com/u/6443576?u=4ac721def825b5ea53a02819a1723113e5669855\u0026v=4"
+        "login": "rlang-ta",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275711031?u=d1fdfd526a6b63643027d227cdb97d595b81ce84\u0026v=4"
       },
-      "created_at": "2026-12-10T13:29:46Z",
-      "updated_at": "2026-12-10T18:50:11Z",
+      "created_at": "2026-12-11T08:38:51Z",
+      "updated_at": "2026-12-11T09:46:00Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "approved_count": 1,
+        "approved_count": 0,
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 0,
@@ -3553,31 +3575,6 @@
       ]
     },
     {
-      "title": "chore(deps): update ghcr.io/actions/actions-runner docker tag to v2.339.0",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/694",
-      "number": 694,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-12-10T12:02:43Z",
-      "updated_at": "2026-12-10T20:03:28Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "/approve",
-        "/lgtm"
-      ]
-    },
-    {
       "title": "chore(deps): update operator-3-1-1 to 2a8b090",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/700",
       "number": 700,
@@ -4307,7 +4304,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-11T23:16:02Z",
+    "since": "2026-09-12T12:11:05Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
@@ -9102,6 +9099,244 @@
         ]
       },
       {
+        "login": "helio-frota",
+        "reviews": 29,
+        "prs": [
+          {
+            "title": "[Backport 0.5.z] fix(security): Cherry-pick roxmltree DoS fix",
+            "url": "https://github.com/guacsec/trustify/pull/3008",
+            "repo": "guacsec/trustify",
+            "number": 3008,
+            "author": "i386x",
+            "engaged_at": "2026-12-11T10:53:44Z"
+          },
+          {
+            "title": "[Backport 0.6.z] fix(security): Cherry-pick roxmltree DoS fix",
+            "url": "https://github.com/guacsec/trustify/pull/3007",
+            "repo": "guacsec/trustify",
+            "number": 3007,
+            "author": "i386x",
+            "engaged_at": "2026-12-10T15:01:53Z"
+          },
+          {
+            "title": "[Backport 0.7.z] fix(security): Cherry-pick roxmltree DoS fix",
+            "url": "https://github.com/guacsec/trustify/pull/3005",
+            "repo": "guacsec/trustify",
+            "number": 3005,
+            "author": "i386x",
+            "engaged_at": "2026-12-10T12:52:08Z"
+          },
+          {
+            "title": "chore(deps): bump react-router and react-router-dom (#1480) [backport release/0.7.z]",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1527",
+            "repo": "guacsec/trustify-ui",
+            "number": 1527,
+            "author": "gildub",
+            "engaged_at": "2026-12-09T14:14:25Z"
+          },
+          {
+            "title": "fix(xtask): retry incomplete dump correlation",
+            "url": "https://github.com/guacsec/trustify/pull/2992",
+            "repo": "guacsec/trustify",
+            "number": 2992,
+            "author": "ctron",
+            "engaged_at": "2026-12-09T11:23:20Z"
+          },
+          {
+            "title": "build(deps): bump the rust-dependencies group with 23 updates",
+            "url": "https://github.com/guacsec/trustify/pull/2984",
+            "repo": "guacsec/trustify",
+            "number": 2984,
+            "author": "dependabot",
+            "engaged_at": "2026-12-08T16:16:48Z"
+          },
+          {
+            "title": "chore(deps): update Cargo dependencies",
+            "url": "https://github.com/guacsec/trustify/pull/2978",
+            "repo": "guacsec/trustify",
+            "number": 2978,
+            "author": "ctron",
+            "engaged_at": "2026-12-07T13:35:37Z"
+          },
+          {
+            "title": "fix(crypto): UI check package has purl",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1515",
+            "repo": "guacsec/trustify-ui",
+            "number": 1515,
+            "author": "gildub",
+            "engaged_at": "2026-12-07T11:03:23Z"
+          },
+          {
+            "title": "test(e2): cryptography UI Tests",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1491",
+            "repo": "guacsec/trustify-ui",
+            "number": 1491,
+            "author": "vobratil",
+            "engaged_at": "2026-12-03T18:48:34Z"
+          },
+          {
+            "title": "ci: notify Matrix when the latest-release audit fails",
+            "url": "https://github.com/guacsec/trustify/pull/2939",
+            "repo": "guacsec/trustify",
+            "number": 2939,
+            "author": "ctron",
+            "engaged_at": "2026-12-02T12:23:58Z"
+          },
+          {
+            "title": "build(deps): refresh lockfile to clear cargo deny advisories",
+            "url": "https://github.com/guacsec/trustify/pull/2938",
+            "repo": "guacsec/trustify",
+            "number": 2938,
+            "author": "ctron",
+            "engaged_at": "2026-11-30T14:44:57Z"
+          },
+          {
+            "title": "fix(analysis): tolerate NULL sbom.published when loading graphs",
+            "url": "https://github.com/guacsec/trustify/pull/2925",
+            "repo": "guacsec/trustify",
+            "number": 2925,
+            "author": "Strum355",
+            "engaged_at": "2026-11-26T16:44:38Z"
+          },
+          {
+            "title": "build(deps): bump embedded PostgreSQL to 17.11.1",
+            "url": "https://github.com/guacsec/trustify/pull/2924",
+            "repo": "guacsec/trustify",
+            "number": 2924,
+            "author": "ctron",
+            "engaged_at": "2026-11-26T16:02:53Z"
+          },
+          {
+            "title": "chore: migrate remaining container bases to UBI 10 and use Micro runtime",
+            "url": "https://github.com/guacsec/trustify/pull/2917",
+            "repo": "guacsec/trustify",
+            "number": 2917,
+            "author": "ctron",
+            "engaged_at": "2026-11-25T14:10:17Z"
+          },
+          {
+            "title": "fix: don't discard returned exit codes",
+            "url": "https://github.com/guacsec/trustify/pull/2905",
+            "repo": "guacsec/trustify",
+            "number": 2905,
+            "author": "ctron",
+            "engaged_at": "2026-11-23T14:24:04Z"
+          },
+          {
+            "title": "fix(crypto): filter packages for crypto asset",
+            "url": "https://github.com/guacsec/trustify/pull/2895",
+            "repo": "guacsec/trustify",
+            "number": 2895,
+            "author": "gildub",
+            "engaged_at": "2026-11-18T12:46:23Z"
+          },
+          {
+            "title": "ci: remove dead deploy job from latest-release workflow",
+            "url": "https://github.com/guacsec/trustify/pull/2896",
+            "repo": "guacsec/trustify",
+            "number": 2896,
+            "author": "dejanb",
+            "engaged_at": "2026-11-18T10:56:59Z"
+          },
+          {
+            "title": "fix(perf): reduce vulnerability-to-SBOM backlink query cost",
+            "url": "https://github.com/guacsec/trustify/pull/2890",
+            "repo": "guacsec/trustify",
+            "number": 2890,
+            "author": "rh-jfuller",
+            "engaged_at": "2026-11-16T15:35:31Z"
+          },
+          {
+            "title": "chores(deps) cleansing",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1429",
+            "repo": "guacsec/trustify-ui",
+            "number": 1429,
+            "author": "gildub",
+            "engaged_at": "2026-11-12T21:06:17Z"
+          },
+          {
+            "title": "ci: optimize rust-cache to prevent thrashing and improve hit rates",
+            "url": "https://github.com/guacsec/trustify/pull/2854",
+            "repo": "guacsec/trustify",
+            "number": 2854,
+            "author": "Strum355",
+            "engaged_at": "2026-11-07T10:04:30Z"
+          },
+          {
+            "title": "docs(ui): start PostgreSQL before running the console",
+            "url": "https://github.com/guacsec/trustify/pull/2831",
+            "repo": "guacsec/trustify",
+            "number": 2831,
+            "author": "ctron",
+            "engaged_at": "2026-10-30T14:56:46Z"
+          },
+          {
+            "title": "fix(docs): update CONVENTIONS.md server references to dev-server",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1389",
+            "repo": "guacsec/trustify-ui",
+            "number": 1389,
+            "author": "gildub",
+            "engaged_at": "2026-10-26T14:29:50Z"
+          },
+          {
+            "title": "chore(deps): fix npm audit vulnerabilities",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1367",
+            "repo": "guacsec/trustify-ui",
+            "number": 1367,
+            "author": "gildub",
+            "engaged_at": "2026-10-24T10:13:03Z"
+          },
+          {
+            "title": "test(api): add API tests for importers",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1219",
+            "repo": "guacsec/trustify-ui",
+            "number": 1219,
+            "author": "matejnesuta",
+            "engaged_at": "2026-10-24T09:17:51Z"
+          },
+          {
+            "title": "fix(deps): upgrade embedded PostgreSQL crates to 0.22",
+            "url": "https://github.com/guacsec/trustify/pull/2782",
+            "repo": "guacsec/trustify",
+            "number": 2782,
+            "author": "ctron",
+            "engaged_at": "2026-10-22T11:57:50Z"
+          },
+          {
+            "title": "fix(CI): write permissions for packages",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1285",
+            "repo": "guacsec/trustify-ui",
+            "number": 1285,
+            "author": "gildub",
+            "engaged_at": "2026-09-25T12:44:28Z"
+          },
+          {
+            "title": "chore(openapi): [release/0.6.z] update client/openapi/trustd.yaml",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1277",
+            "repo": "guacsec/trustify-ui",
+            "number": 1277,
+            "author": "trustify-ci-bot",
+            "engaged_at": "2026-09-23T13:51:42Z"
+          },
+          {
+            "title": "fix(upload): get duplicated warning",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1265",
+            "repo": "guacsec/trustify-ui",
+            "number": 1265,
+            "author": "gildub",
+            "engaged_at": "2026-09-21T14:01:09Z"
+          },
+          {
+            "title": "build(deps): bump Antora and js-yaml in docs book",
+            "url": "https://github.com/guacsec/trustify/pull/2677",
+            "repo": "guacsec/trustify",
+            "number": 2677,
+            "author": "rh-jfuller",
+            "engaged_at": "2026-09-21T11:22:54Z"
+          }
+        ]
+      },
+      {
         "login": "TamarW0",
         "reviews": 28,
         "prs": [
@@ -9328,236 +9563,6 @@
             "number": 153,
             "author": "tmihalac",
             "engaged_at": "2026-09-16T13:40:01Z"
-          }
-        ]
-      },
-      {
-        "login": "helio-frota",
-        "reviews": 28,
-        "prs": [
-          {
-            "title": "[Backport 0.6.z] fix(security): Cherry-pick roxmltree DoS fix",
-            "url": "https://github.com/guacsec/trustify/pull/3007",
-            "repo": "guacsec/trustify",
-            "number": 3007,
-            "author": "i386x",
-            "engaged_at": "2026-12-10T15:01:53Z"
-          },
-          {
-            "title": "[Backport 0.7.z] fix(security): Cherry-pick roxmltree DoS fix",
-            "url": "https://github.com/guacsec/trustify/pull/3005",
-            "repo": "guacsec/trustify",
-            "number": 3005,
-            "author": "i386x",
-            "engaged_at": "2026-12-10T12:52:08Z"
-          },
-          {
-            "title": "chore(deps): bump react-router and react-router-dom (#1480) [backport release/0.7.z]",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1527",
-            "repo": "guacsec/trustify-ui",
-            "number": 1527,
-            "author": "gildub",
-            "engaged_at": "2026-12-09T14:14:25Z"
-          },
-          {
-            "title": "fix(xtask): retry incomplete dump correlation",
-            "url": "https://github.com/guacsec/trustify/pull/2992",
-            "repo": "guacsec/trustify",
-            "number": 2992,
-            "author": "ctron",
-            "engaged_at": "2026-12-09T11:23:20Z"
-          },
-          {
-            "title": "build(deps): bump the rust-dependencies group with 23 updates",
-            "url": "https://github.com/guacsec/trustify/pull/2984",
-            "repo": "guacsec/trustify",
-            "number": 2984,
-            "author": "dependabot",
-            "engaged_at": "2026-12-08T16:16:48Z"
-          },
-          {
-            "title": "chore(deps): update Cargo dependencies",
-            "url": "https://github.com/guacsec/trustify/pull/2978",
-            "repo": "guacsec/trustify",
-            "number": 2978,
-            "author": "ctron",
-            "engaged_at": "2026-12-07T13:35:37Z"
-          },
-          {
-            "title": "fix(crypto): UI check package has purl",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1515",
-            "repo": "guacsec/trustify-ui",
-            "number": 1515,
-            "author": "gildub",
-            "engaged_at": "2026-12-07T11:03:23Z"
-          },
-          {
-            "title": "test(e2): cryptography UI Tests",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1491",
-            "repo": "guacsec/trustify-ui",
-            "number": 1491,
-            "author": "vobratil",
-            "engaged_at": "2026-12-03T18:48:34Z"
-          },
-          {
-            "title": "ci: notify Matrix when the latest-release audit fails",
-            "url": "https://github.com/guacsec/trustify/pull/2939",
-            "repo": "guacsec/trustify",
-            "number": 2939,
-            "author": "ctron",
-            "engaged_at": "2026-12-02T12:23:58Z"
-          },
-          {
-            "title": "build(deps): refresh lockfile to clear cargo deny advisories",
-            "url": "https://github.com/guacsec/trustify/pull/2938",
-            "repo": "guacsec/trustify",
-            "number": 2938,
-            "author": "ctron",
-            "engaged_at": "2026-11-30T14:44:57Z"
-          },
-          {
-            "title": "fix(analysis): tolerate NULL sbom.published when loading graphs",
-            "url": "https://github.com/guacsec/trustify/pull/2925",
-            "repo": "guacsec/trustify",
-            "number": 2925,
-            "author": "Strum355",
-            "engaged_at": "2026-11-26T16:44:38Z"
-          },
-          {
-            "title": "build(deps): bump embedded PostgreSQL to 17.11.1",
-            "url": "https://github.com/guacsec/trustify/pull/2924",
-            "repo": "guacsec/trustify",
-            "number": 2924,
-            "author": "ctron",
-            "engaged_at": "2026-11-26T16:02:53Z"
-          },
-          {
-            "title": "chore: migrate remaining container bases to UBI 10 and use Micro runtime",
-            "url": "https://github.com/guacsec/trustify/pull/2917",
-            "repo": "guacsec/trustify",
-            "number": 2917,
-            "author": "ctron",
-            "engaged_at": "2026-11-25T14:10:17Z"
-          },
-          {
-            "title": "fix: don't discard returned exit codes",
-            "url": "https://github.com/guacsec/trustify/pull/2905",
-            "repo": "guacsec/trustify",
-            "number": 2905,
-            "author": "ctron",
-            "engaged_at": "2026-11-23T14:24:04Z"
-          },
-          {
-            "title": "fix(crypto): filter packages for crypto asset",
-            "url": "https://github.com/guacsec/trustify/pull/2895",
-            "repo": "guacsec/trustify",
-            "number": 2895,
-            "author": "gildub",
-            "engaged_at": "2026-11-18T12:46:23Z"
-          },
-          {
-            "title": "ci: remove dead deploy job from latest-release workflow",
-            "url": "https://github.com/guacsec/trustify/pull/2896",
-            "repo": "guacsec/trustify",
-            "number": 2896,
-            "author": "dejanb",
-            "engaged_at": "2026-11-18T10:56:59Z"
-          },
-          {
-            "title": "fix(perf): reduce vulnerability-to-SBOM backlink query cost",
-            "url": "https://github.com/guacsec/trustify/pull/2890",
-            "repo": "guacsec/trustify",
-            "number": 2890,
-            "author": "rh-jfuller",
-            "engaged_at": "2026-11-16T15:35:31Z"
-          },
-          {
-            "title": "chores(deps) cleansing",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1429",
-            "repo": "guacsec/trustify-ui",
-            "number": 1429,
-            "author": "gildub",
-            "engaged_at": "2026-11-12T21:06:17Z"
-          },
-          {
-            "title": "ci: optimize rust-cache to prevent thrashing and improve hit rates",
-            "url": "https://github.com/guacsec/trustify/pull/2854",
-            "repo": "guacsec/trustify",
-            "number": 2854,
-            "author": "Strum355",
-            "engaged_at": "2026-11-07T10:04:30Z"
-          },
-          {
-            "title": "docs(ui): start PostgreSQL before running the console",
-            "url": "https://github.com/guacsec/trustify/pull/2831",
-            "repo": "guacsec/trustify",
-            "number": 2831,
-            "author": "ctron",
-            "engaged_at": "2026-10-30T14:56:46Z"
-          },
-          {
-            "title": "fix(docs): update CONVENTIONS.md server references to dev-server",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1389",
-            "repo": "guacsec/trustify-ui",
-            "number": 1389,
-            "author": "gildub",
-            "engaged_at": "2026-10-26T14:29:50Z"
-          },
-          {
-            "title": "chore(deps): fix npm audit vulnerabilities",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1367",
-            "repo": "guacsec/trustify-ui",
-            "number": 1367,
-            "author": "gildub",
-            "engaged_at": "2026-10-24T10:13:03Z"
-          },
-          {
-            "title": "test(api): add API tests for importers",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1219",
-            "repo": "guacsec/trustify-ui",
-            "number": 1219,
-            "author": "matejnesuta",
-            "engaged_at": "2026-10-24T09:17:51Z"
-          },
-          {
-            "title": "fix(deps): upgrade embedded PostgreSQL crates to 0.22",
-            "url": "https://github.com/guacsec/trustify/pull/2782",
-            "repo": "guacsec/trustify",
-            "number": 2782,
-            "author": "ctron",
-            "engaged_at": "2026-10-22T11:57:50Z"
-          },
-          {
-            "title": "fix(CI): write permissions for packages",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1285",
-            "repo": "guacsec/trustify-ui",
-            "number": 1285,
-            "author": "gildub",
-            "engaged_at": "2026-09-25T12:44:28Z"
-          },
-          {
-            "title": "chore(openapi): [release/0.6.z] update client/openapi/trustd.yaml",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1277",
-            "repo": "guacsec/trustify-ui",
-            "number": 1277,
-            "author": "trustify-ci-bot",
-            "engaged_at": "2026-09-23T13:51:42Z"
-          },
-          {
-            "title": "fix(upload): get duplicated warning",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1265",
-            "repo": "guacsec/trustify-ui",
-            "number": 1265,
-            "author": "gildub",
-            "engaged_at": "2026-09-21T14:01:09Z"
-          },
-          {
-            "title": "build(deps): bump Antora and js-yaml in docs book",
-            "url": "https://github.com/guacsec/trustify/pull/2677",
-            "repo": "guacsec/trustify",
-            "number": 2677,
-            "author": "rh-jfuller",
-            "engaged_at": "2026-09-21T11:22:54Z"
           }
         ]
       },
@@ -10448,6 +10453,36 @@
         ]
       },
       {
+        "login": "ptomanRH",
+        "reviews": 3,
+        "prs": [
+          {
+            "title": "[Backport 0.4.z] fix(security): Cherry-pick roxmltree DoS fix",
+            "url": "https://github.com/guacsec/trustify/pull/3009",
+            "repo": "guacsec/trustify",
+            "number": 3009,
+            "author": "i386x",
+            "engaged_at": "2026-12-11T11:45:48Z"
+          },
+          {
+            "title": "feat: accept standard single-image SPDX uploads",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/439",
+            "repo": "RHEcosystemAppEng/exploit-iq-client",
+            "number": 439,
+            "author": "tmihalac",
+            "engaged_at": "2026-12-08T10:17:06Z"
+          },
+          {
+            "title": "update component refs",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/156",
+            "repo": "RHEcosystemAppEng/exploit-iq-operator",
+            "number": 156,
+            "author": "m-brophy",
+            "engaged_at": "2026-09-17T10:09:01Z"
+          }
+        ]
+      },
+      {
         "login": "heatherzh01",
         "reviews": 2,
         "prs": [
@@ -10488,28 +10523,6 @@
             "number": 942,
             "author": "a-oren",
             "engaged_at": "2026-10-05T16:17:30Z"
-          }
-        ]
-      },
-      {
-        "login": "ptomanRH",
-        "reviews": 2,
-        "prs": [
-          {
-            "title": "feat: accept standard single-image SPDX uploads",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/439",
-            "repo": "RHEcosystemAppEng/exploit-iq-client",
-            "number": 439,
-            "author": "tmihalac",
-            "engaged_at": "2026-12-08T10:17:06Z"
-          },
-          {
-            "title": "update component refs",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/156",
-            "repo": "RHEcosystemAppEng/exploit-iq-operator",
-            "number": 156,
-            "author": "m-brophy",
-            "engaged_at": "2026-09-17T10:09:01Z"
           }
         ]
       },
