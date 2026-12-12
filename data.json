@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:12:08.996676034Z",
+  "generated_at": "2026-12-12T06:02:29.048614219Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1477,7 +1477,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/637557?v=4"
       },
       "created_at": "2026-12-09T16:30:46Z",
-      "updated_at": "2026-12-10T10:39:33Z",
+      "updated_at": "2026-12-11T13:59:31Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1487,6 +1487,28 @@
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 1,
+      "labels": []
+    },
+    {
+      "title": "chore(openapi): [release/0.7.z] update client/openapi/trustd.yaml",
+      "url": "https://github.com/guacsec/trustify-ui/pull/1535",
+      "number": 1535,
+      "repo": "guacsec/trustify-ui",
+      "author": {
+        "login": "trustify-ci-bot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/1883402?v=4"
+      },
+      "created_at": "2026-12-11T15:00:21Z",
+      "updated_at": "2026-12-11T15:03:48Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 2,
       "labels": []
     },
     {
@@ -1680,7 +1702,7 @@
       "updated_at": "2026-12-11T12:09:37Z",
       "is_draft": true,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -1758,28 +1780,6 @@
       "labels": []
     },
     {
-      "title": "fix(purl): backport multi-build remediation reports to 0.7.z",
-      "url": "https://github.com/guacsec/trustify/pull/2996",
-      "number": 2996,
-      "repo": "guacsec/trustify",
-      "author": {
-        "login": "ruromero",
-        "avatar_url": "https://avatars.githubusercontent.com/u/637557?v=4"
-      },
-      "created_at": "2026-12-09T14:33:00Z",
-      "updated_at": "2026-12-11T08:22:45Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 4,
-      "labels": []
-    },
-    {
       "title": "perf(correlation): publish SQL-queryable verdicts",
       "url": "https://github.com/guacsec/trustify/pull/3003",
       "number": 3003,
@@ -1799,50 +1799,6 @@
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 4,
-      "labels": []
-    },
-    {
-      "title": "[Backport 0.5.z] fix(security): Cherry-pick roxmltree DoS fix",
-      "url": "https://github.com/guacsec/trustify/pull/3008",
-      "number": 3008,
-      "repo": "guacsec/trustify",
-      "author": {
-        "login": "i386x",
-        "avatar_url": "https://avatars.githubusercontent.com/u/7237488?v=4"
-      },
-      "created_at": "2026-12-10T23:38:44Z",
-      "updated_at": "2026-12-11T10:53:44Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 1,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "[Backport 0.4.z] fix(security): Cherry-pick roxmltree DoS fix",
-      "url": "https://github.com/guacsec/trustify/pull/3009",
-      "number": 3009,
-      "repo": "guacsec/trustify",
-      "author": {
-        "login": "i386x",
-        "avatar_url": "https://avatars.githubusercontent.com/u/7237488?v=4"
-      },
-      "created_at": "2026-12-11T01:33:09Z",
-      "updated_at": "2026-12-11T11:45:48Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 1,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -3551,7 +3507,7 @@
       "labels": []
     },
     {
-      "title": "chore(deps): update operator-3-2-0 to 64b8d8d",
+      "title": "chore(deps): update operator-3-2-0 to 538f598",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/691",
       "number": 691,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
@@ -3560,7 +3516,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
       "created_at": "2026-12-07T16:08:40Z",
-      "updated_at": "2026-12-10T20:11:28Z",
+      "updated_at": "2026-12-12T04:11:53Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3575,7 +3531,7 @@
       ]
     },
     {
-      "title": "chore(deps): update operator-3-1-1 to 2a8b090",
+      "title": "chore(deps): update operator-3-1-1 to 118fd1b",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/700",
       "number": 700,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
@@ -3584,7 +3540,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
       "created_at": "2026-12-10T20:10:23Z",
-      "updated_at": "2026-12-10T20:10:24Z",
+      "updated_at": "2026-12-12T04:10:32Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3596,6 +3552,81 @@
       "unresolved_conversations": 0,
       "labels": [
         "konflux-nudge"
+      ]
+    },
+    {
+      "title": "chore(deps): update konflux references",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/701",
+      "number": 701,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "red-hat-konflux-kflux-prd-rh02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
+      },
+      "created_at": "2026-12-12T00:03:06Z",
+      "updated_at": "2026-12-12T04:04:51Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "/approve",
+        "/lgtm"
+      ]
+    },
+    {
+      "title": "chore(deps): update konflux references",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/702",
+      "number": 702,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "red-hat-konflux-kflux-prd-rh02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
+      },
+      "created_at": "2026-12-12T00:03:07Z",
+      "updated_at": "2026-12-12T04:03:04Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "/approve",
+        "/lgtm"
+      ]
+    },
+    {
+      "title": "chore(deps): update konflux references",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/703",
+      "number": 703,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "red-hat-konflux-kflux-prd-rh02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
+      },
+      "created_at": "2026-12-12T00:03:09Z",
+      "updated_at": "2026-12-12T04:03:13Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "/approve",
+        "/lgtm"
       ]
     },
     {
@@ -3619,6 +3650,31 @@
       },
       "unresolved_conversations": 0,
       "labels": []
+    },
+    {
+      "title": "Update Konflux references",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator-fbc/pull/71",
+      "number": 71,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator-fbc",
+      "author": {
+        "login": "red-hat-konflux-kflux-prd-rh02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
+      },
+      "created_at": "2026-12-12T00:03:01Z",
+      "updated_at": "2026-12-12T00:03:03Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "/approve",
+        "/lgtm"
+      ]
     },
     {
       "title": "ci: Migrate container image repo to quay.io/ecosystem-appeng",
@@ -4304,7 +4360,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-12T12:11:05Z",
+    "since": "2026-09-13T06:01:28Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
@@ -9916,7 +9972,7 @@
             "repo": "guacsec/trustify",
             "number": 2996,
             "author": "ruromero",
-            "engaged_at": "2026-12-10T11:38:43Z"
+            "engaged_at": "2026-12-11T13:49:18Z"
           },
           {
             "title": "docs: document batched dependency update policy",
