@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:34:27.142125699Z",
+  "generated_at": "2026-12-16T22:51:08.392287591Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1142,16 +1142,16 @@
       ]
     },
     {
-      "title": "build(release): add backend release workflow",
-      "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/692",
-      "number": 692,
+      "title": "fix(release): publish from protected main",
+      "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/700",
+      "number": 700,
       "repo": "guacsec/trustify-dependency-analytics",
       "author": {
-        "login": "a-oren",
-        "avatar_url": "https://avatars.githubusercontent.com/u/211229840?u=891886a739ebe20ff3e792f2771fe72102297598\u0026v=4"
+        "login": "ruromero",
+        "avatar_url": "https://avatars.githubusercontent.com/u/637557?v=4"
       },
-      "created_at": "2026-12-07T08:43:21Z",
-      "updated_at": "2026-12-16T14:59:04Z",
+      "created_at": "2026-12-16T18:47:49Z",
+      "updated_at": "2026-12-16T22:39:03Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1160,33 +1160,8 @@
         "approved_count": 0,
         "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 20,
-      "labels": []
-    },
-    {
-      "title": "build(deps): bump semver from 6.3.1 to 6.3.2 in /ui",
-      "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/698",
-      "number": 698,
-      "repo": "guacsec/trustify-dependency-analytics",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-16T07:41:19Z",
-      "updated_at": "2026-12-16T09:36:28Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 1,
-        "outstanding_change_requests_on_head": false
-      },
       "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ]
+      "labels": []
     },
     {
       "title": "test(e2e): Add SBOM and Advisory Upload tests",
@@ -1954,7 +1929,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/6443576?u=4ac721def825b5ea53a02819a1723113e5669855\u0026v=4"
       },
       "created_at": "2026-12-15T20:35:00Z",
-      "updated_at": "2026-12-16T11:38:00Z",
+      "updated_at": "2026-12-16T17:51:58Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -2014,28 +1989,6 @@
       ]
     },
     {
-      "title": "fix(auth): fall back to issuer-relative OIDC discovery after HTTP 4xx",
-      "url": "https://github.com/guacsec/trustify/pull/3038",
-      "number": 3038,
-      "repo": "guacsec/trustify",
-      "author": {
-        "login": "ctron",
-        "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
-      },
-      "created_at": "2026-12-16T10:30:18Z",
-      "updated_at": "2026-12-16T14:21:34Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
       "title": "chore: remove the install-action hash to avoid future dependabot updates",
       "url": "https://github.com/guacsec/trustify/pull/3039",
       "number": 3039,
@@ -2045,7 +1998,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/6443576?u=4ac721def825b5ea53a02819a1723113e5669855\u0026v=4"
       },
       "created_at": "2026-12-16T12:57:53Z",
-      "updated_at": "2026-12-16T13:09:23Z",
+      "updated_at": "2026-12-16T17:51:53Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -2183,7 +2136,7 @@
       "updated_at": "2026-12-16T15:07:53Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -2386,7 +2339,7 @@
       "updated_at": "2026-12-16T15:03:17Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -3562,7 +3515,7 @@
       "labels": []
     },
     {
-      "title": "chore(deps): update operator-3-2-0 to 3a0cb30",
+      "title": "chore(deps): update operator-3-2-0 to 63e435b",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/691",
       "number": 691,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
@@ -3571,7 +3524,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
       "created_at": "2026-12-07T16:08:40Z",
-      "updated_at": "2026-12-16T04:09:23Z",
+      "updated_at": "2026-12-16T20:15:25Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3676,16 +3629,16 @@
       ]
     },
     {
-      "title": "chore(deps): update konflux references to 143132d",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/759",
-      "number": 759,
+      "title": "chore(deps): update konflux references",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/763",
+      "number": 763,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
       "author": {
         "login": "red-hat-konflux-kflux-prd-rh02",
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
-      "created_at": "2026-12-16T12:03:18Z",
-      "updated_at": "2026-12-16T12:03:19Z",
+      "created_at": "2026-12-16T20:02:51Z",
+      "updated_at": "2026-12-16T20:02:52Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3701,16 +3654,91 @@
       ]
     },
     {
-      "title": "chore(deps): update konflux references to 143132d",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/760",
-      "number": 760,
+      "title": "chore(deps): update konflux references",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/764",
+      "number": 764,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
       "author": {
         "login": "red-hat-konflux-kflux-prd-rh02",
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
-      "created_at": "2026-12-16T12:03:19Z",
-      "updated_at": "2026-12-16T12:03:22Z",
+      "created_at": "2026-12-16T20:02:51Z",
+      "updated_at": "2026-12-16T20:03:40Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "/approve",
+        "/lgtm"
+      ]
+    },
+    {
+      "title": "chore(deps): update registry.access.redhat.com/ubi9/go-toolset docker digest to 73d40ef",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/765",
+      "number": 765,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "red-hat-konflux-kflux-prd-rh02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
+      },
+      "created_at": "2026-12-16T20:03:01Z",
+      "updated_at": "2026-12-16T20:03:02Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "/approve",
+        "/lgtm"
+      ]
+    },
+    {
+      "title": "chore(deps): update konflux references",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/766",
+      "number": 766,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "red-hat-konflux-kflux-prd-rh02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
+      },
+      "created_at": "2026-12-16T20:03:06Z",
+      "updated_at": "2026-12-16T20:04:00Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "/approve",
+        "/lgtm"
+      ]
+    },
+    {
+      "title": "chore(deps): update registry.access.redhat.com/ubi9/go-toolset docker digest to 73d40ef",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/767",
+      "number": 767,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "red-hat-konflux-kflux-prd-rh02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
+      },
+      "created_at": "2026-12-16T20:03:15Z",
+      "updated_at": "2026-12-16T20:04:09Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3749,15 +3777,15 @@
     },
     {
       "title": "Update Konflux references",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator-fbc/pull/74",
-      "number": 74,
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator-fbc/pull/77",
+      "number": 77,
       "repo": "RHEcosystemAppEng/exploit-iq-operator-fbc",
       "author": {
         "login": "red-hat-konflux-kflux-prd-rh02",
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
-      "created_at": "2026-12-15T08:02:53Z",
-      "updated_at": "2026-12-16T12:03:36Z",
+      "created_at": "2026-12-16T20:02:54Z",
+      "updated_at": "2026-12-16T20:02:55Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -4456,12 +4484,28 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-17T15:33:26Z",
+    "since": "2026-09-17T22:50:12Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
-        "reviews": 134,
+        "reviews": 135,
         "prs": [
+          {
+            "title": "fix(release): publish from protected main",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/700",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 700,
+            "author": "ruromero",
+            "engaged_at": "2026-12-16T19:00:14Z"
+          },
+          {
+            "title": "build(release): prepare v2.1.2",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/699",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 699,
+            "author": "trustify-release-bot",
+            "engaged_at": "2026-12-16T18:27:09Z"
+          },
           {
             "title": "build(deps): bump semver from 6.3.1 to 6.3.2 in /ui",
             "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/698",
@@ -5525,14 +5569,6 @@
             "number": 637,
             "author": "dependabot",
             "engaged_at": "2026-09-17T22:57:12Z"
-          },
-          {
-            "title": "fix(python): handle inline-table licenses",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/585",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 585,
-            "author": "a-oren",
-            "engaged_at": "2026-09-17T16:54:40Z"
           }
         ]
       },
@@ -7775,12 +7811,20 @@
         "reviews": 62,
         "prs": [
           {
+            "title": "build(release): prepare v2.1.2",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/699",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 699,
+            "author": "trustify-release-bot",
+            "engaged_at": "2026-12-16T18:34:03Z"
+          },
+          {
             "title": "build(release): add backend release workflow",
             "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/692",
             "repo": "guacsec/trustify-dependency-analytics",
             "number": 692,
             "author": "a-oren",
-            "engaged_at": "2026-12-16T13:29:42Z"
+            "engaged_at": "2026-12-16T17:07:17Z"
           },
           {
             "title": "build(deps): bump semver from 6.3.1 to 6.3.2 in /ui",
@@ -8261,14 +8305,6 @@
             "number": 2660,
             "author": "gildub",
             "engaged_at": "2026-09-18T12:13:33Z"
-          },
-          {
-            "title": "feat(importer): HTTP transport core — pluggable discovery trait + shared retrieval layer [Backport release/0.6.z]",
-            "url": "https://github.com/guacsec/trustify/pull/2669",
-            "repo": "guacsec/trustify",
-            "number": 2669,
-            "author": "trustify-ci-bot",
-            "engaged_at": "2026-09-17T20:25:02Z"
           }
         ]
       },
@@ -8926,8 +8962,16 @@
       },
       {
         "login": "helio-frota",
-        "reviews": 33,
+        "reviews": 34,
         "prs": [
+          {
+            "title": "fix(auth): fall back to issuer-relative OIDC discovery after HTTP 4xx",
+            "url": "https://github.com/guacsec/trustify/pull/3038",
+            "repo": "guacsec/trustify",
+            "number": 3038,
+            "author": "ctron",
+            "engaged_at": "2026-12-16T16:49:01Z"
+          },
           {
             "title": "chore: enable Dependabot for release/0.7.z",
             "url": "https://github.com/guacsec/trustify/pull/3033",
