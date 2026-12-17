@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:08:14.790838902Z",
+  "generated_at": "2026-12-17T15:57:09.995738798Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1142,28 +1142,6 @@
       ]
     },
     {
-      "title": "fix(release): publish from protected main",
-      "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/700",
-      "number": 700,
-      "repo": "guacsec/trustify-dependency-analytics",
-      "author": {
-        "login": "ruromero",
-        "avatar_url": "https://avatars.githubusercontent.com/u/637557?v=4"
-      },
-      "created_at": "2026-12-16T18:47:49Z",
-      "updated_at": "2026-12-16T22:39:03Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
       "title": "test(e2e): Add SBOM and Advisory Upload tests",
       "url": "https://github.com/guacsec/trustify-ui/pull/1005",
       "number": 1005,
@@ -1442,7 +1420,7 @@
       "updated_at": "2026-12-04T08:49:47Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -1474,28 +1452,6 @@
       "labels": []
     },
     {
-      "title": "chore(openapi): [main] update client/openapi/trustd.yaml",
-      "url": "https://github.com/guacsec/trustify-ui/pull/1525",
-      "number": 1525,
-      "repo": "guacsec/trustify-ui",
-      "author": {
-        "login": "trustify-ci-bot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/1883402?v=4"
-      },
-      "created_at": "2026-12-08T15:28:00Z",
-      "updated_at": "2026-12-10T16:01:24Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "FAILURE",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 1,
-      "labels": []
-    },
-    {
       "title": "fix(remediation-report): preserve SBOM label identity",
       "url": "https://github.com/guacsec/trustify-ui/pull/1530",
       "number": 1530,
@@ -1518,28 +1474,6 @@
       "labels": []
     },
     {
-      "title": "chore(openapi): [release/0.7.z] update client/openapi/trustd.yaml",
-      "url": "https://github.com/guacsec/trustify-ui/pull/1535",
-      "number": 1535,
-      "repo": "guacsec/trustify-ui",
-      "author": {
-        "login": "trustify-ci-bot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/1883402?v=4"
-      },
-      "created_at": "2026-12-11T15:00:21Z",
-      "updated_at": "2026-12-11T15:03:48Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 2,
-      "labels": []
-    },
-    {
       "title": "chore(openapi): [main] update client/openapi/trustd.yaml",
       "url": "https://github.com/guacsec/trustify-ui/pull/1537",
       "number": 1537,
@@ -1549,17 +1483,41 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/1883402?v=4"
       },
       "created_at": "2026-12-15T10:30:33Z",
-      "updated_at": "2026-12-15T10:47:53Z",
+      "updated_at": "2026-12-17T15:52:42Z",
       "is_draft": false,
       "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 1,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 1,
+      "labels": []
+    },
+    {
+      "title": "fix(remediation-report): distinguish 413 package and candidate limit errors",
+      "url": "https://github.com/guacsec/trustify-ui/pull/1538",
+      "number": 1538,
+      "repo": "guacsec/trustify-ui",
+      "author": {
+        "login": "gildub",
+        "avatar_url": "https://avatars.githubusercontent.com/u/1901741?u=8c6ef77e56e4cb80d42c3a8a73128e3e150fa61a\u0026v=4"
+      },
+      "created_at": "2026-12-17T15:25:07Z",
+      "updated_at": "2026-12-17T15:39:21Z",
+      "is_draft": false,
+      "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
         "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 2,
-      "labels": []
+      "unresolved_conversations": 1,
+      "labels": [
+        "backport release/0.7.z"
+      ]
     },
     {
       "title": "feat(validation): add document validation module",
@@ -1842,7 +1800,7 @@
       "updated_at": "2026-12-17T08:35:08Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -1863,7 +1821,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
       },
       "created_at": "2026-12-15T13:04:14Z",
-      "updated_at": "2026-12-17T08:05:46Z",
+      "updated_at": "2026-12-17T12:47:35Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1885,7 +1843,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/86094767?u=ce64dcaa7e6830ae9816eea2488b9817d7db4107\u0026v=4"
       },
       "created_at": "2026-12-15T13:27:20Z",
-      "updated_at": "2026-12-16T11:35:25Z",
+      "updated_at": "2026-12-17T13:25:15Z",
       "is_draft": true,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1920,28 +1878,6 @@
       "labels": []
     },
     {
-      "title": "ci: cache vcpkg openssl builds on windows",
-      "url": "https://github.com/guacsec/trustify/pull/3034",
-      "number": 3034,
-      "repo": "guacsec/trustify",
-      "author": {
-        "login": "helio-frota",
-        "avatar_url": "https://avatars.githubusercontent.com/u/6443576?u=4ac721def825b5ea53a02819a1723113e5669855\u0026v=4"
-      },
-      "created_at": "2026-12-15T20:35:00Z",
-      "updated_at": "2026-12-17T06:52:14Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 1,
-      "labels": []
-    },
-    {
       "title": "perf(correlation): reduce advisory extraction memory and latency",
       "url": "https://github.com/guacsec/trustify/pull/3036",
       "number": 3036,
@@ -1951,7 +1887,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
       },
       "created_at": "2026-12-16T08:34:47Z",
-      "updated_at": "2026-12-17T08:20:51Z",
+      "updated_at": "2026-12-17T10:19:54Z",
       "is_draft": true,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1964,47 +1900,22 @@
       "labels": []
     },
     {
-      "title": "build(deps): bump the rust-dependencies group with 43 updates",
-      "url": "https://github.com/guacsec/trustify/pull/3037",
-      "number": 3037,
+      "title": "chore: prepare release 0.7.4",
+      "url": "https://github.com/guacsec/trustify/pull/3044",
+      "number": 3044,
       "repo": "guacsec/trustify",
       "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+        "login": "trustify-ci-bot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/1883402?v=4"
       },
-      "created_at": "2026-12-16T08:37:38Z",
-      "updated_at": "2026-12-17T08:45:45Z",
+      "created_at": "2026-12-17T15:32:33Z",
+      "updated_at": "2026-12-17T15:34:29Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "rust"
-      ]
-    },
-    {
-      "title": "fix(auth): use openid 0.27.1 for OIDC discovery",
-      "url": "https://github.com/guacsec/trustify/pull/3041",
-      "number": 3041,
-      "repo": "guacsec/trustify",
-      "author": {
-        "login": "ctron",
-        "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
-      },
-      "created_at": "2026-12-17T06:37:27Z",
-      "updated_at": "2026-12-17T07:34:31Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 1,
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 0,
@@ -2336,10 +2247,32 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
       },
       "created_at": "2026-12-14T14:29:35Z",
-      "updated_at": "2026-12-16T15:03:17Z",
+      "updated_at": "2026-12-17T10:24:39Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "fix: update bundled Node.js to 26.15.0 in main",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/858",
+      "number": 858,
+      "repo": "RHEcosystemAppEng/exploit-iq-agent",
+      "author": {
+        "login": "tmihalac",
+        "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
+      },
+      "created_at": "2026-12-17T11:40:57Z",
+      "updated_at": "2026-12-17T14:25:56Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -3135,6 +3068,28 @@
       "labels": []
     },
     {
+      "title": "fix: update Node.js and Mandrel in main",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/451",
+      "number": 451,
+      "repo": "RHEcosystemAppEng/exploit-iq-client",
+      "author": {
+        "login": "tmihalac",
+        "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
+      },
+      "created_at": "2026-12-17T12:34:35Z",
+      "updated_at": "2026-12-17T12:34:36Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
       "title": "chore(deps): bump flask from 3.1.1 to 3.1.3",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-feedback-api/pull/10",
       "number": 10,
@@ -3515,30 +3470,6 @@
       "labels": []
     },
     {
-      "title": "chore(deps): update operator-3-2-0 to 5fac15a",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/691",
-      "number": 691,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-12-07T16:08:40Z",
-      "updated_at": "2026-12-17T08:14:00Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "konflux-nudge"
-      ]
-    },
-    {
       "title": "test: trigger 0.0.5 E2E after cache fix",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/728",
       "number": 728,
@@ -3592,7 +3523,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
       },
       "created_at": "2026-12-14T14:29:39Z",
-      "updated_at": "2026-12-15T16:47:22Z",
+      "updated_at": "2026-12-17T12:47:29Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -3605,7 +3536,7 @@
       "labels": []
     },
     {
-      "title": "chore(deps): update operator-3-1-1 to a8607c6",
+      "title": "chore(deps): update operator-3-1-1 to 794b898",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/758",
       "number": 758,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
@@ -3614,7 +3545,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
       "created_at": "2026-12-16T08:07:19Z",
-      "updated_at": "2026-12-17T08:15:13Z",
+      "updated_at": "2026-12-17T12:14:48Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3638,7 +3569,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
       "created_at": "2026-12-17T00:03:51Z",
-      "updated_at": "2026-12-17T08:03:19Z",
+      "updated_at": "2026-12-17T12:03:09Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3663,7 +3594,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
       "created_at": "2026-12-17T04:02:43Z",
-      "updated_at": "2026-12-17T08:03:24Z",
+      "updated_at": "2026-12-17T12:03:15Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3679,16 +3610,38 @@
       ]
     },
     {
-      "title": "chore(deps): update registry.access.redhat.com/ubi9/go-toolset docker digest to 9d2c552",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/774",
-      "number": 774,
+      "title": "Prepare EI 3.2.0 staging image references on 0.0.5 (do not merge)",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/777",
+      "number": 777,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "xinredhat",
+        "avatar_url": "https://avatars.githubusercontent.com/u/53755997?u=28e7d5452d9678da29cc6aeb33de23acd4ff0c60\u0026v=4"
+      },
+      "created_at": "2026-12-17T10:52:42Z",
+      "updated_at": "2026-12-17T11:36:34Z",
+      "is_draft": true,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "chore(deps): update registry.access.redhat.com/ubi10/ubi-minimal docker tag to v10.3-1797496997",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/778",
+      "number": 778,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
       "author": {
         "login": "red-hat-konflux-kflux-prd-rh02",
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
-      "created_at": "2026-12-17T04:03:18Z",
-      "updated_at": "2026-12-17T08:03:14Z",
+      "created_at": "2026-12-17T12:03:16Z",
+      "updated_at": "2026-12-17T12:03:17Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3704,16 +3657,91 @@
       ]
     },
     {
-      "title": "chore(deps): update registry.access.redhat.com/ubi9/go-toolset docker digest to 9d2c552",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/775",
-      "number": 775,
+      "title": "chore(deps): update konflux references to v0.5.0",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/779",
+      "number": 779,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
       "author": {
         "login": "red-hat-konflux-kflux-prd-rh02",
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
-      "created_at": "2026-12-17T08:03:11Z",
-      "updated_at": "2026-12-17T08:03:12Z",
+      "created_at": "2026-12-17T12:03:22Z",
+      "updated_at": "2026-12-17T12:03:23Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "/approve",
+        "/lgtm"
+      ]
+    },
+    {
+      "title": "chore(deps): update registry.access.redhat.com/ubi10/ubi-minimal docker tag to v10.3-1797496997",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/780",
+      "number": 780,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "red-hat-konflux-kflux-prd-rh02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
+      },
+      "created_at": "2026-12-17T12:03:23Z",
+      "updated_at": "2026-12-17T12:03:24Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "/approve",
+        "/lgtm"
+      ]
+    },
+    {
+      "title": "chore(deps): update konflux references to v0.5.0",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/781",
+      "number": 781,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "red-hat-konflux-kflux-prd-rh02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
+      },
+      "created_at": "2026-12-17T12:03:28Z",
+      "updated_at": "2026-12-17T12:03:29Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "/approve",
+        "/lgtm"
+      ]
+    },
+    {
+      "title": "chore(deps): update konflux references to v0.5.0",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/782",
+      "number": 782,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "red-hat-konflux-kflux-prd-rh02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
+      },
+      "created_at": "2026-12-17T12:03:34Z",
+      "updated_at": "2026-12-17T12:03:35Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3751,26 +3779,29 @@
       "labels": []
     },
     {
-      "title": "Red Hat Konflux kflux-prd-rh02 update exploit-intelligence-fbc-v423",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator-fbc/pull/79",
-      "number": 79,
+      "title": "Update Konflux references",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator-fbc/pull/81",
+      "number": 81,
       "repo": "RHEcosystemAppEng/exploit-iq-operator-fbc",
       "author": {
         "login": "red-hat-konflux-kflux-prd-rh02",
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
-      "created_at": "2026-12-17T07:21:06Z",
-      "updated_at": "2026-12-17T07:21:06Z",
+      "created_at": "2026-12-17T12:03:26Z",
+      "updated_at": "2026-12-17T12:03:27Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "FAILURE",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 0,
-      "labels": []
+      "labels": [
+        "/approve",
+        "/lgtm"
+      ]
     },
     {
       "title": "ci: Migrate container image repo to quay.io/ecosystem-appeng",
@@ -4456,11 +4487,11 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-18T09:07:13Z",
+    "since": "2026-09-18T15:56:10Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
-        "reviews": 133,
+        "reviews": 127,
         "prs": [
           {
             "title": "fix(release): publish from protected main",
@@ -5477,54 +5508,6 @@
             "number": 639,
             "author": "dependabot",
             "engaged_at": "2026-09-18T18:37:27Z"
-          },
-          {
-            "title": "build(deps): bump org.pitest:pitest-maven from 1.25.4 to 1.30.0",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/593",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 593,
-            "author": "dependabot",
-            "engaged_at": "2026-09-18T11:54:49Z"
-          },
-          {
-            "title": "build(deps): bump astral-sh/setup-uv from 8.2.0 to 10.1.0",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/591",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 591,
-            "author": "dependabot",
-            "engaged_at": "2026-09-18T11:52:37Z"
-          },
-          {
-            "title": "build(deps): bump com.diffplug.spotless:spotless-maven-plugin from 3.6.0 to 3.10.3",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/590",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 590,
-            "author": "dependabot",
-            "engaged_at": "2026-09-18T11:52:34Z"
-          },
-          {
-            "title": "build(deps): bump jackson.version from 2.22.0 to 2.22.3",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/589",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 589,
-            "author": "dependabot",
-            "engaged_at": "2026-09-18T11:52:07Z"
-          },
-          {
-            "title": "build(deps): bump codecov/codecov-action from 5 to 7",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/592",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 592,
-            "author": "dependabot",
-            "engaged_at": "2026-09-18T11:52:04Z"
-          },
-          {
-            "title": "chore(deps): upgrade vulnerable deps",
-            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/664",
-            "repo": "guacsec/trustify-dependency-analytics",
-            "number": 664,
-            "author": "ruromero",
-            "engaged_at": "2026-09-18T11:34:47Z"
           }
         ]
       },
@@ -6363,6 +6346,22 @@
         "reviews": 91,
         "prs": [
           {
+            "title": "chore(openapi): [main] update client/openapi/trustd.yaml",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1537",
+            "repo": "guacsec/trustify-ui",
+            "number": 1537,
+            "author": "trustify-ci-bot",
+            "engaged_at": "2026-12-17T15:52:42Z"
+          },
+          {
+            "title": "chore(openapi): [main] update client/openapi/trustd.yaml",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1525",
+            "repo": "guacsec/trustify-ui",
+            "number": 1525,
+            "author": "trustify-ci-bot",
+            "engaged_at": "2026-12-17T15:47:42Z"
+          },
+          {
             "title": "ci: cache vcpkg OpenSSL builds on Windows",
             "url": "https://github.com/guacsec/trustify/pull/3004",
             "repo": "guacsec/trustify",
@@ -6377,14 +6376,6 @@
             "number": 3000,
             "author": "ctron",
             "engaged_at": "2026-12-10T14:32:05Z"
-          },
-          {
-            "title": "chore(openapi): [main] update client/openapi/trustd.yaml",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1525",
-            "repo": "guacsec/trustify-ui",
-            "number": 1525,
-            "author": "trustify-ci-bot",
-            "engaged_at": "2026-12-09T16:25:50Z"
           },
           {
             "title": "perf(correlation): use partial index for eligible evidence",
@@ -7081,14 +7072,6 @@
             "number": 1263,
             "author": "trustify-ci-bot",
             "engaged_at": "2026-09-21T13:02:28Z"
-          },
-          {
-            "title": "feat(sbom): Recommended version column in SBOM packages view",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1252",
-            "repo": "guacsec/trustify-ui",
-            "number": 1252,
-            "author": "ruromero",
-            "engaged_at": "2026-09-18T15:41:08Z"
           }
         ]
       },
@@ -7097,20 +7080,28 @@
         "reviews": 87,
         "prs": [
           {
+            "title": "ci: cache vcpkg openssl builds on windows",
+            "url": "https://github.com/guacsec/trustify/pull/3034",
+            "repo": "guacsec/trustify",
+            "number": 3034,
+            "author": "helio-frota",
+            "engaged_at": "2026-12-17T12:46:27Z"
+          },
+          {
+            "title": "build(deps): bump the rust-dependencies group with 43 updates",
+            "url": "https://github.com/guacsec/trustify/pull/3037",
+            "repo": "guacsec/trustify",
+            "number": 3037,
+            "author": "dependabot",
+            "engaged_at": "2026-12-17T12:25:01Z"
+          },
+          {
             "title": "build(deps): bump itertools from 0.15.0 to 0.16.0 in the rust-dependencies group",
             "url": "https://github.com/guacsec/trustify/pull/3042",
             "repo": "guacsec/trustify",
             "number": 3042,
             "author": "dependabot",
             "engaged_at": "2026-12-17T07:43:58Z"
-          },
-          {
-            "title": "ci: cache vcpkg openssl builds on windows",
-            "url": "https://github.com/guacsec/trustify/pull/3034",
-            "repo": "guacsec/trustify",
-            "number": 3034,
-            "author": "helio-frota",
-            "engaged_at": "2026-12-17T06:52:13Z"
           },
           {
             "title": "chore: remove the install-action hash to avoid future dependabot updates",
@@ -7783,20 +7774,12 @@
             "number": 2645,
             "author": "ruromero",
             "engaged_at": "2026-09-21T06:44:48Z"
-          },
-          {
-            "title": "fix(openapi): recommendReportRequest description",
-            "url": "https://github.com/guacsec/trustify/pull/2660",
-            "repo": "guacsec/trustify",
-            "number": 2660,
-            "author": "gildub",
-            "engaged_at": "2026-09-18T13:08:33Z"
           }
         ]
       },
       {
         "login": "ruromero",
-        "reviews": 62,
+        "reviews": 61,
         "prs": [
           {
             "title": "build(release): prepare v2.1.2",
@@ -8285,14 +8268,6 @@
             "number": 2692,
             "author": "rh-jfuller",
             "engaged_at": "2026-09-22T16:17:20Z"
-          },
-          {
-            "title": "fix(openapi): recommendReportRequest description",
-            "url": "https://github.com/guacsec/trustify/pull/2660",
-            "repo": "guacsec/trustify",
-            "number": 2660,
-            "author": "gildub",
-            "engaged_at": "2026-09-18T12:13:33Z"
           }
         ]
       },
@@ -8679,287 +8654,17 @@
         ]
       },
       {
-        "login": "Strum355",
-        "reviews": 34,
-        "prs": [
-          {
-            "title": "fix(xtask): retry incomplete dump correlation",
-            "url": "https://github.com/guacsec/trustify/pull/2992",
-            "repo": "guacsec/trustify",
-            "number": 2992,
-            "author": "ctron",
-            "engaged_at": "2026-12-09T11:36:22Z"
-          },
-          {
-            "title": "feat(sbom): add feature-gated SBOM generation eg. generate sbom from group, query or analyze/latest/components",
-            "url": "https://github.com/guacsec/trustify/pull/2734",
-            "repo": "guacsec/trustify",
-            "number": 2734,
-            "author": "rh-jfuller",
-            "engaged_at": "2026-12-07T13:07:42Z"
-          },
-          {
-            "title": "chore(deps): bump @trustify-da/trustify-da-javascript-client to 0.4.0…",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/955",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 955,
-            "author": "a-oren",
-            "engaged_at": "2026-11-19T12:05:21Z"
-          },
-          {
-            "title": "fix(maven): accept list output in module discovery",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/699",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 699,
-            "author": "a-oren",
-            "engaged_at": "2026-11-18T16:01:38Z"
-          },
-          {
-            "title": "fix(tools): use cross-spawn for Windows commands",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/698",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 698,
-            "author": "a-oren",
-            "engaged_at": "2026-11-18T13:42:51Z"
-          },
-          {
-            "title": "fix(python): place Windows venv in configured temp directory",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/696",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 696,
-            "author": "a-oren",
-            "engaged_at": "2026-11-18T13:12:41Z"
-          },
-          {
-            "title": "ci: publish to extension registries with trusted publishing",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/954",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 954,
-            "author": "fbricon",
-            "engaged_at": "2026-11-17T12:54:48Z"
-          },
-          {
-            "title": "fix(python): select venv python.exe on Windows for python3 sources",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/692",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 692,
-            "author": "a-oren",
-            "engaged_at": "2026-11-12T11:14:03Z"
-          },
-          {
-            "title": "fix(python-pip): decode UTF-16 requirements.txt before parsing",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/693",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 693,
-            "author": "a-oren",
-            "engaged_at": "2026-11-12T10:29:03Z"
-          },
-          {
-            "title": "fix: pin web-tree-sitter to its CommonJS build",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/952",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 952,
-            "author": "a-oren",
-            "engaged_at": "2026-11-11T13:07:24Z"
-          },
-          {
-            "title": "fix(ci): bump embedded PostgreSQL to 17.2.1 for ubuntu-latest compat [Backport release/0.7.z]",
-            "url": "https://github.com/guacsec/trustify/pull/2851",
-            "repo": "guacsec/trustify",
-            "number": 2851,
-            "author": "mrizzi",
-            "engaged_at": "2026-11-05T16:27:48Z"
-          },
-          {
-            "title": "fix(ci): bump embedded PostgreSQL to 17.2.1 for ubuntu-latest compat [Backport release/0.6.z]",
-            "url": "https://github.com/guacsec/trustify/pull/2852",
-            "repo": "guacsec/trustify",
-            "number": 2852,
-            "author": "mrizzi",
-            "engaged_at": "2026-11-05T16:27:42Z"
-          },
-          {
-            "title": "fix(ci): bump embedded PostgreSQL to 17.2.1 for ubuntu-latest compat [Backport release/0.5.z]",
-            "url": "https://github.com/guacsec/trustify/pull/2853",
-            "repo": "guacsec/trustify",
-            "number": 2853,
-            "author": "mrizzi",
-            "engaged_at": "2026-11-05T16:27:26Z"
-          },
-          {
-            "title": "feat(bun): lockfile-only analysis from bun.lock + fix reader defects",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/680",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 680,
-            "author": "a-oren",
-            "engaged_at": "2026-11-03T15:14:22Z"
-          },
-          {
-            "title": "build(deps): bump the npm-dependencies group across 1 directory with 3 updates",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/679",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 679,
-            "author": "dependabot",
-            "engaged_at": "2026-10-22T10:58:48Z"
-          },
-          {
-            "title": "fix(pnpm): analyze pnpm-lock.yaml directly without installation",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/678",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 678,
-            "author": "a-oren",
-            "engaged_at": "2026-10-21T14:37:26Z"
-          },
-          {
-            "title": "feat(api): implement sources query parameter filtering",
-            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/673",
-            "repo": "guacsec/trustify-dependency-analytics",
-            "number": 673,
-            "author": "ruromero",
-            "engaged_at": "2026-10-16T10:29:31Z"
-          },
-          {
-            "title": "fix(sbom): handle missing name field in package.json",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/675",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 675,
-            "author": "ruromero",
-            "engaged_at": "2026-10-15T10:42:52Z"
-          },
-          {
-            "title": "build(deps): bump the npm-dependencies group across 1 directory with 6 updates",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/676",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 676,
-            "author": "dependabot",
-            "engaged_at": "2026-10-14T16:34:42Z"
-          },
-          {
-            "title": "fix(sbom): skip lock file regeneration when lock file already exists",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/674",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 674,
-            "author": "ruromero",
-            "engaged_at": "2026-10-14T15:12:13Z"
-          },
-          {
-            "title": "build: release 0.4.0 [skip ci]",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/667",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 667,
-            "author": "github-actions",
-            "engaged_at": "2026-10-09T10:45:23Z"
-          },
-          {
-            "title": "build(deps): bump the github-actions group across 1 directory with 3 updates",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/664",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 664,
-            "author": "dependabot",
-            "engaged_at": "2026-10-08T10:44:24Z"
-          },
-          {
-            "title": "build(deps): bump the github-actions group across 1 directory with 4 updates",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/624",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 624,
-            "author": "dependabot",
-            "engaged_at": "2026-10-08T10:41:32Z"
-          },
-          {
-            "title": "build(deps): bump the npm-dependencies group across 1 directory with 16 updates",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/663",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 663,
-            "author": "dependabot",
-            "engaged_at": "2026-10-08T10:27:52Z"
-          },
-          {
-            "title": "refactor(docker): use CLI as direct entrypoint",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/628",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 628,
-            "author": "a-oren",
-            "engaged_at": "2026-10-08T09:08:42Z"
-          },
-          {
-            "title": "fix(yarn): restore auto-detection of Yarn variant (classic vs berry)",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/643",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 643,
-            "author": "a-oren",
-            "engaged_at": "2026-10-05T14:59:25Z"
-          },
-          {
-            "title": "fix: batch workspace analysis member/root/lock-file discovery and non-interactive process exec",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/602",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 602,
-            "author": "a-oren",
-            "engaged_at": "2026-09-29T11:07:57Z"
-          },
-          {
-            "title": "fix: add gradle timeout",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/601",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 601,
-            "author": "a-oren",
-            "engaged_at": "2026-09-28T10:55:37Z"
-          },
-          {
-            "title": "fix: show N/A cvsScore in Unknown vulns",
-            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/665",
-            "repo": "guacsec/trustify-dependency-analytics",
-            "number": 665,
-            "author": "ruromero",
-            "engaged_at": "2026-09-24T08:34:23Z"
-          },
-          {
-            "title": "fix: resolve relative editable installs for uv workspaces (TC-6430)",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/600",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 600,
-            "author": "a-oren",
-            "engaged_at": "2026-09-23T10:24:01Z"
-          },
-          {
-            "title": "build(deps): bump Antora and js-yaml in docs book",
-            "url": "https://github.com/guacsec/trustify/pull/2677",
-            "repo": "guacsec/trustify",
-            "number": 2677,
-            "author": "rh-jfuller",
-            "engaged_at": "2026-09-21T11:21:05Z"
-          },
-          {
-            "title": "fix: exhortignore for Maven property/range versions in Component Analysis",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/584",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 584,
-            "author": "a-oren",
-            "engaged_at": "2026-09-18T11:45:11Z"
-          },
-          {
-            "title": "fix(python): handle inline-table licenses",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/585",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 585,
-            "author": "a-oren",
-            "engaged_at": "2026-09-18T10:43:46Z"
-          },
-          {
-            "title": "fix(maven): exclude test-scoped deps in component analysis",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/583",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 583,
-            "author": "a-oren",
-            "engaged_at": "2026-09-18T10:28:06Z"
-          }
-        ]
-      },
-      {
         "login": "helio-frota",
-        "reviews": 34,
+        "reviews": 35,
         "prs": [
+          {
+            "title": "fix(deps): use the roxmltree 0.21.3 release",
+            "url": "https://github.com/guacsec/trustify/pull/3043",
+            "repo": "guacsec/trustify",
+            "number": 3043,
+            "author": "ctron",
+            "engaged_at": "2026-12-17T10:03:42Z"
+          },
           {
             "title": "fix(auth): fall back to issuer-relative OIDC discovery after HTTP 4xx",
             "url": "https://github.com/guacsec/trustify/pull/3038",
@@ -9235,6 +8940,506 @@
         ]
       },
       {
+        "login": "Strum355",
+        "reviews": 31,
+        "prs": [
+          {
+            "title": "fix(xtask): retry incomplete dump correlation",
+            "url": "https://github.com/guacsec/trustify/pull/2992",
+            "repo": "guacsec/trustify",
+            "number": 2992,
+            "author": "ctron",
+            "engaged_at": "2026-12-09T11:36:22Z"
+          },
+          {
+            "title": "feat(sbom): add feature-gated SBOM generation eg. generate sbom from group, query or analyze/latest/components",
+            "url": "https://github.com/guacsec/trustify/pull/2734",
+            "repo": "guacsec/trustify",
+            "number": 2734,
+            "author": "rh-jfuller",
+            "engaged_at": "2026-12-07T13:07:42Z"
+          },
+          {
+            "title": "chore(deps): bump @trustify-da/trustify-da-javascript-client to 0.4.0…",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/955",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 955,
+            "author": "a-oren",
+            "engaged_at": "2026-11-19T12:05:21Z"
+          },
+          {
+            "title": "fix(maven): accept list output in module discovery",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/699",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 699,
+            "author": "a-oren",
+            "engaged_at": "2026-11-18T16:01:38Z"
+          },
+          {
+            "title": "fix(tools): use cross-spawn for Windows commands",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/698",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 698,
+            "author": "a-oren",
+            "engaged_at": "2026-11-18T13:42:51Z"
+          },
+          {
+            "title": "fix(python): place Windows venv in configured temp directory",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/696",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 696,
+            "author": "a-oren",
+            "engaged_at": "2026-11-18T13:12:41Z"
+          },
+          {
+            "title": "ci: publish to extension registries with trusted publishing",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/954",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 954,
+            "author": "fbricon",
+            "engaged_at": "2026-11-17T12:54:48Z"
+          },
+          {
+            "title": "fix(python): select venv python.exe on Windows for python3 sources",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/692",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 692,
+            "author": "a-oren",
+            "engaged_at": "2026-11-12T11:14:03Z"
+          },
+          {
+            "title": "fix(python-pip): decode UTF-16 requirements.txt before parsing",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/693",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 693,
+            "author": "a-oren",
+            "engaged_at": "2026-11-12T10:29:03Z"
+          },
+          {
+            "title": "fix: pin web-tree-sitter to its CommonJS build",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/952",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 952,
+            "author": "a-oren",
+            "engaged_at": "2026-11-11T13:07:24Z"
+          },
+          {
+            "title": "fix(ci): bump embedded PostgreSQL to 17.2.1 for ubuntu-latest compat [Backport release/0.7.z]",
+            "url": "https://github.com/guacsec/trustify/pull/2851",
+            "repo": "guacsec/trustify",
+            "number": 2851,
+            "author": "mrizzi",
+            "engaged_at": "2026-11-05T16:27:48Z"
+          },
+          {
+            "title": "fix(ci): bump embedded PostgreSQL to 17.2.1 for ubuntu-latest compat [Backport release/0.6.z]",
+            "url": "https://github.com/guacsec/trustify/pull/2852",
+            "repo": "guacsec/trustify",
+            "number": 2852,
+            "author": "mrizzi",
+            "engaged_at": "2026-11-05T16:27:42Z"
+          },
+          {
+            "title": "fix(ci): bump embedded PostgreSQL to 17.2.1 for ubuntu-latest compat [Backport release/0.5.z]",
+            "url": "https://github.com/guacsec/trustify/pull/2853",
+            "repo": "guacsec/trustify",
+            "number": 2853,
+            "author": "mrizzi",
+            "engaged_at": "2026-11-05T16:27:26Z"
+          },
+          {
+            "title": "feat(bun): lockfile-only analysis from bun.lock + fix reader defects",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/680",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 680,
+            "author": "a-oren",
+            "engaged_at": "2026-11-03T15:14:22Z"
+          },
+          {
+            "title": "build(deps): bump the npm-dependencies group across 1 directory with 3 updates",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/679",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 679,
+            "author": "dependabot",
+            "engaged_at": "2026-10-22T10:58:48Z"
+          },
+          {
+            "title": "fix(pnpm): analyze pnpm-lock.yaml directly without installation",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/678",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 678,
+            "author": "a-oren",
+            "engaged_at": "2026-10-21T14:37:26Z"
+          },
+          {
+            "title": "feat(api): implement sources query parameter filtering",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/673",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 673,
+            "author": "ruromero",
+            "engaged_at": "2026-10-16T10:29:31Z"
+          },
+          {
+            "title": "fix(sbom): handle missing name field in package.json",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/675",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 675,
+            "author": "ruromero",
+            "engaged_at": "2026-10-15T10:42:52Z"
+          },
+          {
+            "title": "build(deps): bump the npm-dependencies group across 1 directory with 6 updates",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/676",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 676,
+            "author": "dependabot",
+            "engaged_at": "2026-10-14T16:34:42Z"
+          },
+          {
+            "title": "fix(sbom): skip lock file regeneration when lock file already exists",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/674",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 674,
+            "author": "ruromero",
+            "engaged_at": "2026-10-14T15:12:13Z"
+          },
+          {
+            "title": "build: release 0.4.0 [skip ci]",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/667",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 667,
+            "author": "github-actions",
+            "engaged_at": "2026-10-09T10:45:23Z"
+          },
+          {
+            "title": "build(deps): bump the github-actions group across 1 directory with 3 updates",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/664",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 664,
+            "author": "dependabot",
+            "engaged_at": "2026-10-08T10:44:24Z"
+          },
+          {
+            "title": "build(deps): bump the github-actions group across 1 directory with 4 updates",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/624",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 624,
+            "author": "dependabot",
+            "engaged_at": "2026-10-08T10:41:32Z"
+          },
+          {
+            "title": "build(deps): bump the npm-dependencies group across 1 directory with 16 updates",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/663",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 663,
+            "author": "dependabot",
+            "engaged_at": "2026-10-08T10:27:52Z"
+          },
+          {
+            "title": "refactor(docker): use CLI as direct entrypoint",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/628",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 628,
+            "author": "a-oren",
+            "engaged_at": "2026-10-08T09:08:42Z"
+          },
+          {
+            "title": "fix(yarn): restore auto-detection of Yarn variant (classic vs berry)",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/643",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 643,
+            "author": "a-oren",
+            "engaged_at": "2026-10-05T14:59:25Z"
+          },
+          {
+            "title": "fix: batch workspace analysis member/root/lock-file discovery and non-interactive process exec",
+            "url": "https://github.com/guacsec/trustify-da-java-client/pull/602",
+            "repo": "guacsec/trustify-da-java-client",
+            "number": 602,
+            "author": "a-oren",
+            "engaged_at": "2026-09-29T11:07:57Z"
+          },
+          {
+            "title": "fix: add gradle timeout",
+            "url": "https://github.com/guacsec/trustify-da-java-client/pull/601",
+            "repo": "guacsec/trustify-da-java-client",
+            "number": 601,
+            "author": "a-oren",
+            "engaged_at": "2026-09-28T10:55:37Z"
+          },
+          {
+            "title": "fix: show N/A cvsScore in Unknown vulns",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/665",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 665,
+            "author": "ruromero",
+            "engaged_at": "2026-09-24T08:34:23Z"
+          },
+          {
+            "title": "fix: resolve relative editable installs for uv workspaces (TC-6430)",
+            "url": "https://github.com/guacsec/trustify-da-java-client/pull/600",
+            "repo": "guacsec/trustify-da-java-client",
+            "number": 600,
+            "author": "a-oren",
+            "engaged_at": "2026-09-23T10:24:01Z"
+          },
+          {
+            "title": "build(deps): bump Antora and js-yaml in docs book",
+            "url": "https://github.com/guacsec/trustify/pull/2677",
+            "repo": "guacsec/trustify",
+            "number": 2677,
+            "author": "rh-jfuller",
+            "engaged_at": "2026-09-21T11:21:05Z"
+          }
+        ]
+      },
+      {
+        "login": "a-oren",
+        "reviews": 30,
+        "prs": [
+          {
+            "title": "fix(release): publish from protected main",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/700",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 700,
+            "author": "ruromero",
+            "engaged_at": "2026-12-17T09:50:38Z"
+          },
+          {
+            "title": "chore(deps): bump quarkus version and transitive dependencies to fix …",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/695",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 695,
+            "author": "ruromero",
+            "engaged_at": "2026-12-16T06:53:29Z"
+          },
+          {
+            "title": "fix(report): escape \"\u003c\" in embedded appData JSON",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/697",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 697,
+            "author": "ruromero",
+            "engaged_at": "2026-12-15T15:52:37Z"
+          },
+          {
+            "title": "build(deps): bump jsonpath from 1.2.1 to 1.3.0 in /ui",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/690",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 690,
+            "author": "dependabot",
+            "engaged_at": "2026-12-06T14:44:49Z"
+          },
+          {
+            "title": "build(deps): bump ws from 7.5.13 to 7.5.14 in /ui",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/689",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 689,
+            "author": "dependabot",
+            "engaged_at": "2026-12-06T14:02:02Z"
+          },
+          {
+            "title": "build(deps): bump terser from 5.46.0 to 5.51.4 in /ui",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/688",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 688,
+            "author": "dependabot",
+            "engaged_at": "2026-12-06T13:35:44Z"
+          },
+          {
+            "title": "build(deps): bump cross-spawn from 7.0.6 to 7.1.2 in /ui",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/687",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 687,
+            "author": "dependabot",
+            "engaged_at": "2026-12-06T12:48:18Z"
+          },
+          {
+            "title": "build(deps): bump node-forge from 1.4.3 to 1.4.4 in /ui",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/686",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 686,
+            "author": "dependabot",
+            "engaged_at": "2026-12-06T11:25:45Z"
+          },
+          {
+            "title": "fix(remediate): cover subproject dependencies when remediating a Gradle catalog",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/697",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 697,
+            "author": "Strum355",
+            "engaged_at": "2026-11-22T09:51:20Z"
+          },
+          {
+            "title": "build(deps): bump fast-xml-parser from 5.11.2 to 5.12.0",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/695",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 695,
+            "author": "dependabot",
+            "engaged_at": "2026-11-18T08:11:56Z"
+          },
+          {
+            "title": "feat(report): add divergence and skipped rendering to report generator",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/684",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 684,
+            "author": "Strum355",
+            "engaged_at": "2026-11-03T13:25:08Z"
+          },
+          {
+            "title": "chore(deps): bump minimatch from 10.2.5 to 11.0.1",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/951",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 951,
+            "author": "dependabot",
+            "engaged_at": "2026-11-02T08:45:52Z"
+          },
+          {
+            "title": "chore(deps): bump ip-address from 10.7.3 to 10.7.5",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/949",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 949,
+            "author": "dependabot",
+            "engaged_at": "2026-11-02T08:31:19Z"
+          },
+          {
+            "title": "chore(deps-dev): bump fast-uri from 3.1.8 to 3.1.9",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/948",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 948,
+            "author": "dependabot",
+            "engaged_at": "2026-11-01T11:53:52Z"
+          },
+          {
+            "title": "build(deps): bump body-parser from 1.20.6 to 1.20.9 in /ui",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/680",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 680,
+            "author": "dependabot",
+            "engaged_at": "2026-10-26T08:58:31Z"
+          },
+          {
+            "title": "build(deps): bump launch-editor from 2.14.1 to 2.14.2 in /ui",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/677",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 677,
+            "author": "dependabot",
+            "engaged_at": "2026-10-26T08:37:37Z"
+          },
+          {
+            "title": "fix: support Gradle version catalog (libs.versions.toml) in analysis",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/668",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 668,
+            "author": "Strum355",
+            "engaged_at": "2026-10-13T11:48:21Z"
+          },
+          {
+            "title": "chore(deps-dev): bump source-map-js from 1.2.1 to 1.2.2",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/946",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 946,
+            "author": "dependabot",
+            "engaged_at": "2026-10-06T11:11:26Z"
+          },
+          {
+            "title": "chore(deps-dev): bump brace-expansion from 1.1.18 to 1.1.21",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/945",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 945,
+            "author": "dependabot",
+            "engaged_at": "2026-10-06T10:46:17Z"
+          },
+          {
+            "title": "chore(deps): bump ip-address from 10.5.0 to 10.7.3",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/944",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 944,
+            "author": "dependabot",
+            "engaged_at": "2026-10-06T10:43:06Z"
+          },
+          {
+            "title": "chore(deps-dev): bump fast-uri from 3.1.6 to 3.1.8",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/943",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 943,
+            "author": "dependabot",
+            "engaged_at": "2026-10-06T09:03:43Z"
+          },
+          {
+            "title": "chore(deps-dev): bump @babel/core from 7.27.4 to 7.29.7",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/942",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 942,
+            "author": "dependabot",
+            "engaged_at": "2026-10-06T09:00:44Z"
+          },
+          {
+            "title": "feat(remediate): add exclude option to runRemediation and --exclude CLI flag",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/650",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 650,
+            "author": "Strum355",
+            "engaged_at": "2026-10-06T05:22:51Z"
+          },
+          {
+            "title": "chore(deps-dev): bump js-yaml from 3.14.2 to 3.15.2",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/939",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 939,
+            "author": "dependabot",
+            "engaged_at": "2026-09-29T07:53:03Z"
+          },
+          {
+            "title": "chore(deps): bump smol-toml from 1.6.1 to 1.9.0",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/938",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 938,
+            "author": "dependabot",
+            "engaged_at": "2026-09-29T06:46:58Z"
+          },
+          {
+            "title": "build(deps): bump undici from 6.28.0 to 6.29.0",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/649",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 649,
+            "author": "dependabot",
+            "engaged_at": "2026-09-29T06:32:59Z"
+          },
+          {
+            "title": "chore(deps-dev): bump browserslist from 4.28.1 to 4.29.2",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/935",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 935,
+            "author": "dependabot",
+            "engaged_at": "2026-09-29T06:27:38Z"
+          },
+          {
+            "title": "build(deps): bump fast-uri from 3.1.6 to 3.1.8",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/646",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 646,
+            "author": "dependabot",
+            "engaged_at": "2026-09-29T06:25:31Z"
+          },
+          {
+            "title": "chore(deps): upgrade vulnerable deps",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/664",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 664,
+            "author": "ruromero",
+            "engaged_at": "2026-09-28T13:15:52Z"
+          },
+          {
+            "title": "chore: bump javascript-api version",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/940",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 940,
+            "author": "Strum355",
+            "engaged_at": "2026-09-24T11:31:32Z"
+          }
+        ]
+      },
+      {
         "login": "TamarW0",
         "reviews": 29,
         "prs": [
@@ -9469,244 +9674,6 @@
             "number": 354,
             "author": "tmihalac",
             "engaged_at": "2026-09-22T10:18:17Z"
-          }
-        ]
-      },
-      {
-        "login": "a-oren",
-        "reviews": 29,
-        "prs": [
-          {
-            "title": "chore(deps): bump quarkus version and transitive dependencies to fix …",
-            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/695",
-            "repo": "guacsec/trustify-dependency-analytics",
-            "number": 695,
-            "author": "ruromero",
-            "engaged_at": "2026-12-16T06:53:29Z"
-          },
-          {
-            "title": "fix(report): escape \"\u003c\" in embedded appData JSON",
-            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/697",
-            "repo": "guacsec/trustify-dependency-analytics",
-            "number": 697,
-            "author": "ruromero",
-            "engaged_at": "2026-12-15T15:52:37Z"
-          },
-          {
-            "title": "build(deps): bump jsonpath from 1.2.1 to 1.3.0 in /ui",
-            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/690",
-            "repo": "guacsec/trustify-dependency-analytics",
-            "number": 690,
-            "author": "dependabot",
-            "engaged_at": "2026-12-06T14:44:49Z"
-          },
-          {
-            "title": "build(deps): bump ws from 7.5.13 to 7.5.14 in /ui",
-            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/689",
-            "repo": "guacsec/trustify-dependency-analytics",
-            "number": 689,
-            "author": "dependabot",
-            "engaged_at": "2026-12-06T14:02:02Z"
-          },
-          {
-            "title": "build(deps): bump terser from 5.46.0 to 5.51.4 in /ui",
-            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/688",
-            "repo": "guacsec/trustify-dependency-analytics",
-            "number": 688,
-            "author": "dependabot",
-            "engaged_at": "2026-12-06T13:35:44Z"
-          },
-          {
-            "title": "build(deps): bump cross-spawn from 7.0.6 to 7.1.2 in /ui",
-            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/687",
-            "repo": "guacsec/trustify-dependency-analytics",
-            "number": 687,
-            "author": "dependabot",
-            "engaged_at": "2026-12-06T12:48:18Z"
-          },
-          {
-            "title": "build(deps): bump node-forge from 1.4.3 to 1.4.4 in /ui",
-            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/686",
-            "repo": "guacsec/trustify-dependency-analytics",
-            "number": 686,
-            "author": "dependabot",
-            "engaged_at": "2026-12-06T11:25:45Z"
-          },
-          {
-            "title": "fix(remediate): cover subproject dependencies when remediating a Gradle catalog",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/697",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 697,
-            "author": "Strum355",
-            "engaged_at": "2026-11-22T09:51:20Z"
-          },
-          {
-            "title": "build(deps): bump fast-xml-parser from 5.11.2 to 5.12.0",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/695",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 695,
-            "author": "dependabot",
-            "engaged_at": "2026-11-18T08:11:56Z"
-          },
-          {
-            "title": "feat(report): add divergence and skipped rendering to report generator",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/684",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 684,
-            "author": "Strum355",
-            "engaged_at": "2026-11-03T13:25:08Z"
-          },
-          {
-            "title": "chore(deps): bump minimatch from 10.2.5 to 11.0.1",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/951",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 951,
-            "author": "dependabot",
-            "engaged_at": "2026-11-02T08:45:52Z"
-          },
-          {
-            "title": "chore(deps): bump ip-address from 10.7.3 to 10.7.5",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/949",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 949,
-            "author": "dependabot",
-            "engaged_at": "2026-11-02T08:31:19Z"
-          },
-          {
-            "title": "chore(deps-dev): bump fast-uri from 3.1.8 to 3.1.9",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/948",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 948,
-            "author": "dependabot",
-            "engaged_at": "2026-11-01T11:53:52Z"
-          },
-          {
-            "title": "build(deps): bump body-parser from 1.20.6 to 1.20.9 in /ui",
-            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/680",
-            "repo": "guacsec/trustify-dependency-analytics",
-            "number": 680,
-            "author": "dependabot",
-            "engaged_at": "2026-10-26T08:58:31Z"
-          },
-          {
-            "title": "build(deps): bump launch-editor from 2.14.1 to 2.14.2 in /ui",
-            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/677",
-            "repo": "guacsec/trustify-dependency-analytics",
-            "number": 677,
-            "author": "dependabot",
-            "engaged_at": "2026-10-26T08:37:37Z"
-          },
-          {
-            "title": "fix: support Gradle version catalog (libs.versions.toml) in analysis",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/668",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 668,
-            "author": "Strum355",
-            "engaged_at": "2026-10-13T11:48:21Z"
-          },
-          {
-            "title": "chore(deps-dev): bump source-map-js from 1.2.1 to 1.2.2",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/946",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 946,
-            "author": "dependabot",
-            "engaged_at": "2026-10-06T11:11:26Z"
-          },
-          {
-            "title": "chore(deps-dev): bump brace-expansion from 1.1.18 to 1.1.21",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/945",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 945,
-            "author": "dependabot",
-            "engaged_at": "2026-10-06T10:46:17Z"
-          },
-          {
-            "title": "chore(deps): bump ip-address from 10.5.0 to 10.7.3",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/944",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 944,
-            "author": "dependabot",
-            "engaged_at": "2026-10-06T10:43:06Z"
-          },
-          {
-            "title": "chore(deps-dev): bump fast-uri from 3.1.6 to 3.1.8",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/943",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 943,
-            "author": "dependabot",
-            "engaged_at": "2026-10-06T09:03:43Z"
-          },
-          {
-            "title": "chore(deps-dev): bump @babel/core from 7.27.4 to 7.29.7",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/942",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 942,
-            "author": "dependabot",
-            "engaged_at": "2026-10-06T09:00:44Z"
-          },
-          {
-            "title": "feat(remediate): add exclude option to runRemediation and --exclude CLI flag",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/650",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 650,
-            "author": "Strum355",
-            "engaged_at": "2026-10-06T05:22:51Z"
-          },
-          {
-            "title": "chore(deps-dev): bump js-yaml from 3.14.2 to 3.15.2",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/939",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 939,
-            "author": "dependabot",
-            "engaged_at": "2026-09-29T07:53:03Z"
-          },
-          {
-            "title": "chore(deps): bump smol-toml from 1.6.1 to 1.9.0",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/938",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 938,
-            "author": "dependabot",
-            "engaged_at": "2026-09-29T06:46:58Z"
-          },
-          {
-            "title": "build(deps): bump undici from 6.28.0 to 6.29.0",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/649",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 649,
-            "author": "dependabot",
-            "engaged_at": "2026-09-29T06:32:59Z"
-          },
-          {
-            "title": "chore(deps-dev): bump browserslist from 4.28.1 to 4.29.2",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/935",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 935,
-            "author": "dependabot",
-            "engaged_at": "2026-09-29T06:27:38Z"
-          },
-          {
-            "title": "build(deps): bump fast-uri from 3.1.6 to 3.1.8",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/646",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 646,
-            "author": "dependabot",
-            "engaged_at": "2026-09-29T06:25:31Z"
-          },
-          {
-            "title": "chore(deps): upgrade vulnerable deps",
-            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/664",
-            "repo": "guacsec/trustify-dependency-analytics",
-            "number": 664,
-            "author": "ruromero",
-            "engaged_at": "2026-09-28T13:15:52Z"
-          },
-          {
-            "title": "chore: bump javascript-api version",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/940",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 940,
-            "author": "Strum355",
-            "engaged_at": "2026-09-24T11:31:32Z"
           }
         ]
       },
@@ -10076,7 +10043,7 @@
             "repo": "guacsec/trustify",
             "number": 3030,
             "author": "mrrajan",
-            "engaged_at": "2026-12-15T17:30:40Z"
+            "engaged_at": "2026-12-17T11:21:29Z"
           },
           {
             "title": "fix(purl): backport multi-build remediation reports to 0.7.z",
