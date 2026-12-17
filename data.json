@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:57:20.775866478Z",
+  "generated_at": "2026-12-17T09:08:14.790838902Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1126,7 +1126,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-11T06:44:06Z",
-      "updated_at": "2026-12-16T06:44:09Z",
+      "updated_at": "2026-12-17T06:43:54Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -1839,10 +1839,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/294127260?u=0bfbd2a23dff03fbcf62637db2ed91509e348ad0\u0026v=4"
       },
       "created_at": "2026-12-15T09:18:39Z",
-      "updated_at": "2026-12-15T12:41:30Z",
+      "updated_at": "2026-12-17T08:35:08Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -1863,13 +1863,13 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
       },
       "created_at": "2026-12-15T13:04:14Z",
-      "updated_at": "2026-12-15T14:23:01Z",
+      "updated_at": "2026-12-17T08:05:46Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "approved_count": 0,
+        "approved_count": 1,
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 4,
@@ -1929,7 +1929,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/6443576?u=4ac721def825b5ea53a02819a1723113e5669855\u0026v=4"
       },
       "created_at": "2026-12-15T20:35:00Z",
-      "updated_at": "2026-12-16T17:51:58Z",
+      "updated_at": "2026-12-17T06:52:14Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1938,7 +1938,7 @@
         "approved_count": 0,
         "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 0,
+      "unresolved_conversations": 1,
       "labels": []
     },
     {
@@ -1951,10 +1951,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
       },
       "created_at": "2026-12-16T08:34:47Z",
-      "updated_at": "2026-12-16T08:53:11Z",
+      "updated_at": "2026-12-17T08:20:51Z",
       "is_draft": true,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -1973,10 +1973,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-16T08:37:38Z",
-      "updated_at": "2026-12-16T08:37:40Z",
+      "updated_at": "2026-12-17T08:45:45Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -1989,22 +1989,22 @@
       ]
     },
     {
-      "title": "chore: remove the install-action hash to avoid future dependabot updates",
-      "url": "https://github.com/guacsec/trustify/pull/3039",
-      "number": 3039,
+      "title": "fix(auth): use openid 0.27.1 for OIDC discovery",
+      "url": "https://github.com/guacsec/trustify/pull/3041",
+      "number": 3041,
       "repo": "guacsec/trustify",
       "author": {
-        "login": "helio-frota",
-        "avatar_url": "https://avatars.githubusercontent.com/u/6443576?u=4ac721def825b5ea53a02819a1723113e5669855\u0026v=4"
+        "login": "ctron",
+        "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
       },
-      "created_at": "2026-12-16T12:57:53Z",
-      "updated_at": "2026-12-16T17:51:53Z",
+      "created_at": "2026-12-17T06:37:27Z",
+      "updated_at": "2026-12-17T07:34:31Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "approved_count": 0,
+        "approved_count": 1,
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 0,
@@ -3515,7 +3515,7 @@
       "labels": []
     },
     {
-      "title": "chore(deps): update operator-3-2-0 to d00fd11",
+      "title": "chore(deps): update operator-3-2-0 to 5fac15a",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/691",
       "number": 691,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
@@ -3524,7 +3524,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
       "created_at": "2026-12-07T16:08:40Z",
-      "updated_at": "2026-12-17T00:10:22Z",
+      "updated_at": "2026-12-17T08:14:00Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3605,7 +3605,7 @@
       "labels": []
     },
     {
-      "title": "chore(deps): update operator-3-1-1 to d22da82",
+      "title": "chore(deps): update operator-3-1-1 to a8607c6",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/758",
       "number": 758,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
@@ -3614,7 +3614,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
       "created_at": "2026-12-16T08:07:19Z",
-      "updated_at": "2026-12-17T00:09:12Z",
+      "updated_at": "2026-12-17T08:15:13Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3629,81 +3629,6 @@
       ]
     },
     {
-      "title": "chore(deps): update registry.access.redhat.com/ubi9/go-toolset docker digest to 73d40ef",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/765",
-      "number": 765,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-12-16T20:03:01Z",
-      "updated_at": "2026-12-17T00:03:44Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "/approve",
-        "/lgtm"
-      ]
-    },
-    {
-      "title": "chore(deps): update registry.access.redhat.com/ubi9/go-toolset docker digest to 73d40ef",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/767",
-      "number": 767,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-12-16T20:03:15Z",
-      "updated_at": "2026-12-17T00:03:41Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "/approve",
-        "/lgtm"
-      ]
-    },
-    {
-      "title": "chore(deps): update ghcr.io/actions/actions-runner docker tag to v2.339.1",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/768",
-      "number": 768,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-12-17T00:03:36Z",
-      "updated_at": "2026-12-17T00:03:37Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "/approve",
-        "/lgtm"
-      ]
-    },
-    {
       "title": "chore(deps): update ghcr.io/actions/actions-runner docker tag to v2.339.1",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/769",
       "number": 769,
@@ -3713,7 +3638,82 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
       "created_at": "2026-12-17T00:03:51Z",
-      "updated_at": "2026-12-17T00:03:52Z",
+      "updated_at": "2026-12-17T08:03:19Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "/approve",
+        "/lgtm"
+      ]
+    },
+    {
+      "title": "chore(deps): update registry.access.redhat.com/ubi9/go-toolset docker digest to 9d2c552",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/773",
+      "number": 773,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "red-hat-konflux-kflux-prd-rh02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
+      },
+      "created_at": "2026-12-17T04:02:43Z",
+      "updated_at": "2026-12-17T08:03:24Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "/approve",
+        "/lgtm"
+      ]
+    },
+    {
+      "title": "chore(deps): update registry.access.redhat.com/ubi9/go-toolset docker digest to 9d2c552",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/774",
+      "number": 774,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "red-hat-konflux-kflux-prd-rh02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
+      },
+      "created_at": "2026-12-17T04:03:18Z",
+      "updated_at": "2026-12-17T08:03:14Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "/approve",
+        "/lgtm"
+      ]
+    },
+    {
+      "title": "chore(deps): update registry.access.redhat.com/ubi9/go-toolset docker digest to 9d2c552",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/775",
+      "number": 775,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "red-hat-konflux-kflux-prd-rh02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
+      },
+      "created_at": "2026-12-17T08:03:11Z",
+      "updated_at": "2026-12-17T08:03:12Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3751,44 +3751,19 @@
       "labels": []
     },
     {
-      "title": "Update Konflux references",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator-fbc/pull/77",
-      "number": 77,
+      "title": "Red Hat Konflux kflux-prd-rh02 update exploit-intelligence-fbc-v423",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator-fbc/pull/79",
+      "number": 79,
       "repo": "RHEcosystemAppEng/exploit-iq-operator-fbc",
       "author": {
         "login": "red-hat-konflux-kflux-prd-rh02",
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
-      "created_at": "2026-12-16T20:02:54Z",
-      "updated_at": "2026-12-17T00:02:59Z",
+      "created_at": "2026-12-17T07:21:06Z",
+      "updated_at": "2026-12-17T07:21:06Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "/approve",
-        "/lgtm"
-      ]
-    },
-    {
-      "title": "Add the OCP 4.23 catalog for EI 3.2.0",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator-fbc/pull/78",
-      "number": 78,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator-fbc",
-      "author": {
-        "login": "xinredhat",
-        "avatar_url": "https://avatars.githubusercontent.com/u/53755997?u=28e7d5452d9678da29cc6aeb33de23acd4ff0c60\u0026v=4"
-      },
-      "created_at": "2026-12-17T02:38:02Z",
-      "updated_at": "2026-12-17T02:52:05Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -4188,31 +4163,6 @@
       ]
     },
     {
-      "title": "Update scikit-learn requirement from \u003e=1.3.0 to \u003e=1.9.1",
-      "url": "https://github.com/RHEcosystemAppEng/exploitiq-tests-automation/pull/35",
-      "number": 35,
-      "repo": "RHEcosystemAppEng/exploitiq-tests-automation",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-09-24T14:21:05Z",
-      "updated_at": "2026-09-24T14:21:07Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "python"
-      ]
-    },
-    {
       "title": "Bump urllib3 from 2.6.3 to 2.8.0",
       "url": "https://github.com/RHEcosystemAppEng/exploitiq-tests-automation/pull/36",
       "number": 36,
@@ -4477,11 +4427,36 @@
         "dependencies",
         "python"
       ]
+    },
+    {
+      "title": "Update scikit-learn requirement from \u003e=1.3.0 to \u003e=1.10.0",
+      "url": "https://github.com/RHEcosystemAppEng/exploitiq-tests-automation/pull/55",
+      "number": 55,
+      "repo": "RHEcosystemAppEng/exploitiq-tests-automation",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-17T05:10:19Z",
+      "updated_at": "2026-12-17T05:10:20Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": null,
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "python"
+      ]
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-18T02:56:23Z",
+    "since": "2026-09-18T09:07:13Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
@@ -5555,8 +5530,24 @@
       },
       {
         "login": "rh-jfuller",
-        "reviews": 101,
+        "reviews": 103,
         "prs": [
+          {
+            "title": "perf(correlation): bound advisory extraction memory",
+            "url": "https://github.com/guacsec/trustify/pull/3028",
+            "repo": "guacsec/trustify",
+            "number": 3028,
+            "author": "ctron",
+            "engaged_at": "2026-12-17T08:05:46Z"
+          },
+          {
+            "title": "fix(auth): use openid 0.27.1 for OIDC discovery",
+            "url": "https://github.com/guacsec/trustify/pull/3041",
+            "repo": "guacsec/trustify",
+            "number": 3041,
+            "author": "ctron",
+            "engaged_at": "2026-12-17T07:34:31Z"
+          },
           {
             "title": "build(deps): bump taiki-e/install-action from 2.90.19 to 2.91.0 in /.github/actions/setup-console in the github-actions group across 1 directory",
             "url": "https://github.com/guacsec/trustify/pull/3023",
@@ -7103,15 +7094,31 @@
       },
       {
         "login": "ctron",
-        "reviews": 85,
+        "reviews": 87,
         "prs": [
+          {
+            "title": "build(deps): bump itertools from 0.15.0 to 0.16.0 in the rust-dependencies group",
+            "url": "https://github.com/guacsec/trustify/pull/3042",
+            "repo": "guacsec/trustify",
+            "number": 3042,
+            "author": "dependabot",
+            "engaged_at": "2026-12-17T07:43:58Z"
+          },
           {
             "title": "ci: cache vcpkg openssl builds on windows",
             "url": "https://github.com/guacsec/trustify/pull/3034",
             "repo": "guacsec/trustify",
             "number": 3034,
             "author": "helio-frota",
-            "engaged_at": "2026-12-16T07:26:15Z"
+            "engaged_at": "2026-12-17T06:52:13Z"
+          },
+          {
+            "title": "chore: remove the install-action hash to avoid future dependabot updates",
+            "url": "https://github.com/guacsec/trustify/pull/3039",
+            "repo": "guacsec/trustify",
+            "number": 3039,
+            "author": "helio-frota",
+            "engaged_at": "2026-12-17T06:35:40Z"
           },
           {
             "title": "build(deps): bump taiki-e/install-action from 2.91.0 to 2.91.1 in /.github/actions/setup-console in the github-actions group across 1 directory",
@@ -8291,8 +8298,16 @@
       },
       {
         "login": "tmihalac",
-        "reviews": 46,
+        "reviews": 47,
         "prs": [
+          {
+            "title": "Add the OCP 4.23 catalog for EI 3.2.0",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator-fbc/pull/78",
+            "repo": "RHEcosystemAppEng/exploit-iq-operator-fbc",
+            "number": 78,
+            "author": "xinredhat",
+            "engaged_at": "2026-12-17T07:24:39Z"
+          },
           {
             "title": "fix: harden cross-ecosystem reachability verdicts",
             "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/406",
