@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:13:31.35412654Z",
+  "generated_at": "2026-12-17T23:45:03.856817534Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1810,28 +1810,6 @@
       "labels": []
     },
     {
-      "title": "docs(importer): document application/json request body for enableImporter",
-      "url": "https://github.com/guacsec/trustify/pull/3046",
-      "number": 3046,
-      "repo": "guacsec/trustify",
-      "author": {
-        "login": "gildub",
-        "avatar_url": "https://avatars.githubusercontent.com/u/1901741?u=8c6ef77e56e4cb80d42c3a8a73128e3e150fa61a\u0026v=4"
-      },
-      "created_at": "2026-12-17T19:10:49Z",
-      "updated_at": "2026-12-17T19:21:42Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
       "title": "Appeng 5620",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/316",
       "number": 316,
@@ -3504,7 +3482,7 @@
       "updated_at": "2026-12-17T20:03:39Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -3529,7 +3507,7 @@
       "updated_at": "2026-12-17T20:02:52Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -3554,7 +3532,7 @@
       "updated_at": "2026-12-17T20:03:37Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -3567,7 +3545,7 @@
       ]
     },
     {
-      "title": "chore(deps): update operator-3-2-0 to e314db3",
+      "title": "chore(deps): update operator-3-2-0 to 884df98",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/783",
       "number": 783,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
@@ -3576,7 +3554,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
       "created_at": "2026-12-17T16:34:28Z",
-      "updated_at": "2026-12-17T16:34:29Z",
+      "updated_at": "2026-12-17T20:13:22Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -4321,7 +4299,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-18T20:12:33Z",
+    "since": "2026-09-18T23:44:10Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
