@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:55:57.110735603Z",
+  "generated_at": "2026-12-18T16:01:05.504781088Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1408,74 +1408,6 @@
       "labels": []
     },
     {
-      "title": "feat(crypto): rename \"Policy\" column to \"PQC compliance\"",
-      "url": "https://github.com/guacsec/trustify-ui/pull/1543",
-      "number": 1543,
-      "repo": "guacsec/trustify-ui",
-      "author": {
-        "login": "gildub",
-        "avatar_url": "https://avatars.githubusercontent.com/u/1901741?u=8c6ef77e56e4cb80d42c3a8a73128e3e150fa61a\u0026v=4"
-      },
-      "created_at": "2026-12-18T09:24:00Z",
-      "updated_at": "2026-12-18T09:42:38Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "PENDING",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "backport release/0.7.z"
-      ]
-    },
-    {
-      "title": "feat(crypto): rename \"Policy\" column to \"PQC compliance\" (#1543) [Backport release/0.7.z]",
-      "url": "https://github.com/guacsec/trustify-ui/pull/1544",
-      "number": 1544,
-      "repo": "guacsec/trustify-ui",
-      "author": {
-        "login": "gildub",
-        "avatar_url": "https://avatars.githubusercontent.com/u/1901741?u=8c6ef77e56e4cb80d42c3a8a73128e3e150fa61a\u0026v=4"
-      },
-      "created_at": "2026-12-18T09:30:37Z",
-      "updated_at": "2026-12-18T09:43:28Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "fix(remediation): share PURL parsing for display fields",
-      "url": "https://github.com/guacsec/trustify-ui/pull/1545",
-      "number": 1545,
-      "repo": "guacsec/trustify-ui",
-      "author": {
-        "login": "ruromero",
-        "avatar_url": "https://avatars.githubusercontent.com/u/637557?v=4"
-      },
-      "created_at": "2026-12-18T09:38:38Z",
-      "updated_at": "2026-12-18T09:52:48Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "PENDING",
-      "size": null,
-      "reviews": {
-        "approved_count": 1,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
       "title": "feat(validation): add document validation module",
       "url": "https://github.com/guacsec/trustify/pull/2551",
       "number": 2551,
@@ -1753,7 +1685,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/294127260?u=0bfbd2a23dff03fbcf62637db2ed91509e348ad0\u0026v=4"
       },
       "created_at": "2026-12-15T09:18:39Z",
-      "updated_at": "2026-12-18T07:24:47Z",
+      "updated_at": "2026-12-18T13:03:07Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1799,7 +1731,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/86094767?u=ce64dcaa7e6830ae9816eea2488b9817d7db4107\u0026v=4"
       },
       "created_at": "2026-12-15T13:27:20Z",
-      "updated_at": "2026-12-18T08:28:33Z",
+      "updated_at": "2026-12-18T13:41:11Z",
       "is_draft": true,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -1843,10 +1775,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
       },
       "created_at": "2026-12-16T08:34:47Z",
-      "updated_at": "2026-12-17T10:19:54Z",
+      "updated_at": "2026-12-18T13:47:27Z",
       "is_draft": true,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -1856,7 +1788,7 @@
       "labels": []
     },
     {
-      "title": "build(deps): bump the rust-dependencies group with 6 updates",
+      "title": "build(deps): bump the rust-dependencies group across 1 directory with 6 updates",
       "url": "https://github.com/guacsec/trustify/pull/3048",
       "number": 3048,
       "repo": "guacsec/trustify",
@@ -1865,7 +1797,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-18T06:55:53Z",
-      "updated_at": "2026-12-18T06:55:55Z",
+      "updated_at": "2026-12-18T10:32:16Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -1906,25 +1838,25 @@
       ]
     },
     {
-      "title": "feat(correlation): report processed items as OpenTelemetry metric",
-      "url": "https://github.com/guacsec/trustify/pull/3050",
-      "number": 3050,
+      "title": "chore: change vcpkg cache key",
+      "url": "https://github.com/guacsec/trustify/pull/3051",
+      "number": 3051,
       "repo": "guacsec/trustify",
       "author": {
-        "login": "ctron",
-        "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
+        "login": "helio-frota",
+        "avatar_url": "https://avatars.githubusercontent.com/u/6443576?u=4ac721def825b5ea53a02819a1723113e5669855\u0026v=4"
       },
-      "created_at": "2026-12-18T07:01:57Z",
-      "updated_at": "2026-12-18T09:26:31Z",
+      "created_at": "2026-12-18T10:24:26Z",
+      "updated_at": "2026-12-18T14:47:13Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "approved_count": 1,
+        "approved_count": 0,
         "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 0,
+      "unresolved_conversations": 1,
       "labels": []
     },
     {
@@ -4395,7 +4327,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-19T09:54:57Z",
+    "since": "2026-09-19T16:00:00Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
@@ -6873,8 +6805,16 @@
       },
       {
         "login": "ctron",
-        "reviews": 87,
+        "reviews": 88,
         "prs": [
+          {
+            "title": "chore: change vcpkg cache key",
+            "url": "https://github.com/guacsec/trustify/pull/3051",
+            "repo": "guacsec/trustify",
+            "number": 3051,
+            "author": "helio-frota",
+            "engaged_at": "2026-12-18T14:18:00Z"
+          },
           {
             "title": "ci: cache vcpkg openssl builds on windows",
             "url": "https://github.com/guacsec/trustify/pull/3034",
@@ -7575,8 +7515,16 @@
       },
       {
         "login": "ruromero",
-        "reviews": 61,
+        "reviews": 62,
         "prs": [
+          {
+            "title": "feat(crypto): rename \"Policy\" column to \"PQC compliance\"",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1543",
+            "repo": "guacsec/trustify-ui",
+            "number": 1543,
+            "author": "gildub",
+            "engaged_at": "2026-12-18T10:14:07Z"
+          },
           {
             "title": "build(release): prepare v2.1.2",
             "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/699",
