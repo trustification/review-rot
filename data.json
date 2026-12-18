@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:01:05.504781088Z",
+  "generated_at": "2026-12-18T23:48:35.537425607Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1731,8 +1731,8 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/86094767?u=ce64dcaa7e6830ae9816eea2488b9817d7db4107\u0026v=4"
       },
       "created_at": "2026-12-15T13:27:20Z",
-      "updated_at": "2026-12-18T13:41:11Z",
-      "is_draft": true,
+      "updated_at": "2026-12-18T17:35:08Z",
+      "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
       "size": null,
@@ -1740,7 +1740,7 @@
         "approved_count": 0,
         "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 2,
+      "unresolved_conversations": 5,
       "labels": []
     },
     {
@@ -1838,16 +1838,16 @@
       ]
     },
     {
-      "title": "chore: change vcpkg cache key",
-      "url": "https://github.com/guacsec/trustify/pull/3051",
-      "number": 3051,
+      "title": "chore: fix wrong check during previous changes related to cache",
+      "url": "https://github.com/guacsec/trustify/pull/3053",
+      "number": 3053,
       "repo": "guacsec/trustify",
       "author": {
         "login": "helio-frota",
         "avatar_url": "https://avatars.githubusercontent.com/u/6443576?u=4ac721def825b5ea53a02819a1723113e5669855\u0026v=4"
       },
-      "created_at": "2026-12-18T10:24:26Z",
-      "updated_at": "2026-12-18T14:47:13Z",
+      "created_at": "2026-12-18T18:57:46Z",
+      "updated_at": "2026-12-18T18:58:45Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1856,7 +1856,7 @@
         "approved_count": 0,
         "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 1,
+      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -4327,7 +4327,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-19T16:00:00Z",
+    "since": "2026-09-19T23:47:37Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
@@ -5321,8 +5321,16 @@
       },
       {
         "login": "gildub",
-        "reviews": 94,
+        "reviews": 95,
         "prs": [
+          {
+            "title": "chore: change vcpkg cache key",
+            "url": "https://github.com/guacsec/trustify/pull/3051",
+            "repo": "guacsec/trustify",
+            "number": 3051,
+            "author": "helio-frota",
+            "engaged_at": "2026-12-18T16:51:00Z"
+          },
           {
             "title": "fix(remediation): share PURL parsing for display fields",
             "url": "https://github.com/guacsec/trustify-ui/pull/1545",
@@ -9795,7 +9803,7 @@
             "repo": "guacsec/trustify",
             "number": 3030,
             "author": "mrrajan",
-            "engaged_at": "2026-12-17T11:21:29Z"
+            "engaged_at": "2026-12-18T17:35:14Z"
           },
           {
             "title": "fix(purl): backport multi-build remediation reports to 0.7.z",
