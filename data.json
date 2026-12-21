@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:48:35.537425607Z",
+  "generated_at": "2026-12-21T03:11:43.460187005Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -433,6 +433,31 @@
       },
       "unresolved_conversations": 0,
       "labels": []
+    },
+    {
+      "title": "chore(deps-dev): bump semver from 7.7.1 to 7.8.6",
+      "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/971",
+      "number": 971,
+      "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-19T02:04:43Z",
+      "updated_at": "2026-12-19T02:04:44Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ]
     },
     {
       "title": "build(deps): bump codecov/codecov-action from 5 to 7",
@@ -1913,7 +1938,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/111881174?u=12113a59eb316d1e7a1290a3d5c2cfb0b1fe9ff5\u0026v=4"
       },
       "created_at": "2026-10-06T01:05:31Z",
-      "updated_at": "2026-12-16T13:45:27Z",
+      "updated_at": "2026-12-20T12:00:19Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -3006,6 +3031,28 @@
       "labels": []
     },
     {
+      "title": "[Snyk] Fix for 2 vulnerabilities",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/457",
+      "number": 457,
+      "repo": "RHEcosystemAppEng/exploit-iq-client",
+      "author": {
+        "login": "ptomanRH",
+        "avatar_url": "https://avatars.githubusercontent.com/u/193603976?u=46fde1183f07f456b4b0a75f5c5351cd63fd8212\u0026v=4"
+      },
+      "created_at": "2026-12-20T12:10:17Z",
+      "updated_at": "2026-12-20T12:10:18Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
       "title": "chore(deps): bump flask from 3.1.1 to 3.1.3",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-feedback-api/pull/10",
       "number": 10,
@@ -3452,7 +3499,7 @@
       "labels": []
     },
     {
-      "title": "chore(deps): update operator-3-1-1 to 08805e1",
+      "title": "chore(deps): update operator-3-1-1 to 7632ffc",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/758",
       "number": 758,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
@@ -3461,7 +3508,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
       "created_at": "2026-12-16T08:07:19Z",
-      "updated_at": "2026-12-17T16:54:14Z",
+      "updated_at": "2026-12-19T16:08:03Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3498,82 +3545,7 @@
       "labels": []
     },
     {
-      "title": "chore(deps): update konflux references",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/779",
-      "number": 779,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-12-17T12:03:22Z",
-      "updated_at": "2026-12-17T20:03:39Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "/approve",
-        "/lgtm"
-      ]
-    },
-    {
-      "title": "chore(deps): update konflux references",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/781",
-      "number": 781,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-12-17T12:03:28Z",
-      "updated_at": "2026-12-17T20:02:52Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "/approve",
-        "/lgtm"
-      ]
-    },
-    {
-      "title": "chore(deps): update konflux references",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/782",
-      "number": 782,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-12-17T12:03:34Z",
-      "updated_at": "2026-12-17T20:03:37Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "/approve",
-        "/lgtm"
-      ]
-    },
-    {
-      "title": "chore(deps): update operator-3-2-0 to 884df98",
+      "title": "chore(deps): update operator-3-2-0 to 3be58ba",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/783",
       "number": 783,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
@@ -3582,7 +3554,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
       "created_at": "2026-12-17T16:34:28Z",
-      "updated_at": "2026-12-17T20:13:22Z",
+      "updated_at": "2026-12-19T16:06:46Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3594,6 +3566,81 @@
       "unresolved_conversations": 0,
       "labels": [
         "konflux-nudge"
+      ]
+    },
+    {
+      "title": "chore(deps): update konflux references to 8af9647",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/792",
+      "number": 792,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "red-hat-konflux-kflux-prd-rh02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
+      },
+      "created_at": "2026-12-19T20:04:25Z",
+      "updated_at": "2026-12-19T20:04:26Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "/approve",
+        "/lgtm"
+      ]
+    },
+    {
+      "title": "chore(deps): update konflux references to 8af9647",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/793",
+      "number": 793,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "red-hat-konflux-kflux-prd-rh02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
+      },
+      "created_at": "2026-12-19T20:04:29Z",
+      "updated_at": "2026-12-20T00:01:57Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "/approve",
+        "/lgtm"
+      ]
+    },
+    {
+      "title": "chore(deps): update konflux references to 8af9647",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/794",
+      "number": 794,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "red-hat-konflux-kflux-prd-rh02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
+      },
+      "created_at": "2026-12-19T20:04:42Z",
+      "updated_at": "2026-12-19T20:04:43Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "/approve",
+        "/lgtm"
       ]
     },
     {
@@ -3619,16 +3666,16 @@
       "labels": []
     },
     {
-      "title": "Update Konflux references",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator-fbc/pull/81",
-      "number": 81,
+      "title": "Update Konflux references to 8af9647",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator-fbc/pull/84",
+      "number": 84,
       "repo": "RHEcosystemAppEng/exploit-iq-operator-fbc",
       "author": {
         "login": "red-hat-konflux-kflux-prd-rh02",
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
-      "created_at": "2026-12-17T12:03:26Z",
-      "updated_at": "2026-12-17T20:03:06Z",
+      "created_at": "2026-12-19T20:05:05Z",
+      "updated_at": "2026-12-19T20:05:06Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -4327,7 +4374,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-19T23:47:37Z",
+    "since": "2026-09-22T03:10:46Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
@@ -5321,7 +5368,7 @@
       },
       {
         "login": "gildub",
-        "reviews": 95,
+        "reviews": 93,
         "prs": [
           {
             "title": "chore: change vcpkg cache key",
@@ -6066,28 +6113,12 @@
             "number": 1269,
             "author": "helio-frota",
             "engaged_at": "2026-09-22T12:44:58Z"
-          },
-          {
-            "title": "feat(sbom-upload): list CycloneDX 1.7 as an accepted version",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1264",
-            "repo": "guacsec/trustify-ui",
-            "number": 1264,
-            "author": "rhredhat",
-            "engaged_at": "2026-09-21T13:21:26Z"
-          },
-          {
-            "title": "chore(openapi): [main] update client/openapi/trustd.yaml",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1263",
-            "repo": "guacsec/trustify-ui",
-            "number": 1263,
-            "author": "trustify-ci-bot",
-            "engaged_at": "2026-09-21T13:02:28Z"
           }
         ]
       },
       {
         "login": "rh-jfuller",
-        "reviews": 90,
+        "reviews": 85,
         "prs": [
           {
             "title": "perf(correlation): bound advisory extraction memory",
@@ -6768,52 +6799,12 @@
             "number": 2627,
             "author": "mrrajan",
             "engaged_at": "2026-09-22T10:58:31Z"
-          },
-          {
-            "title": "feat(ingestor): accept CycloneDX 1.7 and ingest extended license details into licensing_infos",
-            "url": "https://github.com/guacsec/trustify/pull/2668",
-            "repo": "guacsec/trustify",
-            "number": 2668,
-            "author": "rhredhat",
-            "engaged_at": "2026-09-21T17:55:13Z"
-          },
-          {
-            "title": "fix(purl): expose fixed_versions in PurlStatus and has_fix_versions filter (v2 and v3)",
-            "url": "https://github.com/guacsec/trustify/pull/2662",
-            "repo": "guacsec/trustify",
-            "number": 2662,
-            "author": "ruromero",
-            "engaged_at": "2026-09-21T16:43:10Z"
-          },
-          {
-            "title": "fix(lint): deny todo!, panic!, unimplemented! in production code",
-            "url": "https://github.com/guacsec/trustify/pull/2681",
-            "repo": "guacsec/trustify",
-            "number": 2681,
-            "author": "ctron",
-            "engaged_at": "2026-09-21T15:43:04Z"
-          },
-          {
-            "title": "Update command to run trustd-pm to trustd",
-            "url": "https://github.com/guacsec/trustify/pull/2661",
-            "repo": "guacsec/trustify",
-            "number": 2661,
-            "author": "jameslabocki",
-            "engaged_at": "2026-09-21T09:42:25Z"
-          },
-          {
-            "title": "fix(ingestor): create_doc to update timestamp when reingesting",
-            "url": "https://github.com/guacsec/trustify/pull/2670",
-            "repo": "guacsec/trustify",
-            "number": 2670,
-            "author": "gildub",
-            "engaged_at": "2026-09-21T09:26:55Z"
           }
         ]
       },
       {
         "login": "ctron",
-        "reviews": 88,
+        "reviews": 84,
         "prs": [
           {
             "title": "chore: change vcpkg cache key",
@@ -7486,38 +7477,6 @@
             "number": 2678,
             "author": "rh-jfuller",
             "engaged_at": "2026-09-22T09:19:15Z"
-          },
-          {
-            "title": "fix(bulk-delete): single and bulk delete endpoints to behave identically",
-            "url": "https://github.com/guacsec/trustify/pull/2683",
-            "repo": "guacsec/trustify",
-            "number": 2683,
-            "author": "gildub",
-            "engaged_at": "2026-09-21T14:37:57Z"
-          },
-          {
-            "title": "fix(ingestor): create_doc to update timestamp when reingesting",
-            "url": "https://github.com/guacsec/trustify/pull/2670",
-            "repo": "guacsec/trustify",
-            "number": 2670,
-            "author": "gildub",
-            "engaged_at": "2026-09-21T11:57:13Z"
-          },
-          {
-            "title": "feat(ingestor): accept CycloneDX 1.7 and ingest extended license details into licensing_infos",
-            "url": "https://github.com/guacsec/trustify/pull/2668",
-            "repo": "guacsec/trustify",
-            "number": 2668,
-            "author": "rhredhat",
-            "engaged_at": "2026-09-21T09:07:17Z"
-          },
-          {
-            "title": "feat(importer): unified auth model with shared HTTP client builder",
-            "url": "https://github.com/guacsec/trustify/pull/2645",
-            "repo": "guacsec/trustify",
-            "number": 2645,
-            "author": "ruromero",
-            "engaged_at": "2026-09-21T06:44:48Z"
           }
         ]
       },
@@ -8028,20 +7987,20 @@
         "reviews": 47,
         "prs": [
           {
+            "title": "fix: harden cross-ecosystem reachability verdicts",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/406",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 406,
+            "author": "heatherzh01",
+            "engaged_at": "2026-12-20T12:00:19Z"
+          },
+          {
             "title": "Add the OCP 4.23 catalog for EI 3.2.0",
             "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator-fbc/pull/78",
             "repo": "RHEcosystemAppEng/exploit-iq-operator-fbc",
             "number": 78,
             "author": "xinredhat",
             "engaged_at": "2026-12-17T07:24:39Z"
-          },
-          {
-            "title": "fix: harden cross-ecosystem reachability verdicts",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/406",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 406,
-            "author": "heatherzh01",
-            "engaged_at": "2026-12-16T13:45:26Z"
           },
           {
             "title": "fix(TC-7264): point About help link to EI guide",
@@ -8407,7 +8366,7 @@
       },
       {
         "login": "helio-frota",
-        "reviews": 36,
+        "reviews": 34,
         "prs": [
           {
             "title": "feat(correlation): report processed items as OpenTelemetry metric",
@@ -8680,28 +8639,12 @@
             "number": 1277,
             "author": "trustify-ci-bot",
             "engaged_at": "2026-09-23T13:51:42Z"
-          },
-          {
-            "title": "fix(upload): get duplicated warning",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1265",
-            "repo": "guacsec/trustify-ui",
-            "number": 1265,
-            "author": "gildub",
-            "engaged_at": "2026-09-21T14:01:09Z"
-          },
-          {
-            "title": "build(deps): bump Antora and js-yaml in docs book",
-            "url": "https://github.com/guacsec/trustify/pull/2677",
-            "repo": "guacsec/trustify",
-            "number": 2677,
-            "author": "rh-jfuller",
-            "engaged_at": "2026-09-21T11:22:54Z"
           }
         ]
       },
       {
         "login": "Strum355",
-        "reviews": 31,
+        "reviews": 30,
         "prs": [
           {
             "title": "fix(xtask): retry incomplete dump correlation",
@@ -8942,14 +8885,6 @@
             "number": 600,
             "author": "a-oren",
             "engaged_at": "2026-09-23T10:24:01Z"
-          },
-          {
-            "title": "build(deps): bump Antora and js-yaml in docs book",
-            "url": "https://github.com/guacsec/trustify/pull/2677",
-            "repo": "guacsec/trustify",
-            "number": 2677,
-            "author": "rh-jfuller",
-            "engaged_at": "2026-09-21T11:21:05Z"
           }
         ]
       },
@@ -9629,8 +9564,16 @@
       },
       {
         "login": "xinredhat",
-        "reviews": 20,
+        "reviews": 21,
         "prs": [
+          {
+            "title": "chore(deps): update konflux references to 8af9647",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/793",
+            "repo": "RHEcosystemAppEng/exploit-iq-operator",
+            "number": 793,
+            "author": "red-hat-konflux-kflux-prd-rh02",
+            "engaged_at": "2026-12-20T00:01:57Z"
+          },
           {
             "title": "chore(deps): update konflux references",
             "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/546",
@@ -10272,44 +10215,6 @@
         ]
       },
       {
-        "login": "vobratil",
-        "reviews": 4,
-        "prs": [
-          {
-            "title": "fix(remediation): decode PURL versions for table and CSV",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1482",
-            "repo": "guacsec/trustify-ui",
-            "number": 1482,
-            "author": "ruromero",
-            "engaged_at": "2026-12-02T14:06:25Z"
-          },
-          {
-            "title": "docs: align AI commit attribution with Trustify conventions",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1483",
-            "repo": "guacsec/trustify-ui",
-            "number": 1483,
-            "author": "ruromero",
-            "engaged_at": "2026-12-02T12:59:29Z"
-          },
-          {
-            "title": "test(advisories): clarify ordering fixtures and coverage",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1471",
-            "repo": "guacsec/trustify-ui",
-            "number": 1471,
-            "author": "ruromero",
-            "engaged_at": "2026-12-02T12:52:03Z"
-          },
-          {
-            "title": "tests: Add UI tests for the Search page",
-            "url": "https://github.com/guacsec/trustify-ui/pull/721",
-            "repo": "guacsec/trustify-ui",
-            "number": 721,
-            "author": "matejnesuta",
-            "engaged_at": "2026-09-21T13:28:57Z"
-          }
-        ]
-      },
-      {
         "login": "mrrajan",
         "reviews": 3,
         "prs": [
@@ -10336,6 +10241,36 @@
             "number": 1341,
             "author": "helio-frota",
             "engaged_at": "2026-10-22T15:08:23Z"
+          }
+        ]
+      },
+      {
+        "login": "vobratil",
+        "reviews": 3,
+        "prs": [
+          {
+            "title": "fix(remediation): decode PURL versions for table and CSV",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1482",
+            "repo": "guacsec/trustify-ui",
+            "number": 1482,
+            "author": "ruromero",
+            "engaged_at": "2026-12-02T14:06:25Z"
+          },
+          {
+            "title": "docs: align AI commit attribution with Trustify conventions",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1483",
+            "repo": "guacsec/trustify-ui",
+            "number": 1483,
+            "author": "ruromero",
+            "engaged_at": "2026-12-02T12:59:29Z"
+          },
+          {
+            "title": "test(advisories): clarify ordering fixtures and coverage",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1471",
+            "repo": "guacsec/trustify-ui",
+            "number": 1471,
+            "author": "ruromero",
+            "engaged_at": "2026-12-02T12:52:03Z"
           }
         ]
       },
