@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:03:01.343792981Z",
+  "generated_at": "2026-12-22T22:16:30.862990413Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -445,6 +445,56 @@
       },
       "created_at": "2026-12-19T02:04:43Z",
       "updated_at": "2026-12-19T02:04:44Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ]
+    },
+    {
+      "title": "chore(deps): bump http-cache-semantics from 4.2.0 to 4.3.0",
+      "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/972",
+      "number": 972,
+      "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-22T20:33:54Z",
+      "updated_at": "2026-12-22T20:33:55Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ]
+    },
+    {
+      "title": "chore(deps): bump domutils and node-html-parser",
+      "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/973",
+      "number": 973,
+      "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-22T20:34:04Z",
+      "updated_at": "2026-12-22T20:34:05Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -989,6 +1039,31 @@
       },
       "created_at": "2026-12-22T16:13:48Z",
       "updated_at": "2026-12-22T16:14:23Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "python"
+      ]
+    },
+    {
+      "title": "build(deps): bump sqlparse from 0.3.1 to 0.6.1 in /src/test/resources/msc/python",
+      "url": "https://github.com/guacsec/trustify-da-java-client/pull/625",
+      "number": 625,
+      "repo": "guacsec/trustify-da-java-client",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-22T20:47:33Z",
+      "updated_at": "2026-12-22T20:48:08Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -1825,7 +1900,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/637557?v=4"
       },
       "created_at": "2026-12-21T17:56:08Z",
-      "updated_at": "2026-12-22T16:09:22Z",
+      "updated_at": "2026-12-22T21:06:33Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1872,7 +1947,7 @@
       "updated_at": "2026-12-22T16:26:16Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -3590,7 +3665,7 @@
       "labels": []
     },
     {
-      "title": "chore(deps): update operator-3-1-1 to 7632ffc",
+      "title": "chore(deps): update operator-3-1-1 to 65123eb",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/758",
       "number": 758,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
@@ -3599,7 +3674,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
       "created_at": "2026-12-16T08:07:19Z",
-      "updated_at": "2026-12-19T16:08:03Z",
+      "updated_at": "2026-12-22T20:07:28Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3725,7 +3800,7 @@
       "updated_at": "2026-12-22T17:00:53Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -3733,31 +3808,6 @@
       },
       "unresolved_conversations": 0,
       "labels": []
-    },
-    {
-      "title": "chore(deps): update registry.access.redhat.com/ubi10/ubi-minimal docker tag to v10.3-1797938795",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/803",
-      "number": 803,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-12-22T16:03:03Z",
-      "updated_at": "2026-12-22T16:03:04Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "/approve",
-        "/lgtm"
-      ]
     },
     {
       "title": "chore(deps): update registry.access.redhat.com/ubi10/ubi-minimal docker tag to v10.3-1797938795",
@@ -3769,7 +3819,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
       "created_at": "2026-12-22T16:03:05Z",
-      "updated_at": "2026-12-22T16:03:06Z",
+      "updated_at": "2026-12-22T20:02:44Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -4515,7 +4565,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-23T17:02:00Z",
+    "since": "2026-09-23T22:15:34Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
