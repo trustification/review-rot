@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:19:02.522948081Z",
+  "generated_at": "2026-12-22T17:03:01.343792981Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -979,6 +979,31 @@
       "labels": []
     },
     {
+      "title": "build(deps): bump scrapy from 2.6.2 to 2.20.0 in /src/test/resources/msc/python",
+      "url": "https://github.com/guacsec/trustify-da-java-client/pull/624",
+      "number": 624,
+      "repo": "guacsec/trustify-da-java-client",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-22T16:13:48Z",
+      "updated_at": "2026-12-22T16:14:23Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "python"
+      ]
+    },
+    {
       "title": "build(deps): bump jaxxstorm/action-install-gh-release from 3.0.0 to 4.0.0 in the github-actions group across 1 directory",
       "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/687",
       "number": 687,
@@ -1778,10 +1803,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
       },
       "created_at": "2026-12-16T08:34:47Z",
-      "updated_at": "2026-12-22T08:50:50Z",
-      "is_draft": true,
+      "updated_at": "2026-12-22T10:34:57Z",
+      "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -1800,42 +1825,61 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/637557?v=4"
       },
       "created_at": "2026-12-21T17:56:08Z",
-      "updated_at": "2026-12-22T08:20:46Z",
+      "updated_at": "2026-12-22T16:09:22Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
         "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 9,
+      "unresolved_conversations": 0,
       "labels": []
     },
     {
-      "title": "build(deps): bump the rust-dependencies group with 3 updates",
-      "url": "https://github.com/guacsec/trustify/pull/3060",
-      "number": 3060,
+      "title": "ci: checking if maximize-build-space is really needed",
+      "url": "https://github.com/guacsec/trustify/pull/3062",
+      "number": 3062,
       "repo": "guacsec/trustify",
       "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+        "login": "helio-frota",
+        "avatar_url": "https://avatars.githubusercontent.com/u/6443576?u=4ac721def825b5ea53a02819a1723113e5669855\u0026v=4"
       },
-      "created_at": "2026-12-22T06:56:46Z",
-      "updated_at": "2026-12-22T07:47:07Z",
+      "created_at": "2026-12-22T12:17:00Z",
+      "updated_at": "2026-12-22T15:47:07Z",
       "is_draft": false,
-      "is_automated": true,
+      "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "approved_count": 1,
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 2,
+      "labels": []
+    },
+    {
+      "title": "fix(ui): recover console sessions and sign out of Cognito",
+      "url": "https://github.com/guacsec/trustify/pull/3063",
+      "number": 3063,
+      "repo": "guacsec/trustify",
+      "author": {
+        "login": "ctron",
+        "avatar_url": "https://avatars.githubusercontent.com/u/202474?u=6cca9aa4090b78fae619b4ccae113f21c3f86d37\u0026v=4"
+      },
+      "created_at": "2026-12-22T16:08:48Z",
+      "updated_at": "2026-12-22T16:26:16Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "rust"
-      ]
+      "labels": []
     },
     {
       "title": "Appeng 5620",
@@ -2163,7 +2207,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
       },
       "created_at": "2026-12-14T14:29:35Z",
-      "updated_at": "2026-12-22T07:19:38Z",
+      "updated_at": "2026-12-22T11:25:51Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -2173,6 +2217,50 @@
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 8,
+      "labels": []
+    },
+    {
+      "title": "[TC-8170] Support Fedora RPM package identification",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/865",
+      "number": 865,
+      "repo": "RHEcosystemAppEng/exploit-iq-agent",
+      "author": {
+        "login": "tmihalac",
+        "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
+      },
+      "created_at": "2026-12-22T12:23:13Z",
+      "updated_at": "2026-12-22T13:56:34Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "[TC-8170] Support Fedora RPM package identification",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/867",
+      "number": 867,
+      "repo": "RHEcosystemAppEng/exploit-iq-agent",
+      "author": {
+        "login": "tmihalac",
+        "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
+      },
+      "created_at": "2026-12-22T12:31:56Z",
+      "updated_at": "2026-12-22T14:15:55Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -2949,7 +3037,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
       },
       "created_at": "2026-12-14T14:29:43Z",
-      "updated_at": "2026-12-21T16:11:08Z",
+      "updated_at": "2026-12-22T11:25:58Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -3282,6 +3370,28 @@
       "labels": []
     },
     {
+      "title": "test: trigger 0.0.5 E2E validation",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/501",
+      "number": 501,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "tmihalac",
+        "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
+      },
+      "created_at": "2026-11-15T14:41:17Z",
+      "updated_at": "2026-12-22T12:44:51Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
       "title": "Feat/default phoenix tracing route 0.0.4",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/521",
       "number": 521,
@@ -3436,28 +3546,6 @@
       "labels": []
     },
     {
-      "title": "test: trigger 0.0.5 E2E after cache fix",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/728",
-      "number": 728,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "tmihalac",
-        "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
-      },
-      "created_at": "2026-12-13T13:56:09Z",
-      "updated_at": "2026-12-13T14:45:35Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
       "title": "test(e2e): verify About docs URL matches release",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/732",
       "number": 732,
@@ -3489,10 +3577,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
       },
       "created_at": "2026-12-14T14:29:39Z",
-      "updated_at": "2026-12-21T16:06:03Z",
+      "updated_at": "2026-12-22T11:25:54Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -3610,6 +3698,78 @@
       },
       "created_at": "2026-12-19T20:04:42Z",
       "updated_at": "2026-12-19T20:04:43Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "/approve",
+        "/lgtm"
+      ]
+    },
+    {
+      "title": "test: trigger operator 0.0.5 E2E validation (dummy)",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/802",
+      "number": 802,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "tmihalac",
+        "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
+      },
+      "created_at": "2026-12-22T12:48:14Z",
+      "updated_at": "2026-12-22T17:00:53Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "chore(deps): update registry.access.redhat.com/ubi10/ubi-minimal docker tag to v10.3-1797938795",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/803",
+      "number": 803,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "red-hat-konflux-kflux-prd-rh02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
+      },
+      "created_at": "2026-12-22T16:03:03Z",
+      "updated_at": "2026-12-22T16:03:04Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "/approve",
+        "/lgtm"
+      ]
+    },
+    {
+      "title": "chore(deps): update registry.access.redhat.com/ubi10/ubi-minimal docker tag to v10.3-1797938795",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/804",
+      "number": 804,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "red-hat-konflux-kflux-prd-rh02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
+      },
+      "created_at": "2026-12-22T16:03:05Z",
+      "updated_at": "2026-12-22T16:03:06Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -4355,11 +4515,11 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-23T09:18:01Z",
+    "since": "2026-09-23T17:02:00Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
-        "reviews": 122,
+        "reviews": 121,
         "prs": [
           {
             "title": "fix(release): publish from protected main",
@@ -5328,20 +5488,12 @@
             "number": 665,
             "author": "ruromero",
             "engaged_at": "2026-09-24T08:51:08Z"
-          },
-          {
-            "title": "fix: resolve relative editable installs for uv workspaces (TC-6430)",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/600",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 600,
-            "author": "a-oren",
-            "engaged_at": "2026-09-23T10:01:58Z"
           }
         ]
       },
       {
         "login": "gildub",
-        "reviews": 91,
+        "reviews": 90,
         "prs": [
           {
             "title": "chore: fix wrong check during previous changes related to cache",
@@ -6062,14 +6214,6 @@
             "number": 1280,
             "author": "ruromero",
             "engaged_at": "2026-09-24T15:16:04Z"
-          },
-          {
-            "title": "chore(openapi): [main] update client/openapi/trustd.yaml",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1276",
-            "repo": "guacsec/trustify-ui",
-            "number": 1276,
-            "author": "trustify-ci-bot",
-            "engaged_at": "2026-09-23T10:40:53Z"
           }
         ]
       },
@@ -6769,7 +6913,7 @@
       },
       {
         "login": "rh-jfuller",
-        "reviews": 81,
+        "reviews": 76,
         "prs": [
           {
             "title": "perf(correlation): bound advisory extraction memory",
@@ -7378,52 +7522,12 @@
             "number": 2682,
             "author": "ctron",
             "engaged_at": "2026-09-24T08:21:14Z"
-          },
-          {
-            "title": "chore: prepare release 0.6.1",
-            "url": "https://github.com/guacsec/trustify/pull/2704",
-            "repo": "guacsec/trustify",
-            "number": 2704,
-            "author": "trustify-ci-bot",
-            "engaged_at": "2026-09-23T16:38:26Z"
-          },
-          {
-            "title": "feat(importer): HTTP/Pulp importer end-to-end activation [Backport release/0.6.z]",
-            "url": "https://github.com/guacsec/trustify/pull/2701",
-            "repo": "guacsec/trustify",
-            "number": 2701,
-            "author": "ruromero",
-            "engaged_at": "2026-09-23T12:28:33Z"
-          },
-          {
-            "title": "[Backend] Recommendation report endpoint (POST /v3/recommend/report) [Backport release/0.6.z]",
-            "url": "https://github.com/guacsec/trustify/pull/2703",
-            "repo": "guacsec/trustify",
-            "number": 2703,
-            "author": "ruromero",
-            "engaged_at": "2026-09-23T12:28:17Z"
-          },
-          {
-            "title": "fix(purl): expose fixed_versions in PurlStatus and has_fix_versions filter (v2 and v3) [Backport release/0.6.z]",
-            "url": "https://github.com/guacsec/trustify/pull/2700",
-            "repo": "guacsec/trustify",
-            "number": 2700,
-            "author": "ruromero",
-            "engaged_at": "2026-09-23T09:26:15Z"
-          },
-          {
-            "title": "chore(deps): remove exact version pins for aws-smithy-http-client and aws-smithy-types [Backport release/0.6.z]",
-            "url": "https://github.com/guacsec/trustify/pull/2699",
-            "repo": "guacsec/trustify",
-            "number": 2699,
-            "author": "ruromero",
-            "engaged_at": "2026-09-23T09:25:40Z"
           }
         ]
       },
       {
         "login": "ruromero",
-        "reviews": 60,
+        "reviews": 59,
         "prs": [
           {
             "title": "feat(crypto): rename \"Policy\" column to \"PQC compliance\"",
@@ -7896,14 +8000,6 @@
             "number": 1286,
             "author": "gildub",
             "engaged_at": "2026-09-25T14:28:17Z"
-          },
-          {
-            "title": "feat(importer): unified auth model with shared HTTP client builder [Backport release/0.6.z]",
-            "url": "https://github.com/guacsec/trustify/pull/2675",
-            "repo": "guacsec/trustify",
-            "number": 2675,
-            "author": "trustify-ci-bot",
-            "engaged_at": "2026-09-23T09:19:54Z"
           }
         ]
       },
@@ -8270,6 +8366,14 @@
         "reviews": 34,
         "prs": [
           {
+            "title": "fix(deps): update git2 to 0.22.0",
+            "url": "https://github.com/guacsec/trustify/pull/3061",
+            "repo": "guacsec/trustify",
+            "number": 3061,
+            "author": "ctron",
+            "engaged_at": "2026-12-22T10:42:41Z"
+          },
+          {
             "title": "feat(correlation): report processed items as OpenTelemetry metric",
             "url": "https://github.com/guacsec/trustify/pull/3050",
             "repo": "guacsec/trustify",
@@ -8532,20 +8636,12 @@
             "number": 1285,
             "author": "gildub",
             "engaged_at": "2026-09-25T12:44:28Z"
-          },
-          {
-            "title": "chore(openapi): [release/0.6.z] update client/openapi/trustd.yaml",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1277",
-            "repo": "guacsec/trustify-ui",
-            "number": 1277,
-            "author": "trustify-ci-bot",
-            "engaged_at": "2026-09-23T13:51:42Z"
           }
         ]
       },
       {
         "login": "Strum355",
-        "reviews": 33,
+        "reviews": 32,
         "prs": [
           {
             "title": "feat(config): add mvn.includeScopes setting",
@@ -8802,14 +8898,6 @@
             "number": 665,
             "author": "ruromero",
             "engaged_at": "2026-09-24T08:34:23Z"
-          },
-          {
-            "title": "fix: resolve relative editable installs for uv workspaces (TC-6430)",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/600",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 600,
-            "author": "a-oren",
-            "engaged_at": "2026-09-23T10:24:01Z"
           }
         ]
       },
