@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:04:52.107268721Z",
+  "generated_at": "2026-12-22T02:17:10.498598105Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1744,28 +1744,6 @@
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 4,
-      "labels": []
-    },
-    {
-      "title": "test(correlation): Lightwell scenarios aligned to remediation-only decisions (release/0.7.z)",
-      "url": "https://github.com/guacsec/trustify/pull/3030",
-      "number": 3030,
-      "repo": "guacsec/trustify",
-      "author": {
-        "login": "mrrajan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/86094767?u=ce64dcaa7e6830ae9816eea2488b9817d7db4107\u0026v=4"
-      },
-      "created_at": "2026-12-15T13:27:20Z",
-      "updated_at": "2026-12-21T19:38:03Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 1,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -4374,7 +4352,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-22T20:03:51Z",
+    "since": "2026-09-23T02:16:12Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
