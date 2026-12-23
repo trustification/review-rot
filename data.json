@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:16:30.862990413Z",
+  "generated_at": "2026-12-23T02:41:26.871957796Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1922,16 +1922,16 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/6443576?u=4ac721def825b5ea53a02819a1723113e5669855\u0026v=4"
       },
       "created_at": "2026-12-22T12:17:00Z",
-      "updated_at": "2026-12-22T15:47:07Z",
+      "updated_at": "2026-12-22T23:54:33Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
-        "outstanding_change_requests_on_head": false
+        "outstanding_change_requests_on_head": true
       },
-      "unresolved_conversations": 2,
+      "unresolved_conversations": 3,
       "labels": []
     },
     {
@@ -3665,7 +3665,7 @@
       "labels": []
     },
     {
-      "title": "chore(deps): update operator-3-1-1 to 65123eb",
+      "title": "chore(deps): update operator-3-1-1 to 5a794e0",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/758",
       "number": 758,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
@@ -3674,7 +3674,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
       "created_at": "2026-12-16T08:07:19Z",
-      "updated_at": "2026-12-22T20:07:28Z",
+      "updated_at": "2026-12-23T00:33:23Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3689,7 +3689,7 @@
       ]
     },
     {
-      "title": "chore(deps): update operator-3-2-0 to 3be58ba",
+      "title": "chore(deps): update operator-3-2-0 to 04e49fb",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/783",
       "number": 783,
       "repo": "RHEcosystemAppEng/exploit-iq-operator",
@@ -3698,7 +3698,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
       },
       "created_at": "2026-12-17T16:34:28Z",
-      "updated_at": "2026-12-19T16:06:46Z",
+      "updated_at": "2026-12-23T00:33:43Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3710,81 +3710,6 @@
       "unresolved_conversations": 0,
       "labels": [
         "konflux-nudge"
-      ]
-    },
-    {
-      "title": "chore(deps): update konflux references to 8af9647",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/792",
-      "number": 792,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-12-19T20:04:25Z",
-      "updated_at": "2026-12-19T20:04:26Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "/approve",
-        "/lgtm"
-      ]
-    },
-    {
-      "title": "chore(deps): update konflux references to 8af9647",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/793",
-      "number": 793,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-12-19T20:04:29Z",
-      "updated_at": "2026-12-20T00:01:57Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "/approve",
-        "/lgtm"
-      ]
-    },
-    {
-      "title": "chore(deps): update konflux references to 8af9647",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/794",
-      "number": 794,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-12-19T20:04:42Z",
-      "updated_at": "2026-12-19T20:04:43Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "/approve",
-        "/lgtm"
       ]
     },
     {
@@ -3810,31 +3735,6 @@
       "labels": []
     },
     {
-      "title": "chore(deps): update registry.access.redhat.com/ubi10/ubi-minimal docker tag to v10.3-1797938795",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/804",
-      "number": 804,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-12-22T16:03:05Z",
-      "updated_at": "2026-12-22T20:02:44Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "/approve",
-        "/lgtm"
-      ]
-    },
-    {
       "title": "ci: add unit test coverage with Codecov",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator-fbc/pull/68",
       "number": 68,
@@ -3855,31 +3755,6 @@
       },
       "unresolved_conversations": 0,
       "labels": []
-    },
-    {
-      "title": "Update Konflux references to 8af9647",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator-fbc/pull/84",
-      "number": 84,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator-fbc",
-      "author": {
-        "login": "red-hat-konflux-kflux-prd-rh02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89927105?v=4"
-      },
-      "created_at": "2026-12-19T20:05:05Z",
-      "updated_at": "2026-12-19T20:05:06Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "/approve",
-        "/lgtm"
-      ]
     },
     {
       "title": "ci: Migrate container image repo to quay.io/ecosystem-appeng",
@@ -4565,7 +4440,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-23T22:15:34Z",
+    "since": "2026-09-24T02:40:33Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
@@ -5543,8 +5418,16 @@
       },
       {
         "login": "gildub",
-        "reviews": 90,
+        "reviews": 91,
         "prs": [
+          {
+            "title": "ci: checking if maximize-build-space is really needed",
+            "url": "https://github.com/guacsec/trustify/pull/3062",
+            "repo": "guacsec/trustify",
+            "number": 3062,
+            "author": "helio-frota",
+            "engaged_at": "2026-12-22T23:54:33Z"
+          },
           {
             "title": "chore: fix wrong check during previous changes related to cache",
             "url": "https://github.com/guacsec/trustify/pull/3053",
