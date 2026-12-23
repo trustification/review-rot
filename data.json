@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:48:07.074058288Z",
+  "generated_at": "2026-12-23T21:44:21.908004464Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1267,6 +1267,31 @@
       ]
     },
     {
+      "title": "build(deps): bump http-cache-semantics from 4.2.0 to 4.3.0 in /ui",
+      "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/701",
+      "number": 701,
+      "repo": "guacsec/trustify-dependency-analytics",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-23T21:32:42Z",
+      "updated_at": "2026-12-23T21:32:42Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ]
+    },
+    {
       "title": "test(e2e): Add SBOM and Advisory Upload tests",
       "url": "https://github.com/guacsec/trustify-ui/pull/1005",
       "number": 1005,
@@ -1524,6 +1549,50 @@
       "is_draft": true,
       "is_automated": false,
       "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "fix(vulnerability): upstream score selection, advisory identity and Current badge (TC-7959)",
+      "url": "https://github.com/guacsec/trustify-ui/pull/1553",
+      "number": 1553,
+      "repo": "guacsec/trustify-ui",
+      "author": {
+        "login": "mrizzi",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7288588?v=4"
+      },
+      "created_at": "2026-12-23T17:08:18Z",
+      "updated_at": "2026-12-23T21:00:01Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "chore(openapi): [release/0.7.z] update client/openapi/trustd.yaml",
+      "url": "https://github.com/guacsec/trustify-ui/pull/1554",
+      "number": 1554,
+      "repo": "guacsec/trustify-ui",
+      "author": {
+        "login": "trustify-ci-bot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/1883402?v=4"
+      },
+      "created_at": "2026-12-23T21:01:32Z",
+      "updated_at": "2026-12-23T21:05:20Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -1935,47 +2004,25 @@
       "labels": []
     },
     {
-      "title": "fix(vulnerability): order related advisories deterministically",
-      "url": "https://github.com/guacsec/trustify/pull/3064",
-      "number": 3064,
+      "title": "fix(deps): update git2 to 0.22.0 [Backport release/0.7.z]",
+      "url": "https://github.com/guacsec/trustify/pull/3067",
+      "number": 3067,
       "repo": "guacsec/trustify",
       "author": {
-        "login": "gildub",
-        "avatar_url": "https://avatars.githubusercontent.com/u/1901741?u=8c6ef77e56e4cb80d42c3a8a73128e3e150fa61a\u0026v=4"
+        "login": "mrizzi",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7288588?v=4"
       },
-      "created_at": "2026-12-23T15:05:06Z",
-      "updated_at": "2026-12-23T15:31:16Z",
+      "created_at": "2026-12-23T21:33:54Z",
+      "updated_at": "2026-12-23T21:37:38Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "approved_count": 0,
         "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "fix(deps): update git2 to 0.22.0 [Backport release/0.6.z]",
-      "url": "https://github.com/guacsec/trustify/pull/3065",
-      "number": 3065,
-      "repo": "guacsec/trustify",
-      "author": {
-        "login": "gildub",
-        "avatar_url": "https://avatars.githubusercontent.com/u/1901741?u=8c6ef77e56e4cb80d42c3a8a73128e3e150fa61a\u0026v=4"
-      },
-      "created_at": "2026-12-23T15:54:04Z",
-      "updated_at": "2026-12-23T16:39:27Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 1,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 4,
+      "unresolved_conversations": 7,
       "labels": []
     },
     {
@@ -2327,28 +2374,6 @@
       },
       "created_at": "2026-12-22T12:31:56Z",
       "updated_at": "2026-12-22T14:15:55Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "FAILURE",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "ci: harden Codecov coverage in all pipelines",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/874",
-      "number": 874,
-      "repo": "RHEcosystemAppEng/exploit-iq-agent",
-      "author": {
-        "login": "tmihalac",
-        "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
-      },
-      "created_at": "2026-12-23T15:29:58Z",
-      "updated_at": "2026-12-23T16:21:40Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -2968,7 +2993,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-11-16T14:28:17Z",
-      "updated_at": "2026-11-16T14:28:21Z",
+      "updated_at": "2026-12-23T18:07:56Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -2993,7 +3018,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-11-16T14:28:45Z",
-      "updated_at": "2026-11-16T14:28:49Z",
+      "updated_at": "2026-12-23T18:07:57Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3018,7 +3043,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-11-16T14:29:15Z",
-      "updated_at": "2026-11-26T17:53:41Z",
+      "updated_at": "2026-12-23T18:07:58Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3043,7 +3068,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-11-16T14:30:26Z",
-      "updated_at": "2026-11-16T14:30:31Z",
+      "updated_at": "2026-12-23T18:07:59Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3232,28 +3257,6 @@
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "ci: run and harden Codecov coverage",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/461",
-      "number": 461,
-      "repo": "RHEcosystemAppEng/exploit-iq-client",
-      "author": {
-        "login": "tmihalac",
-        "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
-      },
-      "created_at": "2026-12-23T15:30:02Z",
-      "updated_at": "2026-12-23T16:35:28Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -4482,7 +4485,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-24T16:47:07Z",
+    "since": "2026-09-24T21:43:19Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
@@ -8290,8 +8293,24 @@
       },
       {
         "login": "helio-frota",
-        "reviews": 35,
+        "reviews": 37,
         "prs": [
+          {
+            "title": "fix(lightwell): resolve Lightwell remediations per component and CVE (TC-7959)",
+            "url": "https://github.com/guacsec/trustify/pull/3066",
+            "repo": "guacsec/trustify",
+            "number": 3066,
+            "author": "mrizzi",
+            "engaged_at": "2026-12-23T18:52:18Z"
+          },
+          {
+            "title": "fix(vulnerability): order related advisories deterministically",
+            "url": "https://github.com/guacsec/trustify/pull/3064",
+            "repo": "guacsec/trustify",
+            "number": 3064,
+            "author": "gildub",
+            "engaged_at": "2026-12-23T17:30:13Z"
+          },
           {
             "title": "fix(deps): update git2 to 0.22.0 [Backport release/0.6.z]",
             "url": "https://github.com/guacsec/trustify/pull/3065",
@@ -9662,8 +9681,16 @@
       },
       {
         "login": "mrizzi",
-        "reviews": 19,
+        "reviews": 20,
         "prs": [
+          {
+            "title": "fix(deps): update git2 to 0.22.0",
+            "url": "https://github.com/guacsec/trustify/pull/3061",
+            "repo": "guacsec/trustify",
+            "number": 3061,
+            "author": "ctron",
+            "engaged_at": "2026-12-23T21:05:50Z"
+          },
           {
             "title": "test(correlation): Lightwell scenarios aligned to remediation-only decisions (release/0.7.z)",
             "url": "https://github.com/guacsec/trustify/pull/3030",
@@ -9819,6 +9846,108 @@
         ]
       },
       {
+        "login": "PhilipCattanach",
+        "reviews": 12,
+        "prs": [
+          {
+            "title": "fix(lightwell): resolve Lightwell remediations per component and CVE (TC-7959)",
+            "url": "https://github.com/guacsec/trustify/pull/3066",
+            "repo": "guacsec/trustify",
+            "number": 3066,
+            "author": "mrizzi",
+            "engaged_at": "2026-12-23T18:42:55Z"
+          },
+          {
+            "title": "fix(security): Cherry-pick roxmltree DoS fix",
+            "url": "https://github.com/guacsec/trustify/pull/2963",
+            "repo": "guacsec/trustify",
+            "number": 2963,
+            "author": "i386x",
+            "engaged_at": "2026-12-07T17:55:25Z"
+          },
+          {
+            "title": "docs: document and validate CycloneDX 1.7 support",
+            "url": "https://github.com/guacsec/trustify/pull/2835",
+            "repo": "guacsec/trustify",
+            "number": 2835,
+            "author": "dejanb",
+            "engaged_at": "2026-12-07T07:34:10Z"
+          },
+          {
+            "title": "feat(db): provision databases and importers without psql [Backport release/0.7.z]",
+            "url": "https://github.com/guacsec/trustify/pull/2958",
+            "repo": "guacsec/trustify",
+            "number": 2958,
+            "author": "trustify-ci-bot",
+            "engaged_at": "2026-12-04T08:05:26Z"
+          },
+          {
+            "title": " fix(corr): Fix legacy RHEL vulnerability applicability for container SBOMs",
+            "url": "https://github.com/guacsec/trustify/pull/2897",
+            "repo": "guacsec/trustify",
+            "number": 2897,
+            "author": "rh-jfuller",
+            "engaged_at": "2026-11-24T16:51:44Z"
+          },
+          {
+            "title": "fix(purl): list upstream CVEs of vendor OSV records in the remediation report",
+            "url": "https://github.com/guacsec/trustify/pull/2902",
+            "repo": "guacsec/trustify",
+            "number": 2902,
+            "author": "dejanb",
+            "engaged_at": "2026-11-23T08:14:27Z"
+          },
+          {
+            "title": "chore: enable tcp_nodelay",
+            "url": "https://github.com/guacsec/trustify/pull/2877",
+            "repo": "guacsec/trustify",
+            "number": 2877,
+            "author": "helio-frota",
+            "engaged_at": "2026-11-12T17:40:12Z"
+          },
+          {
+            "title": "feat(tools): add SBOM group vulnerability report generator",
+            "url": "https://github.com/guacsec/trustify/pull/2839",
+            "repo": "guacsec/trustify",
+            "number": 2839,
+            "author": "rh-jfuller",
+            "engaged_at": "2026-11-04T13:51:02Z"
+          },
+          {
+            "title": "feat(correlation): paginate SBOM correlation results",
+            "url": "https://github.com/guacsec/trustify/pull/2811",
+            "repo": "guacsec/trustify",
+            "number": 2811,
+            "author": "ctron",
+            "engaged_at": "2026-10-30T16:17:47Z"
+          },
+          {
+            "title": "feat(importer): support OSV HTTP feeds alongside Git sources",
+            "url": "https://github.com/guacsec/trustify/pull/2783",
+            "repo": "guacsec/trustify",
+            "number": 2783,
+            "author": "ctron",
+            "engaged_at": "2026-10-23T08:54:53Z"
+          },
+          {
+            "title": "New preference to enable/disable analysis upon open or save manifest …",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/734",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 734,
+            "author": "johnsteele",
+            "engaged_at": "2026-10-21T13:26:29Z"
+          },
+          {
+            "title": "fix(recommend): use advisory fixed/not_affected versions when versioned_purl has no vendor match",
+            "url": "https://github.com/guacsec/trustify/pull/2709",
+            "repo": "guacsec/trustify",
+            "number": 2709,
+            "author": "ruromero",
+            "engaged_at": "2026-09-25T10:41:36Z"
+          }
+        ]
+      },
+      {
         "login": "jcrossley3",
         "reviews": 12,
         "prs": [
@@ -9917,100 +10046,6 @@
             "number": 2663,
             "author": "ctron",
             "engaged_at": "2026-10-01T16:05:32Z"
-          }
-        ]
-      },
-      {
-        "login": "PhilipCattanach",
-        "reviews": 11,
-        "prs": [
-          {
-            "title": "fix(security): Cherry-pick roxmltree DoS fix",
-            "url": "https://github.com/guacsec/trustify/pull/2963",
-            "repo": "guacsec/trustify",
-            "number": 2963,
-            "author": "i386x",
-            "engaged_at": "2026-12-07T17:55:25Z"
-          },
-          {
-            "title": "docs: document and validate CycloneDX 1.7 support",
-            "url": "https://github.com/guacsec/trustify/pull/2835",
-            "repo": "guacsec/trustify",
-            "number": 2835,
-            "author": "dejanb",
-            "engaged_at": "2026-12-07T07:34:10Z"
-          },
-          {
-            "title": "feat(db): provision databases and importers without psql [Backport release/0.7.z]",
-            "url": "https://github.com/guacsec/trustify/pull/2958",
-            "repo": "guacsec/trustify",
-            "number": 2958,
-            "author": "trustify-ci-bot",
-            "engaged_at": "2026-12-04T08:05:26Z"
-          },
-          {
-            "title": " fix(corr): Fix legacy RHEL vulnerability applicability for container SBOMs",
-            "url": "https://github.com/guacsec/trustify/pull/2897",
-            "repo": "guacsec/trustify",
-            "number": 2897,
-            "author": "rh-jfuller",
-            "engaged_at": "2026-11-24T16:51:44Z"
-          },
-          {
-            "title": "fix(purl): list upstream CVEs of vendor OSV records in the remediation report",
-            "url": "https://github.com/guacsec/trustify/pull/2902",
-            "repo": "guacsec/trustify",
-            "number": 2902,
-            "author": "dejanb",
-            "engaged_at": "2026-11-23T08:14:27Z"
-          },
-          {
-            "title": "chore: enable tcp_nodelay",
-            "url": "https://github.com/guacsec/trustify/pull/2877",
-            "repo": "guacsec/trustify",
-            "number": 2877,
-            "author": "helio-frota",
-            "engaged_at": "2026-11-12T17:40:12Z"
-          },
-          {
-            "title": "feat(tools): add SBOM group vulnerability report generator",
-            "url": "https://github.com/guacsec/trustify/pull/2839",
-            "repo": "guacsec/trustify",
-            "number": 2839,
-            "author": "rh-jfuller",
-            "engaged_at": "2026-11-04T13:51:02Z"
-          },
-          {
-            "title": "feat(correlation): paginate SBOM correlation results",
-            "url": "https://github.com/guacsec/trustify/pull/2811",
-            "repo": "guacsec/trustify",
-            "number": 2811,
-            "author": "ctron",
-            "engaged_at": "2026-10-30T16:17:47Z"
-          },
-          {
-            "title": "feat(importer): support OSV HTTP feeds alongside Git sources",
-            "url": "https://github.com/guacsec/trustify/pull/2783",
-            "repo": "guacsec/trustify",
-            "number": 2783,
-            "author": "ctron",
-            "engaged_at": "2026-10-23T08:54:53Z"
-          },
-          {
-            "title": "New preference to enable/disable analysis upon open or save manifest …",
-            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/734",
-            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-            "number": 734,
-            "author": "johnsteele",
-            "engaged_at": "2026-10-21T13:26:29Z"
-          },
-          {
-            "title": "fix(recommend): use advisory fixed/not_affected versions when versioned_purl has no vendor match",
-            "url": "https://github.com/guacsec/trustify/pull/2709",
-            "repo": "guacsec/trustify",
-            "number": 2709,
-            "author": "ruromero",
-            "engaged_at": "2026-09-25T10:41:36Z"
           }
         ]
       },
