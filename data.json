@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:44:21.908004464Z",
+  "generated_at": "2026-12-24T02:05:02.462703118Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -135,6 +135,31 @@
       },
       "created_at": "2026-12-17T00:43:13Z",
       "updated_at": "2026-12-17T00:43:14Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ]
+    },
+    {
+      "title": "chore(deps): bump google-github-actions/auth from 3.0.0 to 3.1.0",
+      "url": "https://github.com/RHEcosystemAppEng/sdlc-plugins/pull/401",
+      "number": 401,
+      "repo": "RHEcosystemAppEng/sdlc-plugins",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-24T00:43:09Z",
+      "updated_at": "2026-12-24T00:43:10Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -1276,10 +1301,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-23T21:32:42Z",
-      "updated_at": "2026-12-23T21:32:42Z",
+      "updated_at": "2026-12-23T21:44:57Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -1547,28 +1572,6 @@
       "created_at": "2026-12-03T15:07:07Z",
       "updated_at": "2026-12-04T08:28:51Z",
       "is_draft": true,
-      "is_automated": false,
-      "ci_status": "FAILURE",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "fix(vulnerability): upstream score selection, advisory identity and Current badge (TC-7959)",
-      "url": "https://github.com/guacsec/trustify-ui/pull/1553",
-      "number": 1553,
-      "repo": "guacsec/trustify-ui",
-      "author": {
-        "login": "mrizzi",
-        "avatar_url": "https://avatars.githubusercontent.com/u/7288588?v=4"
-      },
-      "created_at": "2026-12-23T17:08:18Z",
-      "updated_at": "2026-12-23T21:00:01Z",
-      "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
       "size": null,
@@ -2001,28 +2004,6 @@
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "fix(deps): update git2 to 0.22.0 [Backport release/0.7.z]",
-      "url": "https://github.com/guacsec/trustify/pull/3067",
-      "number": 3067,
-      "repo": "guacsec/trustify",
-      "author": {
-        "login": "mrizzi",
-        "avatar_url": "https://avatars.githubusercontent.com/u/7288588?v=4"
-      },
-      "created_at": "2026-12-23T21:33:54Z",
-      "updated_at": "2026-12-23T21:37:38Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "PENDING",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 7,
       "labels": []
     },
     {
@@ -4485,12 +4466,20 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-24T21:43:19Z",
+    "since": "2026-09-25T02:04:08Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
-        "reviews": 117,
+        "reviews": 118,
         "prs": [
+          {
+            "title": "build(deps): bump http-cache-semantics from 4.2.0 to 4.3.0 in /ui",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/701",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 701,
+            "author": "dependabot",
+            "engaged_at": "2026-12-23T21:44:57Z"
+          },
           {
             "title": "fix(release): publish from protected main",
             "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/700",
