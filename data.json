@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:05:02.462703118Z",
+  "generated_at": "2026-12-24T09:05:59.488522333Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1276,7 +1276,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-21T07:10:43Z",
-      "updated_at": "2026-12-23T06:44:28Z",
+      "updated_at": "2026-12-24T06:44:31Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -2005,6 +2005,56 @@
       },
       "unresolved_conversations": 0,
       "labels": []
+    },
+    {
+      "title": "build(deps): bump the rust-dependencies group with 4 updates",
+      "url": "https://github.com/guacsec/trustify/pull/3068",
+      "number": 3068,
+      "repo": "guacsec/trustify",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-24T06:56:06Z",
+      "updated_at": "2026-12-24T06:56:07Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "rust"
+      ]
+    },
+    {
+      "title": "build(deps): bump the rust-dependencies group with 5 updates",
+      "url": "https://github.com/guacsec/trustify/pull/3069",
+      "number": 3069,
+      "repo": "guacsec/trustify",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-24T06:56:09Z",
+      "updated_at": "2026-12-24T06:56:11Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "rust"
+      ]
     },
     {
       "title": "Appeng 5620",
@@ -3761,6 +3811,72 @@
       "labels": []
     },
     {
+      "title": "[0.0.4] fix(security): update Go toolchain to 1.27.5",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/817",
+      "number": 817,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "tmihalac",
+        "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
+      },
+      "created_at": "2026-12-24T09:00:07Z",
+      "updated_at": "2026-12-24T09:00:07Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "[0.0.5] fix(security): update Go toolchain to 1.27.5",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/818",
+      "number": 818,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "tmihalac",
+        "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
+      },
+      "created_at": "2026-12-24T09:00:10Z",
+      "updated_at": "2026-12-24T09:00:10Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "fix(security): update Go toolchain to 1.27.5",
+      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/819",
+      "number": 819,
+      "repo": "RHEcosystemAppEng/exploit-iq-operator",
+      "author": {
+        "login": "tmihalac",
+        "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
+      },
+      "created_at": "2026-12-24T09:00:12Z",
+      "updated_at": "2026-12-24T09:00:12Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
       "title": "ci: use verified Codecov action",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator-fbc/pull/87",
       "number": 87,
@@ -4466,7 +4582,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-25T02:04:08Z",
+    "since": "2026-09-25T09:05:00Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
@@ -5420,7 +5536,7 @@
       },
       {
         "login": "gildub",
-        "reviews": 92,
+        "reviews": 91,
         "prs": [
           {
             "title": "chore(deps): bump axios from 1.20.0 to 1.23.0",
@@ -6149,14 +6265,6 @@
             "number": 1182,
             "author": "vobratil",
             "engaged_at": "2026-09-25T09:21:30Z"
-          },
-          {
-            "title": "fix(sbom): remediation column parity and vendor-aware chip styling",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1281",
-            "repo": "guacsec/trustify-ui",
-            "number": 1281,
-            "author": "ruromero",
-            "engaged_at": "2026-09-25T08:52:59Z"
           }
         ]
       },
@@ -6848,7 +6956,7 @@
       },
       {
         "login": "rh-jfuller",
-        "reviews": 75,
+        "reviews": 73,
         "prs": [
           {
             "title": "perf(correlation): bound advisory extraction memory",
@@ -7433,22 +7541,6 @@
             "number": 2706,
             "author": "ruromero",
             "engaged_at": "2026-09-25T09:31:31Z"
-          },
-          {
-            "title": "chore(ci): replace MinIO with Adobe S3Mock",
-            "url": "https://github.com/guacsec/trustify/pull/2708",
-            "repo": "guacsec/trustify",
-            "number": 2708,
-            "author": "ctron",
-            "engaged_at": "2026-09-25T08:22:56Z"
-          },
-          {
-            "title": "fix(recommend): use advisory fixed/not_affected versions when versioned_purl has no vendor match",
-            "url": "https://github.com/guacsec/trustify/pull/2709",
-            "repo": "guacsec/trustify",
-            "number": 2709,
-            "author": "ruromero",
-            "engaged_at": "2026-09-25T06:57:11Z"
           }
         ]
       },
