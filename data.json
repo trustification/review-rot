@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:42:14.124708604Z",
+  "generated_at": "2026-12-24T21:46:13.392395352Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -2019,7 +2019,7 @@
       "updated_at": "2026-12-24T16:25:04Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -3729,7 +3729,7 @@
       "updated_at": "2026-12-24T15:39:36Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -4512,7 +4512,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-25T16:41:15Z",
+    "since": "2026-09-25T21:45:14Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
@@ -10237,20 +10237,6 @@
             "number": 439,
             "author": "tmihalac",
             "engaged_at": "2026-12-08T10:17:06Z"
-          }
-        ]
-      },
-      {
-        "login": "heatherzh01",
-        "reviews": 1,
-        "prs": [
-          {
-            "title": "chore(deps): bump anyio from 4.10.0 to 4.14.2",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/364",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 364,
-            "author": "dependabot",
-            "engaged_at": "2026-09-25T18:38:51Z"
           }
         ]
       },
