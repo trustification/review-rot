@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:08:06.194991466Z",
+  "generated_at": "2026-12-25T21:26:07.834944893Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1592,13 +1592,13 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/1901741?u=8c6ef77e56e4cb80d42c3a8a73128e3e150fa61a\u0026v=4"
       },
       "created_at": "2026-12-24T15:33:23Z",
-      "updated_at": "2026-12-24T15:52:11Z",
+      "updated_at": "2026-12-25T19:48:34Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "approved_count": 0,
+        "approved_count": 1,
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 0,
@@ -2007,38 +2007,16 @@
       "labels": []
     },
     {
-      "title": "build(deps): bump the rust-dependencies group with 5 updates",
-      "url": "https://github.com/guacsec/trustify/pull/3070",
-      "number": 3070,
-      "repo": "guacsec/trustify",
-      "author": {
-        "login": "gildub",
-        "avatar_url": "https://avatars.githubusercontent.com/u/1901741?u=8c6ef77e56e4cb80d42c3a8a73128e3e150fa61a\u0026v=4"
-      },
-      "created_at": "2026-12-24T16:19:40Z",
-      "updated_at": "2026-12-24T16:25:04Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "build(deps): bump the rust-dependencies group with 6 updates",
-      "url": "https://github.com/guacsec/trustify/pull/3071",
-      "number": 3071,
+      "title": "build(deps): bump the rust-dependencies group across 1 directory with 2 updates",
+      "url": "https://github.com/guacsec/trustify/pull/3072",
+      "number": 3072,
       "repo": "guacsec/trustify",
       "author": {
         "login": "dependabot",
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
-      "created_at": "2026-12-25T06:55:32Z",
-      "updated_at": "2026-12-25T06:55:33Z",
+      "created_at": "2026-12-25T20:24:25Z",
+      "updated_at": "2026-12-25T20:24:26Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -4537,7 +4515,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-26T16:07:10Z",
+    "since": "2026-09-26T21:25:09Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
@@ -8297,8 +8275,24 @@
       },
       {
         "login": "helio-frota",
-        "reviews": 36,
+        "reviews": 38,
         "prs": [
+          {
+            "title": "build(deps): bump the rust-dependencies group with 5 updates",
+            "url": "https://github.com/guacsec/trustify/pull/3070",
+            "repo": "guacsec/trustify",
+            "number": 3070,
+            "author": "gildub",
+            "engaged_at": "2026-12-25T19:49:13Z"
+          },
+          {
+            "title": "fix(deps): add semver to overrides; update lock file",
+            "url": "https://github.com/guacsec/trustify-ui/pull/1559",
+            "repo": "guacsec/trustify-ui",
+            "number": 1559,
+            "author": "gildub",
+            "engaged_at": "2026-12-25T19:48:34Z"
+          },
           {
             "title": "fix(lightwell): resolve Lightwell remediations per component and CVE (TC-7959)",
             "url": "https://github.com/guacsec/trustify/pull/3066",
