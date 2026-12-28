@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:42:41.402190357Z",
+  "generated_at": "2026-12-28T23:08:29.68270881Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -206,7 +206,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/211229840?u=891886a739ebe20ff3e792f2771fe72102297598\u0026v=4"
       },
       "created_at": "2026-11-29T12:42:36Z",
-      "updated_at": "2026-12-28T12:39:54Z",
+      "updated_at": "2026-12-28T12:42:48Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1182,7 +1182,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/211229840?u=891886a739ebe20ff3e792f2771fe72102297598\u0026v=4"
       },
       "created_at": "2026-11-29T12:23:45Z",
-      "updated_at": "2026-12-28T12:03:39Z",
+      "updated_at": "2026-12-28T12:43:14Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1301,7 +1301,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/211229840?u=891886a739ebe20ff3e792f2771fe72102297598\u0026v=4"
       },
       "created_at": "2026-12-27T16:07:32Z",
-      "updated_at": "2026-12-28T12:04:28Z",
+      "updated_at": "2026-12-28T14:56:13Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1310,7 +1310,7 @@
         "approved_count": 0,
         "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 3,
+      "unresolved_conversations": 1,
       "labels": []
     },
     {
@@ -1349,6 +1349,31 @@
       },
       "created_at": "2026-12-23T21:32:42Z",
       "updated_at": "2026-12-23T21:44:57Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ]
+    },
+    {
+      "title": "build(deps): bump node-forge from 1.4.4 to 1.5.0 in /ui",
+      "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/702",
+      "number": 702,
+      "repo": "guacsec/trustify-dependency-analytics",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-28T19:02:50Z",
+      "updated_at": "2026-12-28T19:15:40Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3867,10 +3892,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
       },
       "created_at": "2026-12-22T12:48:14Z",
-      "updated_at": "2026-12-28T12:32:24Z",
+      "updated_at": "2026-12-28T14:26:44Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -4741,12 +4766,20 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-29T12:41:44Z",
+    "since": "2026-09-29T23:07:30Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
-        "reviews": 107,
+        "reviews": 106,
         "prs": [
+          {
+            "title": "build(deps): bump node-forge from 1.4.4 to 1.5.0 in /ui",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/702",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 702,
+            "author": "dependabot",
+            "engaged_at": "2026-12-28T19:15:40Z"
+          },
           {
             "title": "build(deps): bump semver from 7.8.5 to 7.8.6",
             "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/713",
@@ -5586,22 +5619,6 @@
             "number": 605,
             "author": "dependabot",
             "engaged_at": "2026-09-30T10:27:21Z"
-          },
-          {
-            "title": "chore: bump to next development version",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/604",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 604,
-            "author": "trustify-ci-bot",
-            "engaged_at": "2026-09-29T15:12:49Z"
-          },
-          {
-            "title": "test: fix flaky interrupt test in OperationsTest",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/603",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 603,
-            "author": "a-oren",
-            "engaged_at": "2026-09-29T15:03:50Z"
           }
         ]
       },
@@ -6987,7 +7004,7 @@
       },
       {
         "login": "rh-jfuller",
-        "reviews": 71,
+        "reviews": 70,
         "prs": [
           {
             "title": "perf(correlation): bound advisory extraction memory",
@@ -7548,20 +7565,12 @@
             "number": 2716,
             "author": "Urhengulas",
             "engaged_at": "2026-09-30T07:20:27Z"
-          },
-          {
-            "title": "fix(openapi): use /purl/recommend/report [Backport release/0.6.z]",
-            "url": "https://github.com/guacsec/trustify/pull/2719",
-            "repo": "guacsec/trustify",
-            "number": 2719,
-            "author": "ruromero",
-            "engaged_at": "2026-09-29T14:37:25Z"
           }
         ]
       },
       {
         "login": "ruromero",
-        "reviews": 56,
+        "reviews": 55,
         "prs": [
           {
             "title": "feat(crypto): rename \"Policy\" column to \"PQC compliance\"",
@@ -8002,14 +8011,6 @@
             "number": 628,
             "author": "a-oren",
             "engaged_at": "2026-09-30T12:53:06Z"
-          },
-          {
-            "title": "chore: bump to next development version",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/604",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 604,
-            "author": "trustify-ci-bot",
-            "engaged_at": "2026-09-29T15:31:10Z"
           }
         ]
       },
