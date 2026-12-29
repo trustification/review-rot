@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:48:25.205225632Z",
+  "generated_at": "2026-12-29T13:14:10.670770211Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1195,103 +1195,6 @@
       "labels": []
     },
     {
-      "title": "build(deps): bump fast-xml-parser from 5.12.0 to 5.12.1",
-      "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/704",
-      "number": 704,
-      "repo": "guacsec/trustify-da-javascript-client",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-04T16:29:31Z",
-      "updated_at": "2026-12-04T16:35:45Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ]
-    },
-    {
-      "title": "build(deps): bump cross-spawn from 7.0.6 to 7.1.2",
-      "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/705",
-      "number": 705,
-      "repo": "guacsec/trustify-da-javascript-client",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-06T07:20:57Z",
-      "updated_at": "2026-12-06T07:26:09Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ]
-    },
-    {
-      "title": "[Snyk] Fix for 2 vulnerabilities",
-      "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/707",
-      "number": 707,
-      "repo": "guacsec/trustify-da-javascript-client",
-      "author": {
-        "login": "ptomanRH",
-        "avatar_url": "https://avatars.githubusercontent.com/u/193603976?u=46fde1183f07f456b4b0a75f5c5351cd63fd8212\u0026v=4"
-      },
-      "created_at": "2026-12-08T09:17:27Z",
-      "updated_at": "2026-12-08T09:17:28Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "FAILURE",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "build(deps): bump the npm-dependencies group across 1 directory with 16 updates",
-      "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/711",
-      "number": 711,
-      "repo": "guacsec/trustify-da-javascript-client",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-21T07:10:43Z",
-      "updated_at": "2026-12-28T07:12:09Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "FAILURE",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ]
-    },
-    {
       "title": "fix(maven): hash selected components and match range variants",
       "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/712",
       "number": 712,
@@ -1314,19 +1217,19 @@
       "labels": []
     },
     {
-      "title": "build(deps): bump semver from 7.8.5 to 7.8.6",
-      "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/713",
-      "number": 713,
+      "title": "build(deps): bump the npm-dependencies group across 1 directory with 14 updates",
+      "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/715",
+      "number": 715,
       "repo": "guacsec/trustify-da-javascript-client",
       "author": {
         "login": "dependabot",
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
-      "created_at": "2026-12-28T09:08:52Z",
-      "updated_at": "2026-12-28T09:13:04Z",
+      "created_at": "2026-12-29T10:04:22Z",
+      "updated_at": "2026-12-29T10:04:24Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "SUCCESS",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -1649,28 +1552,6 @@
       "size": null,
       "reviews": {
         "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "fix(deps): add semver to overrides; update lock file",
-      "url": "https://github.com/guacsec/trustify-ui/pull/1559",
-      "number": 1559,
-      "repo": "guacsec/trustify-ui",
-      "author": {
-        "login": "gildub",
-        "avatar_url": "https://avatars.githubusercontent.com/u/1901741?u=8c6ef77e56e4cb80d42c3a8a73128e3e150fa61a\u0026v=4"
-      },
-      "created_at": "2026-12-24T15:33:23Z",
-      "updated_at": "2026-12-25T19:48:34Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 1,
         "outstanding_change_requests_on_head": false
       },
       "unresolved_conversations": 0,
@@ -2079,16 +1960,16 @@
       "labels": []
     },
     {
-      "title": "build(deps): bump the rust-dependencies group across 1 directory with 11 updates",
-      "url": "https://github.com/guacsec/trustify/pull/3073",
-      "number": 3073,
+      "title": "build(deps): bump the rust-dependencies group across 1 directory with 12 updates",
+      "url": "https://github.com/guacsec/trustify/pull/3077",
+      "number": 3077,
       "repo": "guacsec/trustify",
       "author": {
         "login": "dependabot",
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
-      "created_at": "2026-12-28T07:20:23Z",
-      "updated_at": "2026-12-28T07:20:24Z",
+      "created_at": "2026-12-29T06:55:58Z",
+      "updated_at": "2026-12-29T06:55:59Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -2104,16 +1985,16 @@
       ]
     },
     {
-      "title": "build(deps): bump the rust-dependencies group with 10 updates",
-      "url": "https://github.com/guacsec/trustify/pull/3074",
-      "number": 3074,
+      "title": "build(deps): bump the rust-dependencies group across 1 directory with 11 updates",
+      "url": "https://github.com/guacsec/trustify/pull/3078",
+      "number": 3078,
       "repo": "guacsec/trustify",
       "author": {
         "login": "dependabot",
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
-      "created_at": "2026-12-28T07:21:22Z",
-      "updated_at": "2026-12-28T07:21:23Z",
+      "created_at": "2026-12-29T06:56:29Z",
+      "updated_at": "2026-12-29T06:56:30Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -2498,7 +2379,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/98809100?u=e4eadbc441072bb5e97af40cee9014d45f1f8315\u0026v=4"
       },
       "created_at": "2026-12-28T10:11:54Z",
-      "updated_at": "2026-12-28T12:29:43Z",
+      "updated_at": "2026-12-29T09:12:16Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -2520,7 +2401,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/98809100?u=e4eadbc441072bb5e97af40cee9014d45f1f8315\u0026v=4"
       },
       "created_at": "2026-12-28T10:11:57Z",
-      "updated_at": "2026-12-28T10:25:35Z",
+      "updated_at": "2026-12-29T09:36:46Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -3297,28 +3178,6 @@
       "labels": []
     },
     {
-      "title": "[Snyk] Fix for 2 vulnerabilities",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/457",
-      "number": 457,
-      "repo": "RHEcosystemAppEng/exploit-iq-client",
-      "author": {
-        "login": "ptomanRH",
-        "avatar_url": "https://avatars.githubusercontent.com/u/193603976?u=46fde1183f07f456b4b0a75f5c5351cd63fd8212\u0026v=4"
-      },
-      "created_at": "2026-12-20T12:10:17Z",
-      "updated_at": "2026-12-20T12:10:18Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
       "title": "chore(deps): bump ubi10/ubi-minimal from 10.3-1797228972 to 1797497181 in /src/main/docker",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/458",
       "number": 458,
@@ -3494,7 +3353,7 @@
       "updated_at": "2026-09-29T09:14:56Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": null,
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -4004,7 +3863,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/98809100?u=e4eadbc441072bb5e97af40cee9014d45f1f8315\u0026v=4"
       },
       "created_at": "2026-12-28T10:08:05Z",
-      "updated_at": "2026-12-28T10:08:05Z",
+      "updated_at": "2026-12-29T07:01:19Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -4766,12 +4625,20 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-30T04:47:28Z",
+    "since": "2026-09-30T13:13:15Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
         "reviews": 106,
         "prs": [
+          {
+            "title": "fix(deps): bump cross-spawn and fast-xml-parser to fix vulnerabilities",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/707",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 707,
+            "author": "ptomanRH",
+            "engaged_at": "2026-12-29T09:07:15Z"
+          },
           {
             "title": "build(deps): bump node-forge from 1.4.4 to 1.5.0 in /ui",
             "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/702",
@@ -5611,20 +5478,12 @@
             "number": 606,
             "author": "dependabot",
             "engaged_at": "2026-10-01T08:32:59Z"
-          },
-          {
-            "title": "build(deps): bump oauthlib from 3.2.2 to 4.0.0 in /src/test/resources/msc/python",
-            "url": "https://github.com/guacsec/trustify-da-java-client/pull/605",
-            "repo": "guacsec/trustify-da-java-client",
-            "number": 605,
-            "author": "dependabot",
-            "engaged_at": "2026-09-30T10:27:21Z"
           }
         ]
       },
       {
         "login": "gildub",
-        "reviews": 86,
+        "reviews": 85,
         "prs": [
           {
             "title": "build(deps): bump the rust-dependencies group with 5 updates",
@@ -6305,20 +6164,12 @@
             "number": 1302,
             "author": "dependabot",
             "engaged_at": "2026-10-01T07:24:34Z"
-          },
-          {
-            "title": "chore(openapi): [main] update client/openapi/trustd.yaml",
-            "url": "https://github.com/guacsec/trustify-ui/pull/1297",
-            "repo": "guacsec/trustify-ui",
-            "number": 1297,
-            "author": "trustify-ci-bot",
-            "engaged_at": "2026-09-30T09:57:57Z"
           }
         ]
       },
       {
         "login": "ctron",
-        "reviews": 85,
+        "reviews": 84,
         "prs": [
           {
             "title": "feat(sbom): enrich Linux x86-64 trustd release SBOMs",
@@ -6991,20 +6842,12 @@
             "number": 2722,
             "author": "gildub",
             "engaged_at": "2026-10-01T11:05:22Z"
-          },
-          {
-            "title": "chore: prep 0.7.0-rc.1 for future work",
-            "url": "https://github.com/guacsec/trustify/pull/2721",
-            "repo": "guacsec/trustify",
-            "number": 2721,
-            "author": "rh-jfuller",
-            "engaged_at": "2026-09-30T08:48:55Z"
           }
         ]
       },
       {
         "login": "rh-jfuller",
-        "reviews": 70,
+        "reviews": 69,
         "prs": [
           {
             "title": "perf(correlation): bound advisory extraction memory",
@@ -7557,20 +7400,12 @@
             "number": 2720,
             "author": "rhredhat",
             "engaged_at": "2026-09-30T13:37:33Z"
-          },
-          {
-            "title": "Switch to `csaf-rs`",
-            "url": "https://github.com/guacsec/trustify/pull/2716",
-            "repo": "guacsec/trustify",
-            "number": 2716,
-            "author": "Urhengulas",
-            "engaged_at": "2026-09-30T07:20:27Z"
           }
         ]
       },
       {
         "login": "ruromero",
-        "reviews": 55,
+        "reviews": 54,
         "prs": [
           {
             "title": "feat(crypto): rename \"Policy\" column to \"PQC compliance\"",
@@ -8003,14 +7838,6 @@
             "number": 1309,
             "author": "trustify-ci-bot",
             "engaged_at": "2026-10-01T08:47:27Z"
-          },
-          {
-            "title": "refactor(docker): use CLI as direct entrypoint",
-            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/628",
-            "repo": "guacsec/trustify-da-javascript-client",
-            "number": 628,
-            "author": "a-oren",
-            "engaged_at": "2026-09-30T12:53:06Z"
           }
         ]
       },
@@ -9160,8 +8987,24 @@
       },
       {
         "login": "a-oren",
-        "reviews": 23,
+        "reviews": 25,
         "prs": [
+          {
+            "title": "build(deps): bump semver from 7.8.5 to 7.8.6",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/713",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 713,
+            "author": "dependabot",
+            "engaged_at": "2026-12-29T10:00:43Z"
+          },
+          {
+            "title": "fix(deps): bump cross-spawn and fast-xml-parser to fix vulnerabilities",
+            "url": "https://github.com/guacsec/trustify-da-javascript-client/pull/707",
+            "repo": "guacsec/trustify-da-javascript-client",
+            "number": 707,
+            "author": "ptomanRH",
+            "engaged_at": "2026-12-29T09:50:22Z"
+          },
           {
             "title": "fix(release): publish from protected main",
             "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/700",
