@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:43:01.485557315Z",
+  "generated_at": "2026-12-30T22:35:53.953871994Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1982,28 +1982,6 @@
       "labels": []
     },
     {
-      "title": "fix: harden cross-ecosystem reachability verdicts",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/406",
-      "number": 406,
-      "repo": "RHEcosystemAppEng/exploit-iq-agent",
-      "author": {
-        "login": "heatherzh01",
-        "avatar_url": "https://avatars.githubusercontent.com/u/111881174?u=12113a59eb316d1e7a1290a3d5c2cfb0b1fe9ff5\u0026v=4"
-      },
-      "created_at": "2026-10-06T01:05:31Z",
-      "updated_at": "2026-12-21T07:26:48Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 6,
-      "labels": []
-    },
-    {
       "title": "chore(deps-dev): bump pylint from 3.3.8 to 4.0.9",
       "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/488",
       "number": 488,
@@ -2241,10 +2219,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
       },
       "created_at": "2026-12-14T14:29:35Z",
-      "updated_at": "2026-12-30T12:07:29Z",
+      "updated_at": "2026-12-30T20:52:47Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -2307,7 +2285,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/98809100?u=e4eadbc441072bb5e97af40cee9014d45f1f8315\u0026v=4"
       },
       "created_at": "2026-12-28T10:11:54Z",
-      "updated_at": "2026-12-29T09:12:16Z",
+      "updated_at": "2026-12-30T19:32:01Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -2329,29 +2307,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/98809100?u=e4eadbc441072bb5e97af40cee9014d45f1f8315\u0026v=4"
       },
       "created_at": "2026-12-28T10:11:57Z",
-      "updated_at": "2026-12-30T13:47:24Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "FAILURE",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "fix(e2e): wait for UI state after navigation",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/902",
-      "number": 902,
-      "repo": "RHEcosystemAppEng/exploit-iq-agent",
-      "author": {
-        "login": "tmihalac",
-        "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
-      },
-      "created_at": "2026-12-30T16:30:32Z",
-      "updated_at": "2026-12-30T16:40:35Z",
+      "updated_at": "2026-12-30T18:23:16Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -3187,16 +3143,16 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/98809100?u=e4eadbc441072bb5e97af40cee9014d45f1f8315\u0026v=4"
       },
       "created_at": "2026-12-28T10:06:12Z",
-      "updated_at": "2026-12-30T15:12:06Z",
+      "updated_at": "2026-12-30T18:36:45Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
-        "outstanding_change_requests_on_head": true
+        "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 4,
+      "unresolved_conversations": 2,
       "labels": []
     },
     {
@@ -3209,16 +3165,16 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/98809100?u=e4eadbc441072bb5e97af40cee9014d45f1f8315\u0026v=4"
       },
       "created_at": "2026-12-28T10:08:02Z",
-      "updated_at": "2026-12-30T15:11:59Z",
+      "updated_at": "2026-12-30T18:31:27Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
-        "outstanding_change_requests_on_head": true
+        "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 4,
+      "unresolved_conversations": 2,
       "labels": []
     },
     {
@@ -3701,7 +3657,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
       },
       "created_at": "2026-12-22T12:48:14Z",
-      "updated_at": "2026-12-30T16:24:08Z",
+      "updated_at": "2026-12-30T21:07:20Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -3791,16 +3747,16 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/98809100?u=e4eadbc441072bb5e97af40cee9014d45f1f8315\u0026v=4"
       },
       "created_at": "2026-12-28T10:06:13Z",
-      "updated_at": "2026-12-30T15:11:56Z",
+      "updated_at": "2026-12-30T18:32:38Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
-        "outstanding_change_requests_on_head": true
+        "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 4,
+      "unresolved_conversations": 2,
       "labels": []
     },
     {
@@ -3813,16 +3769,16 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/98809100?u=e4eadbc441072bb5e97af40cee9014d45f1f8315\u0026v=4"
       },
       "created_at": "2026-12-28T10:08:05Z",
-      "updated_at": "2026-12-30T15:12:03Z",
+      "updated_at": "2026-12-30T18:33:16Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "approved_count": 0,
-        "outstanding_change_requests_on_head": true
+        "outstanding_change_requests_on_head": false
       },
-      "unresolved_conversations": 4,
+      "unresolved_conversations": 2,
       "labels": []
     },
     {
@@ -3858,50 +3814,6 @@
       },
       "created_at": "2026-12-28T10:16:27Z",
       "updated_at": "2026-12-28T10:20:38Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "fix(e2e): wait for UI state after navigation",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/868",
-      "number": 868,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "tmihalac",
-        "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
-      },
-      "created_at": "2026-12-30T16:30:36Z",
-      "updated_at": "2026-12-30T16:36:13Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "fix(e2e): wait for UI state after navigation",
-      "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/869",
-      "number": 869,
-      "repo": "RHEcosystemAppEng/exploit-iq-operator",
-      "author": {
-        "login": "tmihalac",
-        "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
-      },
-      "created_at": "2026-12-30T16:30:39Z",
-      "updated_at": "2026-12-30T16:35:00Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -4619,7 +4531,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-10-01T16:42:06Z",
+    "since": "2026-10-01T22:34:58Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
