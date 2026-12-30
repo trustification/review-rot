@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:55:30.545150075Z",
+  "generated_at": "2026-12-30T01:45:21.424664293Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -4625,7 +4625,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-30T20:54:31Z",
+    "since": "2026-10-01T01:44:22Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
