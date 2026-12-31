@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:16:26.220219698Z",
+  "generated_at": "2026-12-31T11:23:09.697982844Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -275,7 +275,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-01T02:03:25Z",
-      "updated_at": "2026-12-30T11:57:14Z",
+      "updated_at": "2026-12-31T10:08:36Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -289,103 +289,6 @@
         "dependencies",
         "javascript"
       ]
-    },
-    {
-      "title": "chore(deps): bump cross-spawn from 7.0.6 to 7.1.2",
-      "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/963",
-      "number": 963,
-      "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-03T16:37:30Z",
-      "updated_at": "2026-12-30T11:57:06Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ]
-    },
-    {
-      "title": "chore(deps-dev): bump terser from 5.46.0 to 5.51.4",
-      "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/964",
-      "number": 964,
-      "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-03T16:37:36Z",
-      "updated_at": "2026-12-30T11:57:07Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ]
-    },
-    {
-      "title": "chore(deps): bump fast-xml-parser from 5.11.0 to 5.12.2",
-      "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/965",
-      "number": 965,
-      "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-03T16:37:36Z",
-      "updated_at": "2026-12-30T11:57:26Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ]
-    },
-    {
-      "title": "[Snyk] Fix for 14 vulnerabilities",
-      "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/966",
-      "number": 966,
-      "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-      "author": {
-        "login": "ptomanRH",
-        "avatar_url": "https://avatars.githubusercontent.com/u/193603976?u=46fde1183f07f456b4b0a75f5c5351cd63fd8212\u0026v=4"
-      },
-      "created_at": "2026-12-08T09:18:12Z",
-      "updated_at": "2026-12-08T09:18:13Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "FAILURE",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
     },
     {
       "title": "chore(deps): bump serialize-javascript, @vscode/test-cli, copy-webpack-plugin and mocha",
@@ -397,7 +300,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-12T08:25:53Z",
-      "updated_at": "2026-12-30T11:57:18Z",
+      "updated_at": "2026-12-31T10:10:00Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -413,69 +316,19 @@
       ]
     },
     {
-      "title": "chore(deps-dev): bump semver from 6.3.1 to 6.3.2",
-      "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/971",
-      "number": 971,
+      "title": "chore(deps-dev): bump glob from 11.1.0 to 15.0.14",
+      "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/975",
+      "number": 975,
       "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
       "author": {
         "login": "dependabot",
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
-      "created_at": "2026-12-19T02:04:43Z",
-      "updated_at": "2026-12-30T11:57:18Z",
+      "created_at": "2026-12-31T10:08:40Z",
+      "updated_at": "2026-12-31T10:08:41Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ]
-    },
-    {
-      "title": "chore(deps): bump http-cache-semantics from 4.2.0 to 4.3.0",
-      "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/972",
-      "number": 972,
-      "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-22T20:33:54Z",
-      "updated_at": "2026-12-30T11:57:09Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "approved_count": 0,
-        "outstanding_change_requests_on_head": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ]
-    },
-    {
-      "title": "chore(deps): bump minimatch from 11.0.1 to 11.0.25",
-      "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/974",
-      "number": 974,
-      "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-30T02:13:50Z",
-      "updated_at": "2026-12-30T11:58:08Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -1179,7 +1032,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-30T06:44:33Z",
-      "updated_at": "2026-12-30T06:44:35Z",
+      "updated_at": "2026-12-31T06:43:50Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -1913,16 +1766,16 @@
       "labels": []
     },
     {
-      "title": "build(deps): bump the rust-dependencies group across 1 directory with 13 updates",
-      "url": "https://github.com/guacsec/trustify/pull/3079",
-      "number": 3079,
+      "title": "build(deps): bump the rust-dependencies group across 1 directory with 17 updates",
+      "url": "https://github.com/guacsec/trustify/pull/3081",
+      "number": 3081,
       "repo": "guacsec/trustify",
       "author": {
         "login": "dependabot",
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
-      "created_at": "2026-12-30T06:56:32Z",
-      "updated_at": "2026-12-30T06:56:34Z",
+      "created_at": "2026-12-31T06:56:40Z",
+      "updated_at": "2026-12-31T06:56:42Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -1938,16 +1791,16 @@
       ]
     },
     {
-      "title": "build(deps): bump the rust-dependencies group across 1 directory with 12 updates",
-      "url": "https://github.com/guacsec/trustify/pull/3080",
-      "number": 3080,
+      "title": "build(deps): bump the rust-dependencies group across 1 directory with 18 updates",
+      "url": "https://github.com/guacsec/trustify/pull/3082",
+      "number": 3082,
       "repo": "guacsec/trustify",
       "author": {
         "login": "dependabot",
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
-      "created_at": "2026-12-30T06:57:18Z",
-      "updated_at": "2026-12-30T06:57:20Z",
+      "created_at": "2026-12-31T06:56:55Z",
+      "updated_at": "2026-12-31T06:56:56Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -2244,10 +2097,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
       },
       "created_at": "2026-12-14T14:29:35Z",
-      "updated_at": "2026-12-30T20:52:47Z",
+      "updated_at": "2026-12-31T11:21:49Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -2266,10 +2119,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
       },
       "created_at": "2026-12-22T12:23:13Z",
-      "updated_at": "2026-12-30T11:55:34Z",
+      "updated_at": "2026-12-31T10:53:42Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -2288,10 +2141,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
       },
       "created_at": "2026-12-22T12:31:56Z",
-      "updated_at": "2026-12-30T08:26:55Z",
+      "updated_at": "2026-12-31T11:19:47Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -3682,7 +3535,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/84387487?v=4"
       },
       "created_at": "2026-12-22T12:48:14Z",
-      "updated_at": "2026-12-30T21:07:20Z",
+      "updated_at": "2026-12-31T10:14:34Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -4325,7 +4178,7 @@
       "updated_at": "2026-10-01T05:18:56Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "SUCCESS",
+      "ci_status": null,
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -4556,12 +4409,20 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-10-02T03:15:28Z",
+    "since": "2026-10-02T11:22:14Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
-        "reviews": 106,
+        "reviews": 107,
         "prs": [
+          {
+            "title": "fix(deps): bump trustify-da client, telemetry and minimatch to fix vulnerabilities",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/966",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 966,
+            "author": "ptomanRH",
+            "engaged_at": "2026-12-31T10:05:33Z"
+          },
           {
             "title": "fix(deps): upgrade node-html-parser from 7.0.1 to 9.0.22",
             "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/969",
@@ -7670,7 +7531,7 @@
       },
       {
         "login": "ruromero",
-        "reviews": 49,
+        "reviews": 48,
         "prs": [
           {
             "title": "feat(crypto): rename \"Policy\" column to \"PQC compliance\"",
@@ -8055,14 +7916,6 @@
             "number": 2731,
             "author": "ctron",
             "engaged_at": "2026-10-02T12:08:43Z"
-          },
-          {
-            "title": "perf(advisory): speed up on GET /api/v3/advisory?offset={offset}\u0026limit=1",
-            "url": "https://github.com/guacsec/trustify/pull/2729",
-            "repo": "guacsec/trustify",
-            "number": 2729,
-            "author": "rh-jfuller",
-            "engaged_at": "2026-10-02T10:03:31Z"
           }
         ]
       },
@@ -8377,6 +8230,252 @@
         ]
       },
       {
+        "login": "TamarW0",
+        "reviews": 30,
+        "prs": [
+          {
+            "title": "Revert obsolete 0.0.5 validation PR changes",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/802",
+            "repo": "RHEcosystemAppEng/exploit-iq-operator",
+            "number": 802,
+            "author": "tmihalac",
+            "engaged_at": "2026-12-31T10:14:08Z"
+          },
+          {
+            "title": "[TC-8170] Support Fedora RPM package identification",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/865",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 865,
+            "author": "tmihalac",
+            "engaged_at": "2026-12-31T10:04:58Z"
+          },
+          {
+            "title": "feat: add NAT-free application runtime foundation",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/850",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 850,
+            "author": "tmihalac",
+            "engaged_at": "2026-12-27T09:57:10Z"
+          },
+          {
+            "title": "fix(deps): pin PyArrow 25.0.1 on main",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/849",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 849,
+            "author": "xinredhat",
+            "engaged_at": "2026-12-14T10:17:17Z"
+          },
+          {
+            "title": "fix: reconcile ExploitIQStack only in approved namespaces",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/707",
+            "repo": "RHEcosystemAppEng/exploit-iq-operator",
+            "number": 707,
+            "author": "heatherzh01",
+            "engaged_at": "2026-12-13T11:08:54Z"
+          },
+          {
+            "title": "fix: harden cross-ecosystem reachability verdicts",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/406",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 406,
+            "author": "heatherzh01",
+            "engaged_at": "2026-12-10T13:13:46Z"
+          },
+          {
+            "title": "feat: accept standard single-image SPDX uploads",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/439",
+            "repo": "RHEcosystemAppEng/exploit-iq-client",
+            "number": 439,
+            "author": "tmihalac",
+            "engaged_at": "2026-12-08T10:05:13Z"
+          },
+          {
+            "title": "[TC-7951] Handle Go module resolution failures",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/827",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 827,
+            "author": "tmihalac",
+            "engaged_at": "2026-12-06T14:13:00Z"
+          },
+          {
+            "title": "[TC-7951] Handle Go module resolution failures",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/826",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 826,
+            "author": "tmihalac",
+            "engaged_at": "2026-12-06T14:12:45Z"
+          },
+          {
+            "title": "Fix Python 2 parser warning in E2E log scan",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/824",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 824,
+            "author": "tmihalac",
+            "engaged_at": "2026-12-06T14:12:30Z"
+          },
+          {
+            "title": "fix: pass only the distro-matched RHSA fix_state to the hard-path prompt (TC-7405)",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/822",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 822,
+            "author": "tmihalac",
+            "engaged_at": "2026-12-06T09:40:17Z"
+          },
+          {
+            "title": "fix(vex): generate VEX when Red Hat has no CVE entry",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/817",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 817,
+            "author": "tmihalac",
+            "engaged_at": "2026-12-06T08:24:35Z"
+          },
+          {
+            "title": "fix: do not apply RHSA fix_state of unrelated products (TC-7405)",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/818",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 818,
+            "author": "tmihalac",
+            "engaged_at": "2026-12-06T01:20:17Z"
+          },
+          {
+            "title": "fix: patch bundled minimatch for TC-7298",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/652",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 652,
+            "author": "tmihalac",
+            "engaged_at": "2026-11-12T22:02:26Z"
+          },
+          {
+            "title": "ci: upgrade Go toolchain to 1.27.3",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/650",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 650,
+            "author": "tmihalac",
+            "engaged_at": "2026-11-12T21:05:20Z"
+          },
+          {
+            "title": "fix(deps): upgrade Syft to Go 1.27.3",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/411",
+            "repo": "RHEcosystemAppEng/exploit-iq-client",
+            "number": 411,
+            "author": "tmihalac",
+            "engaged_at": "2026-11-12T19:42:44Z"
+          },
+          {
+            "title": "chore: upgrade operator to Go 1.27.3",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/481",
+            "repo": "RHEcosystemAppEng/exploit-iq-operator",
+            "number": 481,
+            "author": "tmihalac",
+            "engaged_at": "2026-11-12T19:08:39Z"
+          },
+          {
+            "title": "fix: remediate dependency and Go toolchain security issues",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/535",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 535,
+            "author": "tmihalac",
+            "engaged_at": "2026-11-12T17:19:47Z"
+          },
+          {
+            "title": "chore(deps): bump com.github.luben:zstd-jni from 1.5.7-20 to 1.5.7-25",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/403",
+            "repo": "RHEcosystemAppEng/exploit-iq-client",
+            "number": 403,
+            "author": "dependabot",
+            "engaged_at": "2026-11-10T02:35:43Z"
+          },
+          {
+            "title": "feature: Improvement - WebApp GraalVM native image does not trust public CA certificates for OIDC/OAuth endpoints",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/274",
+            "repo": "RHEcosystemAppEng/exploit-iq-operator",
+            "number": 274,
+            "author": "tmihalac",
+            "engaged_at": "2026-10-22T10:47:54Z"
+          },
+          {
+            "title": "feature: Improvement - WebApp GraalVM native image does not trust public CA certificates for OIDC/OAuth endpoints",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/374",
+            "repo": "RHEcosystemAppEng/exploit-iq-client",
+            "number": 374,
+            "author": "tmihalac",
+            "engaged_at": "2026-10-22T10:47:18Z"
+          },
+          {
+            "title": "feature: Improvement - WebApp GraalVM native image does not trust public CA certificates for OIDC/OAuth endpoints",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/425",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 425,
+            "author": "tmihalac",
+            "engaged_at": "2026-10-22T10:43:55Z"
+          },
+          {
+            "title": "fix: EI version display with operator install",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/270",
+            "repo": "RHEcosystemAppEng/exploit-iq-operator",
+            "number": 270,
+            "author": "tmihalac",
+            "engaged_at": "2026-10-20T07:15:37Z"
+          },
+          {
+            "title": "fix: Fixed RPM analysis in vpn env broken",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/250",
+            "repo": "RHEcosystemAppEng/exploit-iq-operator",
+            "number": 250,
+            "author": "tmihalac",
+            "engaged_at": "2026-10-13T10:09:45Z"
+          },
+          {
+            "title": "fix: Support Azure Microsoft Entra ID as an OIDC provider for engine callback auth",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/224",
+            "repo": "RHEcosystemAppEng/exploit-iq-operator",
+            "number": 224,
+            "author": "tmihalac",
+            "engaged_at": "2026-10-11T19:32:48Z"
+          },
+          {
+            "title": "fix: Support Azure Microsoft Entra ID as an OIDC provider for engine callback auth",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/413",
+            "repo": "RHEcosystemAppEng/exploit-iq-agent",
+            "number": 413,
+            "author": "tmihalac",
+            "engaged_at": "2026-10-11T11:50:55Z"
+          },
+          {
+            "title": "fix: Support Azure Microsoft Entra ID as an OIDC provider for engine callback auth",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/355",
+            "repo": "RHEcosystemAppEng/exploit-iq-client",
+            "number": 355,
+            "author": "tmihalac",
+            "engaged_at": "2026-10-08T16:03:56Z"
+          },
+          {
+            "title": "fix: Engine missing Cognito auth config when spec.auth.oidc points to AWS Cognito",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/215",
+            "repo": "RHEcosystemAppEng/exploit-iq-operator",
+            "number": 215,
+            "author": "tmihalac",
+            "engaged_at": "2026-10-07T09:19:06Z"
+          },
+          {
+            "title": "chore: upgrade versions to fix vulnerabilities",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/353",
+            "repo": "RHEcosystemAppEng/exploit-iq-client",
+            "number": 353,
+            "author": "tmihalac",
+            "engaged_at": "2026-10-06T08:26:42Z"
+          },
+          {
+            "title": "fix: Nginx cache sets NVIDIA_API_KEY to EMPTY in OpenAI mode, breaking NIM embedding proxy auth",
+            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/200",
+            "repo": "RHEcosystemAppEng/exploit-iq-operator",
+            "number": 200,
+            "author": "tmihalac",
+            "engaged_at": "2026-10-04T13:05:49Z"
+          }
+        ]
+      },
+      {
         "login": "Strum355",
         "reviews": 29,
         "prs": [
@@ -8615,239 +8714,17 @@
         ]
       },
       {
-        "login": "TamarW0",
-        "reviews": 28,
-        "prs": [
-          {
-            "title": "feat: add NAT-free application runtime foundation",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/850",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 850,
-            "author": "tmihalac",
-            "engaged_at": "2026-12-27T09:57:10Z"
-          },
-          {
-            "title": "fix(deps): pin PyArrow 25.0.1 on main",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/849",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 849,
-            "author": "xinredhat",
-            "engaged_at": "2026-12-14T10:17:17Z"
-          },
-          {
-            "title": "fix: reconcile ExploitIQStack only in approved namespaces",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/707",
-            "repo": "RHEcosystemAppEng/exploit-iq-operator",
-            "number": 707,
-            "author": "heatherzh01",
-            "engaged_at": "2026-12-13T11:08:54Z"
-          },
-          {
-            "title": "fix: harden cross-ecosystem reachability verdicts",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/406",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 406,
-            "author": "heatherzh01",
-            "engaged_at": "2026-12-10T13:13:46Z"
-          },
-          {
-            "title": "feat: accept standard single-image SPDX uploads",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/439",
-            "repo": "RHEcosystemAppEng/exploit-iq-client",
-            "number": 439,
-            "author": "tmihalac",
-            "engaged_at": "2026-12-08T10:05:13Z"
-          },
-          {
-            "title": "[TC-7951] Handle Go module resolution failures",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/827",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 827,
-            "author": "tmihalac",
-            "engaged_at": "2026-12-06T14:13:00Z"
-          },
-          {
-            "title": "[TC-7951] Handle Go module resolution failures",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/826",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 826,
-            "author": "tmihalac",
-            "engaged_at": "2026-12-06T14:12:45Z"
-          },
-          {
-            "title": "Fix Python 2 parser warning in E2E log scan",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/824",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 824,
-            "author": "tmihalac",
-            "engaged_at": "2026-12-06T14:12:30Z"
-          },
-          {
-            "title": "fix: pass only the distro-matched RHSA fix_state to the hard-path prompt (TC-7405)",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/822",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 822,
-            "author": "tmihalac",
-            "engaged_at": "2026-12-06T09:40:17Z"
-          },
-          {
-            "title": "fix(vex): generate VEX when Red Hat has no CVE entry",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/817",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 817,
-            "author": "tmihalac",
-            "engaged_at": "2026-12-06T08:24:35Z"
-          },
-          {
-            "title": "fix: do not apply RHSA fix_state of unrelated products (TC-7405)",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/818",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 818,
-            "author": "tmihalac",
-            "engaged_at": "2026-12-06T01:20:17Z"
-          },
-          {
-            "title": "fix: patch bundled minimatch for TC-7298",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/652",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 652,
-            "author": "tmihalac",
-            "engaged_at": "2026-11-12T22:02:26Z"
-          },
-          {
-            "title": "ci: upgrade Go toolchain to 1.27.3",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/650",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 650,
-            "author": "tmihalac",
-            "engaged_at": "2026-11-12T21:05:20Z"
-          },
-          {
-            "title": "fix(deps): upgrade Syft to Go 1.27.3",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/411",
-            "repo": "RHEcosystemAppEng/exploit-iq-client",
-            "number": 411,
-            "author": "tmihalac",
-            "engaged_at": "2026-11-12T19:42:44Z"
-          },
-          {
-            "title": "chore: upgrade operator to Go 1.27.3",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/481",
-            "repo": "RHEcosystemAppEng/exploit-iq-operator",
-            "number": 481,
-            "author": "tmihalac",
-            "engaged_at": "2026-11-12T19:08:39Z"
-          },
-          {
-            "title": "fix: remediate dependency and Go toolchain security issues",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/535",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 535,
-            "author": "tmihalac",
-            "engaged_at": "2026-11-12T17:19:47Z"
-          },
-          {
-            "title": "chore(deps): bump com.github.luben:zstd-jni from 1.5.7-20 to 1.5.7-25",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/403",
-            "repo": "RHEcosystemAppEng/exploit-iq-client",
-            "number": 403,
-            "author": "dependabot",
-            "engaged_at": "2026-11-10T02:35:43Z"
-          },
-          {
-            "title": "feature: Improvement - WebApp GraalVM native image does not trust public CA certificates for OIDC/OAuth endpoints",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/274",
-            "repo": "RHEcosystemAppEng/exploit-iq-operator",
-            "number": 274,
-            "author": "tmihalac",
-            "engaged_at": "2026-10-22T10:47:54Z"
-          },
-          {
-            "title": "feature: Improvement - WebApp GraalVM native image does not trust public CA certificates for OIDC/OAuth endpoints",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/374",
-            "repo": "RHEcosystemAppEng/exploit-iq-client",
-            "number": 374,
-            "author": "tmihalac",
-            "engaged_at": "2026-10-22T10:47:18Z"
-          },
-          {
-            "title": "feature: Improvement - WebApp GraalVM native image does not trust public CA certificates for OIDC/OAuth endpoints",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/425",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 425,
-            "author": "tmihalac",
-            "engaged_at": "2026-10-22T10:43:55Z"
-          },
-          {
-            "title": "fix: EI version display with operator install",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/270",
-            "repo": "RHEcosystemAppEng/exploit-iq-operator",
-            "number": 270,
-            "author": "tmihalac",
-            "engaged_at": "2026-10-20T07:15:37Z"
-          },
-          {
-            "title": "fix: Fixed RPM analysis in vpn env broken",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/250",
-            "repo": "RHEcosystemAppEng/exploit-iq-operator",
-            "number": 250,
-            "author": "tmihalac",
-            "engaged_at": "2026-10-13T10:09:45Z"
-          },
-          {
-            "title": "fix: Support Azure Microsoft Entra ID as an OIDC provider for engine callback auth",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/224",
-            "repo": "RHEcosystemAppEng/exploit-iq-operator",
-            "number": 224,
-            "author": "tmihalac",
-            "engaged_at": "2026-10-11T19:32:48Z"
-          },
-          {
-            "title": "fix: Support Azure Microsoft Entra ID as an OIDC provider for engine callback auth",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-agent/pull/413",
-            "repo": "RHEcosystemAppEng/exploit-iq-agent",
-            "number": 413,
-            "author": "tmihalac",
-            "engaged_at": "2026-10-11T11:50:55Z"
-          },
-          {
-            "title": "fix: Support Azure Microsoft Entra ID as an OIDC provider for engine callback auth",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/355",
-            "repo": "RHEcosystemAppEng/exploit-iq-client",
-            "number": 355,
-            "author": "tmihalac",
-            "engaged_at": "2026-10-08T16:03:56Z"
-          },
-          {
-            "title": "fix: Engine missing Cognito auth config when spec.auth.oidc points to AWS Cognito",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/215",
-            "repo": "RHEcosystemAppEng/exploit-iq-operator",
-            "number": 215,
-            "author": "tmihalac",
-            "engaged_at": "2026-10-07T09:19:06Z"
-          },
-          {
-            "title": "chore: upgrade versions to fix vulnerabilities",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-client/pull/353",
-            "repo": "RHEcosystemAppEng/exploit-iq-client",
-            "number": 353,
-            "author": "tmihalac",
-            "engaged_at": "2026-10-06T08:26:42Z"
-          },
-          {
-            "title": "fix: Nginx cache sets NVIDIA_API_KEY to EMPTY in OpenAI mode, breaking NIM embedding proxy auth",
-            "url": "https://github.com/RHEcosystemAppEng/exploit-iq-operator/pull/200",
-            "repo": "RHEcosystemAppEng/exploit-iq-operator",
-            "number": 200,
-            "author": "tmihalac",
-            "engaged_at": "2026-10-04T13:05:49Z"
-          }
-        ]
-      },
-      {
         "login": "a-oren",
-        "reviews": 26,
+        "reviews": 27,
         "prs": [
+          {
+            "title": "fix(deps): bump trustify-da client, telemetry and minimatch to fix vulnerabilities",
+            "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/966",
+            "repo": "fabric8-analytics/fabric8-analytics-vscode-extension",
+            "number": 966,
+            "author": "ptomanRH",
+            "engaged_at": "2026-12-31T10:07:22Z"
+          },
           {
             "title": "fix(deps): upgrade node-html-parser from 7.0.1 to 9.0.22",
             "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/969",
