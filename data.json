@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:35:53.953871994Z",
+  "generated_at": "2026-12-31T03:16:26.220219698Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -125,16 +125,16 @@
       ]
     },
     {
-      "title": "chore(deps): bump fullsend-ai/fullsend/.github/workflows/reusable-dispatch.yml from 0.52.0 to 0.59.0",
-      "url": "https://github.com/RHEcosystemAppEng/sdlc-plugins/pull/400",
-      "number": 400,
+      "title": "chore(deps): bump google-github-actions/auth from 3.0.0 to 3.1.0",
+      "url": "https://github.com/RHEcosystemAppEng/sdlc-plugins/pull/401",
+      "number": 401,
       "repo": "RHEcosystemAppEng/sdlc-plugins",
       "author": {
         "login": "dependabot",
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
-      "created_at": "2026-12-17T00:43:13Z",
-      "updated_at": "2026-12-17T00:43:14Z",
+      "created_at": "2026-12-24T00:43:09Z",
+      "updated_at": "2026-12-24T00:43:10Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -150,16 +150,41 @@
       ]
     },
     {
-      "title": "chore(deps): bump google-github-actions/auth from 3.0.0 to 3.1.0",
-      "url": "https://github.com/RHEcosystemAppEng/sdlc-plugins/pull/401",
-      "number": 401,
+      "title": "chore(deps): bump fullsend-ai/fullsend/.github/workflows/reusable-dispatch.yml from 0.52.0 to 0.60.0",
+      "url": "https://github.com/RHEcosystemAppEng/sdlc-plugins/pull/402",
+      "number": 402,
       "repo": "RHEcosystemAppEng/sdlc-plugins",
       "author": {
         "login": "dependabot",
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
-      "created_at": "2026-12-24T00:43:09Z",
-      "updated_at": "2026-12-24T00:43:10Z",
+      "created_at": "2026-12-31T00:43:15Z",
+      "updated_at": "2026-12-31T00:43:16Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ]
+    },
+    {
+      "title": "chore(deps): bump stbenjam/skillsaw from 0.23.0 to 0.25.0",
+      "url": "https://github.com/RHEcosystemAppEng/sdlc-plugins/pull/403",
+      "number": 403,
+      "repo": "RHEcosystemAppEng/sdlc-plugins",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-31T00:43:25Z",
+      "updated_at": "2026-12-31T00:43:26Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -2222,7 +2247,7 @@
       "updated_at": "2026-12-30T20:52:47Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "approved_count": 0,
@@ -4531,7 +4556,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-10-01T22:34:58Z",
+    "since": "2026-10-02T03:15:28Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
