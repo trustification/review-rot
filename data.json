@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:56:13.607619627Z",
+  "generated_at": "2026-12-31T23:58:28.001715806Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1083,6 +1083,31 @@
       },
       "created_at": "2026-12-28T19:02:50Z",
       "updated_at": "2026-12-28T19:15:40Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ]
+    },
+    {
+      "title": "build(deps): bump @isaacs/nonrecursive-glob-match from 1.1.0 to 1.1.15 in /ui",
+      "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/703",
+      "number": 703,
+      "repo": "guacsec/trustify-dependency-analytics",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-31T22:48:14Z",
+      "updated_at": "2026-12-31T23:00:11Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -4409,12 +4434,20 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-10-02T18:55:17Z",
+    "since": "2026-10-02T23:57:29Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
-        "reviews": 106,
+        "reviews": 107,
         "prs": [
+          {
+            "title": "build(deps): bump @isaacs/nonrecursive-glob-match from 1.1.0 to 1.1.15 in /ui",
+            "url": "https://github.com/guacsec/trustify-dependency-analytics/pull/703",
+            "repo": "guacsec/trustify-dependency-analytics",
+            "number": 703,
+            "author": "dependabot",
+            "engaged_at": "2026-12-31T23:00:11Z"
+          },
           {
             "title": "fix(deps): bump trustify-da client, telemetry and minimatch to fix vulnerabilities",
             "url": "https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/pull/966",
