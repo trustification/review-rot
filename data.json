@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:52:33.372661791Z",
+  "generated_at": "2027-01-01T21:06:45.510656961Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -4559,7 +4559,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-10-03T13:51:32Z",
+    "since": "2026-10-03T21:05:47Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
@@ -6733,7 +6733,7 @@
       },
       {
         "login": "rh-jfuller",
-        "reviews": 66,
+        "reviews": 65,
         "prs": [
           {
             "title": "perf(correlation): bound advisory extraction memory",
@@ -7254,14 +7254,6 @@
             "number": 2737,
             "author": "dependabot",
             "engaged_at": "2026-10-05T16:53:19Z"
-          },
-          {
-            "title": "feat(crypto): conforma integration",
-            "url": "https://github.com/guacsec/trustify/pull/2725",
-            "repo": "guacsec/trustify",
-            "number": 2725,
-            "author": "gildub",
-            "engaged_at": "2026-10-03T18:16:02Z"
           }
         ]
       },
