@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:58:28.001715806Z",
+  "generated_at": "2027-01-01T05:08:17.921169399Z",
   "ui_settings": {
     "title": "RHTPA Review Rot",
     "logo": "images/logo.png",
@@ -1387,6 +1387,131 @@
       },
       "unresolved_conversations": 0,
       "labels": []
+    },
+    {
+      "title": "chore(deps): bump the rollup group with 4 updates",
+      "url": "https://github.com/guacsec/trustify-ui/pull/1560",
+      "number": 1560,
+      "repo": "guacsec/trustify-ui",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2027-01-01T00:49:49Z",
+      "updated_at": "2027-01-01T00:53:25Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ]
+    },
+    {
+      "title": "chore(deps): bump the linting-formatting group with 5 updates",
+      "url": "https://github.com/guacsec/trustify-ui/pull/1561",
+      "number": 1561,
+      "repo": "guacsec/trustify-ui",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2027-01-01T00:50:25Z",
+      "updated_at": "2027-01-01T01:08:13Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ]
+    },
+    {
+      "title": "chore(deps): bump vite from 8.4.0 to 8.4.6 in the tools group",
+      "url": "https://github.com/guacsec/trustify-ui/pull/1562",
+      "number": 1562,
+      "repo": "guacsec/trustify-ui",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2027-01-01T00:50:36Z",
+      "updated_at": "2027-01-01T01:12:01Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ]
+    },
+    {
+      "title": "chore(deps): bump react-dropzone from 14.4.1 to 20.2.3",
+      "url": "https://github.com/guacsec/trustify-ui/pull/1563",
+      "number": 1563,
+      "repo": "guacsec/trustify-ui",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2027-01-01T00:50:42Z",
+      "updated_at": "2027-01-01T01:07:25Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ]
+    },
+    {
+      "title": "chore(deps): bump @commitlint/cli from 21.2.4 to 21.3.0",
+      "url": "https://github.com/guacsec/trustify-ui/pull/1564",
+      "number": 1564,
+      "repo": "guacsec/trustify-ui",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2027-01-01T00:50:51Z",
+      "updated_at": "2027-01-01T01:07:22Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "approved_count": 0,
+        "outstanding_change_requests_on_head": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ]
     },
     {
       "title": "feat(validation): add document validation module",
@@ -4434,7 +4559,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-10-02T23:57:29Z",
+    "since": "2026-10-03T05:07:22Z",
     "reviewers": [
       {
         "login": "codecov-commenter",
